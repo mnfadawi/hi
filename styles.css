@@ -236,3 +236,48 @@ p { margin: 0 0 1em; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
 h1, h2, h3 { font-variant-numeric: lining-nums; }
 [data-icon] { display: inline-flex; align-items: center; }
+
+/* ---------- Labeled menu button ---------- */
+.menu-btn {
+  width: auto; height: 44px; margin-right: 0; padding: 0 16px; gap: 10px;
+  display: inline-flex; align-items: center;
+  border: 1px solid rgba(212, 175, 90, .6); border-radius: 999px; color: var(--gold-soft);
+  font: 600 .78rem/1 var(--sans); letter-spacing: .14em; text-transform: uppercase;
+}
+.menu-btn .bars { display: grid; gap: 4px; }
+.menu-btn .bars span { width: 18px; height: 2px; background: var(--gold); border-radius: 2px; display: block; transition: transform .2s ease, opacity .2s ease; }
+.menu-btn[aria-expanded="true"] .bars span:nth-child(1) { transform: translateY(6px) rotate(45deg); }
+.menu-btn[aria-expanded="true"] .bars span:nth-child(2) { opacity: 0; }
+.menu-btn[aria-expanded="true"] .bars span:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
+.menu-btn:hover { background: rgba(212, 175, 90, .1); }
+
+/* ---------- Why Sahara Bites ---------- */
+.reasons { display: grid; gap: 14px; margin-top: 8px; }
+@media (min-width: 640px) { .reasons { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 960px) { .reasons { grid-template-columns: repeat(3, 1fr); } }
+.reason { padding: 20px; border-radius: var(--radius); border: 1px solid rgba(212, 175, 90, .28); background: rgba(255,255,255,.03); }
+.reason h3 { color: var(--gold); font-size: 1.35rem; margin: 0 0 4px; }
+.reason p { color: var(--cream-2); margin: 0; font-size: .95rem; }
+
+/* ---------- FAQ ---------- */
+.faq-wrap { max-width: 760px; }
+.faq { display: grid; gap: 10px; }
+.faq details { background: #fff; border-radius: 12px; padding: 0 18px; }
+.faq summary {
+  cursor: pointer; list-style: none; padding: 16px 0; font-weight: 600;
+  display: flex; justify-content: space-between; gap: 12px; align-items: center;
+}
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; color: var(--gold); font-size: 1.5rem; line-height: 1; font-weight: 400; }
+.faq details[open] summary::after { content: "–"; }
+.faq details p { color: var(--muted); margin: 0 0 16px; }
+
+/* ---------- Service area strip ---------- */
+.area { background: var(--choc-700); color: var(--cream-2); padding: 28px 0; text-align: center; }
+.area .eyebrow { color: var(--pistachio); }
+.area-list { margin: 0; font-size: .95rem; line-height: 1.8; }
+/* Reset the older bar styles so they only apply to the three bars */
+.menu-btn > .bars, .menu-btn > .menu-word { width: auto; height: auto; background: none; border-radius: 0; transform: none !important; opacity: 1 !important; }
+.menu-btn > .menu-word { display: inline-block; line-height: 1; }
+.faq-wrap { max-width: 1040px; }
+.faq { max-width: 760px; }

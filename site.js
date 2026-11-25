@@ -50,6 +50,17 @@ var SITE = {
   var ROOT = script ? new URL(".", script.src).href : "/";   // the site's home folder
   var here = location.href.split("#")[0].split("?")[0].replace(/index\.html$/, "");
 
+  /* On the real site (saharabites.com / GitHub Pages) folder links like "menu/" work.
+     Anywhere else (a preview, or a file opened on a computer) point them at "menu/index.html". */
+  var PRETTY = /(^|\.)saharabites\.com$|\.github\.io$/.test(location.hostname);
+  function pageUrl(u) { return (!PRETTY && /\/$/.test(u)) ? u + "index.html" : u; }
+  if (!PRETTY) {
+    document.querySelectorAll("a[href]").forEach(function (a) {
+      var h = a.getAttribute("href");
+      if (/^(\.\.\/|\.\/|[a-z-]+\/)*$/i.test(h) && h !== "") a.setAttribute("href", h + "index.html");
+    });
+  }
+
   var smsHref = "sms:" + SITE.phoneSms;
   function smsWithText(msg) { return smsHref + "?&body=" + encodeURIComponent(msg); }
   var links = {
@@ -81,7 +92,7 @@ var SITE = {
     SITE.pages.forEach(function (p) {
       var url = new URL(p.href, ROOT).href;
       var current = url === here ? ' aria-current="page"' : "";
-      html += '<li><a href="' + url + '"' + current + ">" + p.title +
+      html += '<li><a href="' + pageUrl(url) + '"' + current + ">" + p.title +
               (p.soon ? ' <span class="soon">Soon</span>' : "") + "</a></li>";
     });
     nav.innerHTML = html + "</ul>";
@@ -117,7 +128,7 @@ var SITE = {
         '<ul class="f-links">' + items + "</ul>" +
         '<p class="f-note">Text only, please — no calls.</p>' +
         '<p class="f-small">' + SITE.email + "</p>" +
-        '<p class="f-small">&copy; ' + new Date().getFullYear() + ' Sahara Bites · <a href="' + new URL("card/", ROOT).href + '">Digital card</a></p>' +
+        '<p class="f-small">&copy; ' + new Date().getFullYear() + ' Sahara Bites · <a href="' + pageUrl(new URL("card/", ROOT).href) + '">Digital card</a></p>' +
       "</div>";
   }
 
