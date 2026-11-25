@@ -25,23 +25,10 @@ var SITE = {
     { title: "Contact",         href: "contact/" }
   ],
 
-  /* ----- "BUY NOW" CHECKOUT LINKS -----
-     Paste each checkout link (Square or Stripe payment link) between the quotes.
-     If a link is empty, the button explains that online checkout is almost
-     ready and offers "text us to order" instead. */
-  checkout: {
-    "pistachio-55":    "",   // Pistachio Small 55g — $5
-    "pistachio-100":   "",   // Pistachio Medium 100g — $8
-    "pistachio-120":   "",   // Pistachio Medium-Large 120g — $10
-    "pistachio-200":   "",   // Pistachio Large 200g — $12
-    "biscoff-200":     "",   // Biscoff / Lotus Large 200g — $12
-    "dark-200":        "",   // Dark Large 200g — $12
-    "mango-200":       "",   // Mango Large 200g — $12
-    "deal-55":         "",   // 2 Small 55g — $9
-    "deal-100":        "",   // 2 Medium 100g — $15
-    "deal-120":        "",   // 2 Medium-Large 120g — $18
-    "deal-200":        ""    // 2 Large 200g (mix flavors) — $20
-  }
+  /* ----- ONLINE CHECKOUT (Square) -----
+     Products, prices and deals live in shop/catalog.mjs.
+     Set this to true once Square is connected on Cloudflare. */
+  checkoutLive: false
 };
 
 /* =====================================================================
@@ -157,30 +144,5 @@ var SITE = {
   document.querySelectorAll("[data-icon]").forEach(function (el) { el.innerHTML = icons[el.getAttribute("data-icon")] || ""; });
   document.querySelectorAll("[data-text]").forEach(function (el) { el.textContent = texts[el.getAttribute("data-text")] || ""; });
 
-  /* ---- Buy buttons:  data-buy="pistachio-55" data-item="Pistachio Small 55g ($5)" ---- */
-  document.querySelectorAll("[data-buy]").forEach(function (el) {
-    var link = SITE.checkout[el.getAttribute("data-buy")];
-    var item = el.getAttribute("data-item");
-    el.textContent = "Buy now";
-    if (link) {
-      el.href = link;                       // goes to the secure checkout page (Square or Stripe)
-    } else {
-      // Checkout link not added yet: explain, and offer text as a backup
-      el.href = "#";
-      el.addEventListener("click", function (e) {
-        e.preventDefault();
-        var row = el.closest(".buy-row, .order-row, .product") || el.parentNode;
-        if (row.querySelector(".buy-note")) return;
-        var note = document.createElement("p");
-        note.className = "buy-note";
-        note.innerHTML = 'Online checkout is almost ready. For now, <a href="' +
-          sms("Hi Sahara Bites! I'd like to order: " + item + ". ") + '">text us to order</a>.';
-        row.appendChild(note);
-      });
-    }
-  });
-  /* Small "or text" links next to Buy buttons */
-  document.querySelectorAll("[data-text-order]").forEach(function (el) {
-    el.href = sms("Hi Sahara Bites! I'd like to order: " + el.getAttribute("data-text-order") + ". ");
-  });
+
 })();
