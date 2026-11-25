@@ -442,3 +442,10 @@ button { font: inherit; }
 .sum-save { color: #5f7f38; font-weight: 500; }
 .sum-hint, .sum-note { color: var(--muted); font-size: .88rem; }
 .sum-status { background: #f4f6d6; padding: 12px 14px; font-size: .92rem; }
+/* Phones: keep "SAHARA BITES" on one line next to the cart and menu */
+@media (max-width: 519px) {
+  .menu-btn .menu-word { display: none; }
+  .brand-name { white-space: nowrap; font-size: .95rem; letter-spacing: .22em; }
+  .site-header .wrap { gap: 10px; }
+}
+@media (max-width: 359px) { .brand-name { font-size: .82rem; letter-spacing: .16em; } .brand img { width: 36px; height: 36px; } }
