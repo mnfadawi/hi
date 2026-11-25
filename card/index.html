@@ -4,66 +4,66 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Sahara Bites | Digital Business Card</title>
-  <meta name="description" content="Sahara Bites: authentic premium Dubai chocolate in Torrance, CA. Text 424-362-9312, email, Instagram, or save our contact in one tap.">
-  <meta name="theme-color" content="#1f120b">
+  <meta name="description" content="Sahara Bites: authentic Dubai chocolate, made in the UAE. Text 424-362-9312, email, Instagram, or save our contact in one tap. Local delivery and shipping.">
+  <meta name="theme-color" content="#ffffff">
   <link rel="canonical" href="https://saharabites.com/card/">
   <meta property="og:type" content="profile">
   <meta property="og:title" content="Sahara Bites — Dubai Chocolate">
-  <meta property="og:description" content="Authentic Dubai chocolate · Torrance, CA · Text 424-362-9312">
+  <meta property="og:description" content="Authentic Dubai chocolate · Local delivery & shipping · Text 424-362-9312">
   <meta property="og:url" content="https://saharabites.com/card/">
   <meta property="og:image" content="https://saharabites.com/images/share.jpg">
   <link rel="icon" type="image/png" href="../images/logo.png">
   <link rel="apple-touch-icon" href="../images/logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;600&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..600&family=Jost:wght@400;500&display=swap">
   <link rel="stylesheet" href="../styles.css">
   <style>
-    body {
-      min-height: 100vh; min-height: 100dvh;
-      background:
-        radial-gradient(ellipse at 50% -10%, rgba(156,191,106,.22), transparent 55%),
-        radial-gradient(ellipse at 50% 110%, rgba(212,175,90,.2), transparent 55%),
-        var(--choc-900);
-      color: var(--cream); display: flex; justify-content: center;
-    }
+    body { min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; }
+    .card-photo { height: 200px; background: var(--choc); overflow: hidden; }
+    .card-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; }
     .card {
-      width: 100%; max-width: 420px;
-      padding: max(36px, env(safe-area-inset-top)) 20px max(28px, env(safe-area-inset-bottom));
-      text-align: center; display: flex; flex-direction: column; align-items: center;
+      width: 100%; max-width: 440px; margin: 0 auto; flex: 1;
+      padding: 0 max(20px, env(safe-area-inset-right, 0px)) max(28px, env(safe-area-inset-bottom, 0px)) max(20px, env(safe-area-inset-left, 0px));
+      display: flex; flex-direction: column; align-items: center; text-align: center;
     }
-    .card h1 { font-size: 2.6rem; color: var(--cream); margin: 16px 0 4px; }
-    .tagline { color: var(--gold); font-family: var(--serif); font-style: italic; font-size: 1.25rem; margin: 0; }
-    .where { color: var(--cream-2); font-size: .92rem; margin: 6px 0 24px; opacity: .85; }
-    .actions { width: 100%; display: grid; gap: 12px; }
-    .actions .btn { width: 100%; min-height: 56px; font-size: 1.05rem; }
-    .fine { font-size: .9rem; color: var(--pistachio); font-weight: 600; margin-top: 20px; }
-    .site-link { margin-top: 10px; color: var(--gold-soft); font-size: .92rem; }
+    .card-logo { width: 104px; height: 104px; border-radius: 50%; margin-top: -52px; background: var(--white); border: 3px solid var(--white); box-shadow: 0 6px 20px rgba(30,22,17,.18); object-fit: cover; }
+    .card .brand-name { margin-top: 18px; font-size: 1.15rem; }
+    .card h1 { font-family: var(--display); font-weight: 500; font-size: 2rem; line-height: 1.1; margin-top: 10px; }
+    .card .sub { color: var(--muted); margin-top: 8px; font-size: .95rem; }
+    .actions { width: 100%; display: grid; gap: 10px; margin-top: 26px; }
+    .actions .btn { width: 100%; min-height: 54px; }
+    .actions [data-icon] { display: inline-flex; }
+    .fine { margin-top: 18px; font-weight: 500; }
+    .links { margin-top: 18px; display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; font-size: .92rem; }
   </style>
 </head>
 <body>
+  <div class="announce">Order anytime · Local delivery · Shipping available</div>
+  <div class="card-photo"><img src="../images/hero-tall.jpg" alt="Sahara Bites Dubai Chocolate in front of the Dubai skyline"></div>
   <main class="card">
-    <span class="logo-slot logo-slot--lg" role="img" aria-label="Sahara Bites logo">SB<img src="../images/logo.png" alt="" onerror="this.remove()"></span>
-
-    <h1>Sahara Bites</h1>
-    <p class="tagline">Authentic premium Dubai chocolate</p>
-    <p class="where">Pistachio · Biscoff · Dark · Mango<br>Torrance, CA</p>
+    <img class="card-logo" src="../images/logo.png" alt="Sahara Bites logo" width="104" height="104">
+    <span class="brand-name">Sahara Bites</span>
+    <h1>Authentic Dubai chocolate</h1>
+    <p class="sub">Made in the UAE · Torrance, CA<br>Local delivery in the South Bay · Shipping available</p>
 
     <!-- Links come from site.js. TikTok hides itself until a handle is added there. -->
     <div class="actions">
-      <a class="btn btn--gold" data-link="sms" href="sms:+14243629312"><span data-icon="sms"></span>Text&nbsp;<span data-text="phone">424-362-9312</span></a>
-      <a class="btn btn--outline" data-link="email" href="mailto:mnfadawi@gmail.com"><span data-icon="email"></span>Email</a>
-      <a class="btn btn--pistachio" data-link="instagram" href="https://www.instagram.com/premiumdubaichocolate/" rel="noopener"><span data-icon="instagram"></span>Instagram</a>
-      <a class="btn btn--outline" data-link="tiktok" href="#" rel="noopener"><span data-icon="tiktok"></span>TikTok</a>
-      <a class="btn btn--outline" href="../sahara-bites.vcf" download="Sahara-Bites.vcf">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6M22 11h-6"/></svg>
+      <a class="btn btn-dark" data-link="sms" href="sms:+14243629312"><span data-icon="sms"></span>Text&nbsp;<span data-text="phone">424-362-9312</span></a>
+      <a class="btn btn-line" data-link="email" href="mailto:mnfadawi@gmail.com"><span data-icon="email"></span>Email</a>
+      <a class="btn btn-line" data-link="instagram" href="https://www.instagram.com/premiumdubaichocolate/" rel="noopener"><span data-icon="instagram"></span>Instagram</a>
+      <a class="btn btn-line" data-link="tiktok" href="#" rel="noopener"><span data-icon="tiktok"></span>TikTok</a>
+      <a class="btn btn-lime" href="../sahara-bites.vcf" download="Sahara-Bites.vcf">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6M22 11h-6"/></svg>
         Save Contact
       </a>
     </div>
 
     <p class="fine">Text only, please — no calls.</p>
-    <a class="btn btn--gold" style="margin-top:8px;width:100%" href="../order/">Order chocolate</a>
-    <a class="site-link" href="../">Visit saharabites.com →</a>
+    <div class="links">
+      <a class="link-arrow" href="../order/">Order online</a>
+      <a class="link-arrow" href="../menu/">See the menu</a>
+    </div>
   </main>
   <script src="../site.js"></script>
 </body>
