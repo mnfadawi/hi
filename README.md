@@ -1,43 +1,40 @@
-# Sahara Bites website
+# Sahara Bites — saharabites.com
 
-Handmade Dubai chocolate, Torrance, CA. Plain HTML and CSS: no frameworks and no build step.
+The Dubai chocolate website for Sahara Bites (Torrance, CA). It's plain HTML, CSS and one small JavaScript file: no frameworks and no build step. It's hosted free on GitHub Pages.
 
-| File | What it is |
+## What's where
+
+| File / folder | What it is |
 |---|---|
-| `index.html` | Main page: Home, Menu, Events, About, Contact/Order |
-| `card/index.html` | Digital business card at `/card`. Point the NFC keychain here. |
-| `sahara-bites.vcf` | The "Save Contact" file |
-| `styles.css` | All colors and styles. Colors are at the top. |
-| `images/` | Put your logo and product photos here |
+| `site.js` | **The settings file.** Phone, email, Instagram, TikTok, the hamburger menu list and the Stripe links. |
+| `index.html` | Home page, all about the Dubai chocolate |
+| `menu/` | Flavors, sizes and prices |
+| `order/` | Buy Now buttons (Stripe) and ordering by text |
+| `contact/` | Text, email and social links |
+| `coming-soon/` | Example page. Copy it to make new pages. |
+| `card/` | Digital business card. The NFC keychain points to `saharabites.com/card` |
+| `sahara-bites.vcf` | The "Save Contact" file on the card page |
+| `styles.css` | Colors and styles. Colors are at the top. |
+| `images/` | Logo and product photos |
 | `sitemap.xml`, `robots.txt` | Help Google find the pages |
-| `404.html` | Shown when someone visits a page that doesn't exist |
 
-## 1. Business info used on the site
+## Change your phone, email, Instagram or TikTok
+Open `site.js` and edit the lines at the top. The footer, contact page and card page all update automatically. The TikTok button stays hidden until `tiktok:` has a handle.
+(Also update `sahara-bites.vcf` so "Save Contact" has the same info.)
 
-Gathered from the earlier Sahara Bites flyer, menu and Fun Fair slideshow work:
+## Add a new page (like Chamoy, Food or Clothes)
+1. Copy the `coming-soon` folder and rename the copy, like `chamoy`.
+2. Open `chamoy/index.html`. Change the `<title>`, the `description`, the two `saharabites.com/coming-soon/` addresses, and the words on the page.
+3. In `site.js`, add one line to `pages`: `{ title: "Chamoy", href: "chamoy/" },`
+4. In `sitemap.xml`, add: `<url><loc>https://saharabites.com/chamoy/</loc></url>`
 
-- Instagram: **@premiumdubaichocolate**
-- Text only: **(424) 362-9312**
-- Menu: Pistachio 55g $5 / 100g $8 / 120g $10 / 200g $12; Biscoff/Lotus, Dark, Mango 200g $12. Each size has a 2-for deal ($9 / $15 / $18 / $20).
-- Payments: Cash, Card (Square), Apple Pay, Google Pay, Zelle, Cash App. Account names are left off on purpose.
+## Stripe Buy Now buttons
+Each button on the Order page has a name, like `pistachio-55`. Paste its Stripe Payment Link next to that name in the `stripe:` list in `site.js`. A button with no link automatically becomes "Text to order," so nothing is ever broken.
 
-To change a price, edit `index.html` under `MENU`. To add an event, edit it under `EVENTS`.
-
-**Email:** the Email button on `/card` is turned off because there is no business email yet. To turn it on, open `card/index.html`, replace `hello@example.com`, and delete the `<!--` and `-->` lines around the button.
-
-## 2. Photos (`images/` folder)
-
-| File | Where it shows |
-|---|---|
-| `logo.png` | Crest cropped from the box: header, card page, browser tab |
-| `hero.jpg` | Top of the home page |
-| `pistachio.jpg` | Pistachio menu card |
-| `biscoff.jpg`, `dark.jpg`, `mango.jpg` | **Not added yet.** Until they are, the menu shows a colored box. Use a 4:3 photo, like 1200x900. |
-| `about.jpg` | About section |
-| `share.jpg` | Preview picture when the link is shared (1200x630) |
-
-Keep each photo under about 300 KB. https://squoosh.app shrinks photos for free.
-
-## 3. When you buy a custom domain
-
-Replace `https://mnfadawi.github.io/sahara-bites/` with `https://saharabites.com/` (or whatever your domain is) everywhere. In `404.html`, change `/sahara-bites/` to `/`.
+## Prices, events, photos
+- **Prices:** `menu/index.html` and `order/index.html`. Change a price in both places, and in Stripe too.
+- **Events:** the "Upcoming events" section of `index.html`.
+- **Photos:** put them in `images/` with these names. Until they're added, a colored box shows instead.
+  - `biscoff.jpg`, `dark.jpg`, `mango.jpg`, `chamoy.jpg`: 4:3 shape, like 1200x900
+  - Already added: `logo.png`, `hero.jpg`, `pistachio.jpg`, `about.jpg`, `share.jpg`
+  - Keep each photo under about 300 KB. https://squoosh.app shrinks photos for free.

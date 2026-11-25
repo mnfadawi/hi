@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mnfadawi.github.io/sahara-bites/sitemap.xml
+Sitemap: https://saharabites.com/sitemap.xml
