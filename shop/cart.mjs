@@ -112,11 +112,11 @@ function render() {
         "<h2>Order summary</h2>" +
         '<div class="sum-row"><span>Subtotal (' + cart.count + (cart.count === 1 ? " item" : " items") + ')</span><span class="price">' + money(cart.subtotal) + "</span></div>" +
         deals +
-        '<div class="sum-row"><span>Shipping</span><span>Added at checkout</span></div>' +
-        '<div class="sum-row sum-total"><span>Total</span><span class="price">' + money(cart.total) + "</span></div>" +
+        '<div class="sum-row"><span>Shipping</span><span class="price">' + money(cart.shipping) + "</span></div>" +
+        '<div class="sum-row sum-total"><span>Total</span><span class="price">' + money(cart.grandTotal) + "</span></div>" +
         (cart.discounts.length ? '<p class="sum-save">You save ' + money(cart.discountTotal) + " with deals.</p>" : '<p class="sum-hint">Tip: any 2 of the same size get the 2-for price.</p>') +
         '<button type="button" class="btn btn-dark btn-full" id="checkout-btn">Checkout securely</button>' +
-        '<p class="sum-note">You\'ll pay on Square\'s secure checkout page: any card, Apple Pay, Google Pay or Cash App Pay. Square asks for your shipping address.</p>' +
+        '<p class="sum-note">You\'ll pay on Square\'s secure checkout page: any card, Apple Pay, Google Pay or Cash App Pay. Square asks for your shipping address. We ship with the carrier we choose; shipping is based on how many items you order.</p>' +
         '<p class="sum-note"><strong>All sales are final.</strong> Our products are food and can\'t be returned. If something you paid for is sold out, we\'ll refund that item.</p>' +
         '<p class="sum-status" id="checkout-status" role="alert" hidden></p>' +
       "</aside>" +

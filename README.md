@@ -35,7 +35,7 @@ Open `site.js` and edit the lines at the top. The footer, contact page and card 
 ## How ordering works
 1. Customers tap **Add to cart**. The cart works out the total and applies deals automatically (any 2 of the same size get the 2-for price).
 2. **Checkout securely** sends only product ids and quantities to `functions/api/checkout.js`. That code looks up the real prices, applies the deals again, and asks Square for a checkout page listing every item, quantity and discount.
-3. The customer pays on Square (any card, Apple Pay, Google Pay, Cash App Pay) and enters a shipping address. Square adds the shipping fee.
+3. The customer pays on Square (any card, Apple Pay, Google Pay, Cash App Pay) and enters a shipping address. The shipping fee from `shop/catalog.mjs` is added.
 4. The order and payment are saved in your Square account; Square pays out to your bank (or Cash App account/routing number).
 5. The customer lands on the thank-you page and the cart empties.
 
@@ -44,13 +44,13 @@ Open `site.js` and edit the lines at the top. The footer, contact page and card 
 2. **Cloudflare:** create a free account at dash.cloudflare.com → Workers & Pages → Create → Pages → upload this folder (or connect the GitHub repo).
 3. In the Pages project → Settings → Variables and Secrets, add:
    - `SQUARE_ACCESS_TOKEN` (as a **secret**), `SQUARE_LOCATION_ID`, `SQUARE_ENV` = `production`,
-   - `SHIPPING_FEE_CENTS` (e.g. `800` for $8), `SITE_URL` = `https://saharabites.com`.
+   - `SITE_URL` = `https://saharabites.com`.
 4. In `site.js`, set `checkoutLive: true` and upload again.
 5. Connect the domain: Pages project → Custom domains → add `saharabites.com`, then follow the DNS steps Cloudflare shows for GoDaddy.
 6. **Test with real money:** buy a $5 bar with your own card, check the order and payment show up in Square, then refund it in Square.
 
 ## Products and prices
-Edit `shop/catalog.mjs`. Prices are in cents (`1200` = $12). Each product has an `id`; its Add to cart button uses `data-add="that-id"`. Deals are in the `deals` list at the bottom.
+Edit `shop/catalog.mjs`. Prices are in cents (`1200` = $12). Each product has an `id`; its Add to cart button uses `data-add="that-id"`. Deals are in the `deals` list. Shipping amounts are in the `shipping` list ($10 for 1–3 items, $15 for 4+).
 
 ## Prices, events, photos
 - **Prices:** change them in `shop/catalog.mjs` and in the words on the collection page.

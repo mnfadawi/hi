@@ -38,11 +38,19 @@ export function priceCart(catalog, items) {
 
   const subtotal = lines.reduce((s, l) => s + l.amount, 0);
   const discountTotal = discounts.reduce((s, d) => s + d.amount, 0);
+  const count = lines.reduce((s, l) => s + l.qty, 0);
+  const shipping = shippingFor(catalog, count);
   return {
-    lines, discounts, errors,
-    count: lines.reduce((s, l) => s + l.qty, 0),
-    subtotal, discountTotal, total: subtotal - discountTotal
+    lines, discounts, errors, count,
+    subtotal, discountTotal, total: subtotal - discountTotal,
+    shipping, grandTotal: subtotal - discountTotal + shipping
   };
+}
+
+export function shippingFor(catalog, count) {
+  if (!count || !catalog.shipping) return 0;
+  const tier = catalog.shipping.find((t) => t.upToItems === null || count <= t.upToItems);
+  return tier ? tier.fee : 0;
 }
 
 export function money(cents) {

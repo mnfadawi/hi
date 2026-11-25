@@ -10,7 +10,6 @@
      SQUARE_ACCESS_TOKEN  (secret)   your Square access token
      SQUARE_LOCATION_ID              your Square location id
      SQUARE_ENV                      "production" (real money) or "sandbox" (test)
-     SHIPPING_FEE_CENTS              flat shipping fee in cents, e.g. 800 = $8
      SITE_URL                        https://saharabites.com
    ===================================================================== */
 import { CATALOG } from "../../shop/catalog.mjs";
@@ -51,8 +50,7 @@ export function buildSquareRequest(cart, env, idempotencyKey) {
     allow_tipping: false,
     accepted_payment_methods: { apple_pay: true, google_pay: true, cash_app_pay: true }
   };
-  const fee = parseInt(env.SHIPPING_FEE_CENTS, 10);
-  if (fee > 0) checkout_options.shipping_fee = { name: "Shipping", charge: { amount: fee, currency } };
+  if (cart.shipping > 0) checkout_options.shipping_fee = { name: "Shipping", charge: { amount: cart.shipping, currency } };
 
   return {
     idempotency_key: idempotencyKey,
@@ -107,7 +105,7 @@ export async function onRequestPost({ request, env }) {
     console.log("Square error", res.status, JSON.stringify(data.errors || data));
     return json({ error: "Checkout is having trouble right now. Please try again in a minute." }, 502);
   }
-  return json({ url: data.payment_link.url, total: cart.total });
+  return json({ url: data.payment_link.url, total: cart.grandTotal });
 }
 
 export function onRequest() {
