@@ -12,29 +12,31 @@ Handmade Dubai chocolate, Torrance, CA. Plain HTML and CSS: no frameworks and no
 | `sitemap.xml`, `robots.txt` | Help Google find the pages |
 | `404.html` | Shown when someone visits a page that doesn't exist |
 
-## 1. Replace the placeholders (find & replace in every file)
+## 1. Business info used on the site
 
-| Find | Replace with |
+Gathered from the earlier Sahara Bites flyer, menu and Fun Fair slideshow work:
+
+- Instagram: **@premiumdubaichocolate**
+- Text only: **(424) 362-9312**
+- Menu: Pistachio 55g $5 / 100g $8 / 120g $10 / 200g $12; Biscoff/Lotus, Dark, Mango 200g $12. Each size has a 2-for deal ($9 / $15 / $18 / $20).
+- Payments: Cash, Card (Square), Apple Pay, Google Pay, Zelle, Cash App. Account names are left off on purpose.
+
+To change a price, edit `index.html` under `MENU`. To add an event, edit it under `EVENTS`.
+
+**Email:** the Email button on `/card` is turned off because there is no business email yet. To turn it on, open `card/index.html`, replace `hello@example.com`, and delete the `<!--` and `-->` lines around the button.
+
+## 2. Photos (`images/` folder)
+
+| File | Where it shows |
 |---|---|
-| `+15555555555` | Your business phone, like `+13105551234` |
-| `hello@example.com` | Your business email |
-| `YOURHANDLE` | Your Instagram handle, without the @ |
-| `$00` | Each product's price (in `index.html`) |
-| `Date` / `TBA` | Event month (like `Dec`) and day (like `14`) |
+| `logo.png` | Crest cropped from the box: header, card page, browser tab |
+| `hero.jpg` | Top of the home page |
+| `pistachio.jpg` | Pistachio menu card |
+| `biscoff.jpg`, `dark.jpg`, `mango.jpg` | **Not added yet.** Until they are, the menu shows a colored box. Use a 4:3 photo, like 1200x900. |
+| `about.jpg` | About section |
+| `share.jpg` | Preview picture when the link is shared (1200x630) |
 
-Product names and descriptions are in `index.html` under `MENU`. Copy an `<article>` block to add a product, or delete one to remove it.
-
-## 2. Photos (put them in `images/` with these exact names)
-
-| File name | Where it shows | Best shape |
-|---|---|---|
-| `logo.png` | Header, business card, browser tab | Square, 512×512 |
-| `hero.jpg` | Top of the home page | Square, 1200×1200 |
-| `classic-bar.jpg`, `dark-bar.jpg`, `bites-box.jpg` | Menu cards | 4:3, like 1200×900 |
-| `about.jpg` | About section | 4:3 |
-| `share.jpg` | Preview picture when the link is shared in a text | 1200×630 |
-
-Keep each photo under about 300 KB so the site loads fast on phones. Squoosh (https://squoosh.app) shrinks photos for free. Until you add a photo, the page shows a labeled placeholder box in its spot.
+Keep each photo under about 300 KB. https://squoosh.app shrinks photos for free.
 
 ## 3. When you buy a custom domain
 

@@ -200,3 +200,32 @@ p { margin: 0 0 1em; }
 
 :focus-visible { outline: 3px solid var(--pistachio); outline-offset: 2px; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+
+/* ---------- Real menu additions ---------- */
+.menu-grid--4 { grid-template-columns: 1fr; }
+@media (min-width: 640px) { .menu-grid--4 { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 960px) { .menu-grid--4 { grid-template-columns: repeat(4, 1fr); } }
+.photo--white { background: #fff; }
+.photo--swatch { color: #fff; font-family: var(--serif); font-size: 2.1rem; font-weight: 700; }
+.photo--swatch::before { opacity: 1; text-shadow: 0 2px 10px rgba(0,0,0,.25); }
+.swatch-biscoff { background: radial-gradient(circle at 30% 25%, #e0a85e, #a8642a 70%); }
+.swatch-dark    { background: radial-gradient(circle at 30% 25%, #6b4430, #1f120b 75%); }
+.swatch-mango   { background: radial-gradient(circle at 30% 25%, #ffc24a, #e5791b 75%); }
+.sizes { list-style: none; padding: 0; margin: 12px 0 0; font-size: .95rem; }
+.sizes li { display: flex; justify-content: space-between; gap: 8px; padding: 7px 0; border-bottom: 1px dashed var(--cream-2); }
+.sizes li:last-child { border-bottom: 0; }
+.sizes b { font-family: var(--serif); font-size: 1.2rem; color: var(--choc-500); }
+.sizes small { color: var(--pistachio-deep); font-weight: 600; }
+.deal {
+  margin-top: 28px; border-radius: var(--radius); padding: 22px 24px;
+  background: var(--choc-800); color: var(--cream);
+  display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px;
+  border: 1px solid rgba(212,175,90,.4);
+}
+.deal strong { font-family: var(--serif); font-size: 2rem; color: var(--gold); line-height: 1; }
+.deal span { color: var(--cream-2); }
+.pay { list-style: none; padding: 0; margin: 14px 0 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.pay li { background: #fff; border-radius: 999px; padding: 6px 14px; font-size: .88rem; font-weight: 600; }
+.event--past { opacity: .7; }
+.event--past .event-date { background: var(--cream-2); }
+.price, .sizes b, .deal strong, .event-date .d { font-variant-numeric: lining-nums; }
