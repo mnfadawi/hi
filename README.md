@@ -12,7 +12,7 @@ The Sahara Bites online shop (Torrance, CA). Each product line is its own collec
 | `functions/api/checkout.js` | Secure checkout: re-checks prices and creates the itemized Square order |
 | `cart/`, `thank-you/` | The cart page, and the page customers see after paying |
 | `index.html` | Home page: the shop, with all collections |
-| `dubai-chocolate/` | Dubai chocolate collection: flavors, prices, Buy now buttons, deals |
+| `dubai-chocolate/` | Dubai chocolate collection: flavors, prices, Add to cart buttons, deals |
 | `chamoy/` | Coming-soon page (copy it for any product line that isn't ready) |
 | `contact/` | Text, email and social links |
 | `card/` | Digital business card. The NFC keychain points to `saharabites.com/card` |
@@ -28,7 +28,7 @@ Open `site.js` and edit the lines at the top. The footer, contact page and card 
 ## Add a new collection (like Chamoy, Food or Clothes)
 1. Copy the `dubai-chocolate` folder for a full shop page, or the `chamoy` folder for a coming-soon page. Rename the copy, like `clothes`.
 2. In the copy, change the `<title>`, the `description`, the two `saharabites.com/...` addresses, the words and the products.
-3. For each new Buy now button, use a new `data-buy` name and add it with its checkout link to the `checkout:` list in `site.js`.
+3. Add each new product to `shop/catalog.mjs` and give its button `data-add="that-id"`.
 4. In `site.js`, add one line to `pages`: `{ title: "Clothes", href: "clothes/" },`
 5. Add a card for it in the Collections section of `index.html`, and add its address to `sitemap.xml`.
 
