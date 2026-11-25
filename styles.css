@@ -358,3 +358,38 @@ button { font: inherit; }
   .split { grid-template-columns: 1fr 1fr; gap: 32px; }
   .split-media { max-height: 80vh; aspect-ratio: 1 / 1; }
 }
+
+/* ---------- Collections (home) ---------- */
+.collections { display: grid; gap: 36px 20px; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 600px) { .collections { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 960px) { .collections { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px 24px; } }
+.collection { position: relative; display: flex; flex-direction: column; gap: 6px; text-decoration: none; min-width: 0; }
+.collection .product-media { aspect-ratio: 4 / 3; margin-bottom: 10px; }
+.collection h3 { font-family: var(--display); font-size: 1.7rem; line-height: 1.1; font-variation-settings: "opsz" 18; }
+.collection .meta { color: var(--muted); font-size: .95rem; }
+.collection:hover .product-media > img { transform: scale(1.03); }
+.more-tile { display: grid; place-items: center; background: var(--choc); }
+.more-tile span { font: 500 1.6rem/1.15 var(--display); color: var(--lime); text-align: center; font-variation-settings: "opsz" 18; }
+
+/* ---------- Buy rows (collection pages) ---------- */
+.buy-list { list-style: none; margin: 4px 0 0; padding: 0; border-top: 1px solid var(--line); }
+.buy-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 10px 16px; align-items: center; padding: 14px 0; border-bottom: 1px solid var(--line); }
+.buy-size { font-weight: 500; }
+.buy-row .price { font-weight: 500; text-align: right; }
+.buy-row .btn { grid-column: 1 / -1; }
+@media (min-width: 520px) {
+  .buy-row { grid-template-columns: minmax(0, 1fr) 70px 160px; }
+  .buy-row .btn { grid-column: 3; }
+}
+.deal-tile { aspect-ratio: 1 / 1; background: var(--choc); color: var(--white); display: grid; align-content: center; justify-items: center; gap: 10px; text-align: center; padding: 24px; }
+.deal-tile b { font: 500 clamp(3rem, 9vw, 5rem)/1 var(--display); font-variation-settings: "opsz" 18; color: var(--white); }
+.deal-tile > span:last-child { color: #d9cfc6; }
+@media (max-width: 759px) { .deal-tile { aspect-ratio: auto; padding-block: 40px; } }
+/* Collection hero: square photo */
+@media (min-width: 900px) { .hero--collection { height: clamp(480px, calc(100vh - 110px), 640px); } }
+@media (orientation: landscape) and (max-height: 500px) and (min-width: 600px) {
+  .hero h1 { font-size: 2.1rem; }
+  .hero .body-lg { font-size: .95rem; }
+  .hero-copy { gap: 10px; padding-top: 20px; padding-bottom: 20px; }
+  .hero .btn { min-height: 44px; }
+}

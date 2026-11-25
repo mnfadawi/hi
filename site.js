@@ -11,17 +11,18 @@ var SITE = {
   instagram:    "premiumdubaichocolate", // handle without the @
   tiktok:       "",                      // handle without the @ (leave "" to hide TikTok)
 
-  /* ----- MENU (the button at the top right) -----
-     To add a page: copy the "coming-soon" folder, rename it (like "chamoy"),
-     edit the words inside, then add ONE line here, like:
-       { title: "Chamoy", href: "chamoy/" },
+  /* ----- MENU -----
+     Each collection (Dubai chocolate, chamoy, clothes...) is its own page.
+     To add one: copy the "dubai-chocolate" folder (a full shop page) or the
+     "chamoy" folder (a coming-soon page), rename it, edit the words inside,
+     then add ONE line here, like:
+       { title: "Clothes", href: "clothes/" },
      Add  soon: true  to show a small "Coming soon" tag next to it. */
   pages: [
-    { title: "Home",    href: "" },
-    { title: "Menu",    href: "menu/" },
-    { title: "Order",   href: "order/" },
-    { title: "Contact", href: "contact/" },
-    { title: "Chamoy",  href: "coming-soon/", soon: true }
+    { title: "Home",            href: "" },
+    { title: "Dubai Chocolate", href: "dubai-chocolate/" },
+    { title: "Chamoy",          href: "chamoy/", soon: true },
+    { title: "Contact",         href: "contact/" }
   ],
 
   /* ----- STRIPE "BUY NOW" LINKS -----
@@ -57,7 +58,8 @@ var SITE = {
   if (!PRETTY) {
     document.querySelectorAll("a[href]").forEach(function (a) {
       var h = a.getAttribute("href");
-      if (h && /^(\.\.\/|\.\/|[a-z-]+\/)+$/i.test(h)) a.setAttribute("href", h + "index.html");
+      var m = h && h.match(/^((?:\.\.\/|\.\/|[a-z-]+\/)+)(#.*)?$/i);
+      if (m) a.setAttribute("href", m[1] + "index.html" + (m[2] || ""));
     });
   }
 
@@ -96,7 +98,7 @@ var SITE = {
     var top = document.createElement("nav");
     top.className = "top-nav";
     top.setAttribute("aria-label", "Main");
-    top.innerHTML = SITE.pages.filter(function (p) { return p.href !== "order/"; }).map(function (p) {  // Order has its own button
+    top.innerHTML = SITE.pages.map(function (p) {
       var url = new URL(p.href, ROOT).href;
       return '<a href="' + pageUrl(url) + '"' + (url === here ? ' aria-current="page"' : "") + ">" + p.title +
              (p.soon ? ' <span class="soon">· Soon</span>' : "") + "</a>";
@@ -135,9 +137,9 @@ var SITE = {
       '<div class="wrap">' +
         '<div class="footer-grid">' +
           '<div class="f-brand"><span class="brand-name">Sahara Bites</span>' +
-            "<p>Authentic Dubai chocolate, made in the UAE. Order anytime. Local delivery in the South Bay, or we ship it to you.</p>" +
-            '<p>Follow @" + SITE.instagram + " on Instagram for updates and our next event.</p><p class="f-note">Text only, please — no calls.</p></div>' +
-          '<div class="f-col"><h4>Shop</h4><ul>' + shop + "</ul></div>" +
+            "<p>A small shop from Torrance, CA. Now selling authentic Dubai chocolate, with more on the way. Order online anytime; shipping available.</p>" +
+            '<p>Follow @' + SITE.instagram + ' on Instagram for updates and our next event.</p><p class="f-note">Text only, please — no calls.</p></div>' +
+          '<div class="f-col"><h4>Pages</h4><ul>' + shop + "</ul></div>" +
           '<div class="f-col"><h4>Contact</h4><ul>' + contact + "</ul></div>" +
         "</div>" +
         '<div class="f-bottom"><span>&copy; ' + new Date().getFullYear() + " Sahara Bites · Torrance, CA</span>" +
@@ -166,7 +168,7 @@ var SITE = {
       el.href = "#";
       el.addEventListener("click", function (e) {
         e.preventDefault();
-        var row = el.closest(".order-row, .product") || el.parentNode;
+        var row = el.closest(".buy-row, .order-row, .product") || el.parentNode;
         if (row.querySelector(".buy-note")) return;
         var note = document.createElement("p");
         note.className = "buy-note";
