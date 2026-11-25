@@ -90,6 +90,20 @@ var SITE = {
     html += '<li class="drawer-note">Text ' + SITE.phoneDisplay + ' · Text only, please — no calls.</li>';
     nav.innerHTML = html + "</ul>";
   }
+  /* Computer menu bar (shown on wide screens by styles.css) */
+  var headerWrap = document.querySelector(".site-header .wrap");
+  if (headerWrap && nav) {
+    var top = document.createElement("nav");
+    top.className = "top-nav";
+    top.setAttribute("aria-label", "Main");
+    top.innerHTML = SITE.pages.filter(function (p) { return p.href !== "order/"; }).map(function (p) {  // Order has its own button
+      var url = new URL(p.href, ROOT).href;
+      return '<a href="' + pageUrl(url) + '"' + (url === here ? ' aria-current="page"' : "") + ">" + p.title +
+             (p.soon ? ' <span class="soon">· Soon</span>' : "") + "</a>";
+    }).join("");
+    var orderBtn = headerWrap.querySelector(".header-order");
+    headerWrap.insertBefore(top, orderBtn || btn);
+  }
   if (btn && nav) {
     btn.hidden = false;
     var setOpen = function (open) {

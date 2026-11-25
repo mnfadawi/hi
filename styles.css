@@ -283,3 +283,78 @@ button { font: inherit; }
 .buy-note { grid-column: 1 / -1; margin-top: 10px; padding: 12px 14px; background: #f4f6d6; font-size: .92rem; }
 .buy-note a { font-weight: 500; }
 .card-cta { margin-top: 4px; font: 500 .76rem/1 var(--sans); letter-spacing: .16em; text-transform: uppercase; text-decoration: underline; text-underline-offset: 4px; }
+
+/* ==========================================================
+   Every device: phones (portrait + landscape), iPads, laptops, big monitors
+   ========================================================== */
+/* Computer menu bar (filled by site.js). Phones and tablets use the Menu button. */
+.top-nav { display: none; }
+@media (min-width: 1024px) {
+  .top-nav { display: flex; align-items: center; gap: 4px; margin-right: 8px; }
+  .top-nav a { padding: 10px 14px; text-decoration: none; font: 500 .8rem/1 var(--sans); letter-spacing: .16em; text-transform: uppercase; color: var(--ink); }
+  .top-nav a:hover { color: var(--gold); }
+  .top-nav a[aria-current="page"] { color: var(--gold); }
+  .top-nav .soon { color: var(--muted); }
+  .site-header .menu-btn { display: none !important; }
+  .site-header .drawer { display: none !important; }
+}
+
+/* Stacked hero (phones, iPad portrait, landscape phones): keep the photo from taking over the screen */
+@media (max-width: 899px) {
+  .hero-media { aspect-ratio: auto; height: min(78vw, 62vh); min-height: 260px; }
+  .hero-media img { object-position: 50% 35%; }
+  .split-media { aspect-ratio: 4 / 3; max-height: 70vh; width: 100%; }
+}
+/* Landscape phones: short screens */
+@media (max-height: 500px) and (orientation: landscape) {
+  .hero-media { height: 75vh; }
+  .site-header { position: static; }
+  .drawer { max-height: none; }
+}
+/* iPad portrait and small laptops: give the hero copy room */
+@media (min-width: 600px) and (max-width: 899px) {
+  .hero-copy { padding-top: 48px; padding-bottom: 56px; }
+  .products { gap: 40px 24px; }
+  .facts { grid-template-columns: repeat(3, 1fr); }
+  .fact { padding: 24px 20px 24px 0; }
+  .fact + .fact { border-top: 0; border-left: 1px solid var(--line); padding-left: 20px; }
+}
+/* Big monitors: keep the hero from stretching across a 27" screen */
+@media (min-width: 1600px) {
+  .hero { max-width: 1600px; margin-left: auto; margin-right: auto; border-left: 1px solid var(--line); border-right: 1px solid var(--line); }
+  .hero-copy { padding-left: 72px; }
+  body { font-size: 18px; }
+}
+/* Hover effects only on devices with a mouse; touch screens skip them */
+@media (hover: none) {
+  .product:hover .product-media > img { transform: none; }
+  .btn-line:hover { background: transparent; color: var(--ink); }
+}
+/* Comfortable tap targets on touch screens */
+@media (pointer: coarse) {
+  .or-text { display: inline-flex; align-items: center; min-height: 40px; }
+  .link-arrow { display: inline-block; padding-block: 6px; }
+  .f-col a { min-height: 40px; }
+}
+/* Card page on tablets and computers */
+@media (min-width: 700px) { .card-photo { height: 280px; } }
+/* Computers: the top section fits the screen, so the info below starts in view */
+@media (min-width: 900px) { .hero { min-height: 0; height: clamp(520px, calc(100vh - 110px), 760px); } }
+.pack-band small { font-size: clamp(.6rem, 1.4vw, .66rem); }
+/* Small phones (iPhone SE and similar) */
+@media (max-width: 374px) {
+  .brand { gap: 10px; }
+  .brand img { width: 38px; height: 38px; }
+  .brand-name { font-size: .9rem; letter-spacing: .2em; white-space: nowrap; }
+  .menu-btn .menu-word { display: none; }
+  .announce { font-size: .72rem; letter-spacing: .02em; }
+}
+/* Phones turned sideways: photo and text side by side */
+@media (orientation: landscape) and (max-height: 500px) and (min-width: 600px) {
+  .hero { grid-template-columns: 1fr 1fr; }
+  .hero-media { order: 2; height: auto; min-height: 0; aspect-ratio: auto; }
+  .hero-copy { padding-top: 28px; padding-bottom: 28px; gap: 14px; }
+  .hero h1 { font-size: 2.6rem; }
+  .split { grid-template-columns: 1fr 1fr; gap: 32px; }
+  .split-media { max-height: 80vh; aspect-ratio: 1 / 1; }
+}
