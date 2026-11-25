@@ -1,6 +1,6 @@
 /* =====================================================================
    SAHARA BITES — SITE SETTINGS
-   The ONE file to edit for contact info, the menu, and Stripe links.
+   The ONE file to edit for contact info, the menu, and checkout links.
    Every page reads from here, so a change shows up on every page.
    ===================================================================== */
 var SITE = {
@@ -25,10 +25,11 @@ var SITE = {
     { title: "Contact",         href: "contact/" }
   ],
 
-  /* ----- STRIPE "BUY NOW" LINKS -----
-     Paste each Stripe Payment Link between the quotes.
-     If a link is empty, that button says "Text to order" instead. */
-  stripe: {
+  /* ----- "BUY NOW" CHECKOUT LINKS -----
+     Paste each checkout link (Square or Stripe payment link) between the quotes.
+     If a link is empty, the button explains that online checkout is almost
+     ready and offers "text us to order" instead. */
+  checkout: {
     "pistachio-55":    "",   // Pistachio Small 55g — $5
     "pistachio-100":   "",   // Pistachio Medium 100g — $8
     "pistachio-120":   "",   // Pistachio Medium-Large 120g — $10
@@ -158,11 +159,11 @@ var SITE = {
 
   /* ---- Buy buttons:  data-buy="pistachio-55" data-item="Pistachio Small 55g ($5)" ---- */
   document.querySelectorAll("[data-buy]").forEach(function (el) {
-    var link = SITE.stripe[el.getAttribute("data-buy")];
+    var link = SITE.checkout[el.getAttribute("data-buy")];
     var item = el.getAttribute("data-item");
     el.textContent = "Buy now";
     if (link) {
-      el.href = link;                       // goes to secure Stripe checkout
+      el.href = link;                       // goes to the secure checkout page (Square or Stripe)
     } else {
       // Checkout link not added yet: explain, and offer text as a backup
       el.href = "#";
