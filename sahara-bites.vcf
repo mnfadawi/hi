@@ -1,0 +1,13 @@
+BEGIN:VCARD
+VERSION:3.0
+N:;Sahara Bites;;;
+FN:Sahara Bites
+ORG:Sahara Bites
+TITLE:Handmade Dubai Chocolate
+TEL;TYPE=CELL,TEXT:+15555555555
+EMAIL;TYPE=INTERNET:hello@example.com
+URL:https://mnfadawi.github.io/sahara-bites/
+X-SOCIALPROFILE;TYPE=instagram:https://www.instagram.com/YOURHANDLE/
+ADR;TYPE=WORK:;;;Torrance;CA;;USA
+NOTE:Dubai chocolate (pistachio kunafa). Text only\, please - no calls.
+END:VCARD
