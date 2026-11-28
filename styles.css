@@ -449,3 +449,50 @@ button { font: inherit; }
   .site-header .wrap { gap: 10px; }
 }
 @media (max-width: 359px) { .brand-name { font-size: .82rem; letter-spacing: .16em; } .brand img { width: 36px; height: 36px; } }
+
+/* ---------- Menu & events showcase (home, right under the hero) ---------- */
+.showcase { background: var(--choc); color: var(--white); padding-block: clamp(40px, 7vw, 88px); }
+.show-grid { display: grid; gap: 22px; grid-template-areas: "head" "stage" "cap"; }
+@media (min-width: 900px) {
+  .show-grid { grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); grid-template-areas: "head stage" "cap stage"; column-gap: 64px; row-gap: 28px; align-content: center; }
+  .show-head { align-self: end; }
+  .show-cap { align-self: start; }
+}
+.show-head { grid-area: head; display: grid; gap: 12px; }
+.show-head .label { color: var(--lime); }
+.show-head h2 { font-family: var(--display); font-variation-settings: "opsz" 18; font-size: clamp(2rem, 5.5vw, 3.2rem); line-height: 1.06; letter-spacing: -.01em; }
+.show-stage { grid-area: stage; min-width: 0; }
+.show-cap { grid-area: cap; display: grid; gap: 22px; }
+.show-text { display: grid; gap: 6px; min-height: 6.2em; }
+.show-count { font: 500 .78rem/1 var(--sans); letter-spacing: .2em; color: var(--lime); font-variant-numeric: tabular-nums; }
+.show-text strong { font-family: var(--display); font-variation-settings: "opsz" 18; font-weight: 500; font-size: 1.6rem; line-height: 1.15; }
+.show-text span:last-child { color: #d9cfc6; }
+.show-actions { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; }
+.car-ctrls { display: flex; gap: 8px; }
+.car-btn { width: 44px; height: 44px; border-radius: 50%; border: 1px solid rgba(255,255,255,.35); background: transparent; color: var(--white); display: grid; place-items: center; cursor: pointer; transition: background .15s ease, border-color .15s ease; }
+.car-btn:hover { background: rgba(255,255,255,.1); border-color: var(--white); }
+.car-btn svg { width: 18px; height: 18px; }
+.carousel { position: relative; }
+.car-track { position: relative; display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; list-style: none; margin: 0; padding: 0; scrollbar-width: none; overscroll-behavior-x: contain; }
+.car-track::-webkit-scrollbar { display: none; }
+.car-slide { flex: 0 0 100%; min-width: 0; scroll-snap-align: start; }
+.show-frame { position: relative; aspect-ratio: 4 / 5; max-width: 100%; overflow: hidden; background: #140c08; box-shadow: 0 24px 60px -30px rgba(0,0,0,.7); }
+@media (min-width: 640px) and (max-width: 899px) { .show-frame { aspect-ratio: 1 / 1; } }
+@media (min-width: 900px) { .show-frame { aspect-ratio: 1 / 1; } }
+.show-frame::before { content: ""; position: absolute; inset: -12%; background: var(--bg) center / cover no-repeat; filter: blur(26px) brightness(.5) saturate(1.1); }
+.show-frame img { position: relative; width: 100%; height: 100%; object-fit: contain; }
+.car-dots { display: flex; justify-content: center; gap: 8px; margin-top: 16px; }
+.car-dots button { width: 8px; height: 8px; padding: 0; border: 0; border-radius: 50%; background: rgba(255,255,255,.3); cursor: pointer; transition: background .2s ease, width .2s ease; }
+.car-dots button[aria-current="true"] { background: var(--lime); width: 22px; border-radius: 4px; }
+@media (max-height: 500px) and (orientation: landscape) { .show-frame { aspect-ratio: 16 / 10; } }
+
+/* ---------- Family band + past events ---------- */
+.family-in { padding-block: clamp(48px, 8vw, 80px); display: grid; gap: 16px; max-width: 860px; }
+.family .label { color: var(--lime); }
+.family h2 { font-family: var(--display); font-variation-settings: "opsz" 18; font-size: clamp(2rem, 6vw, 3.2rem); line-height: 1.08; }
+.family p { color: #d9cfc6; font-size: 1.1rem; max-width: 40em; }
+.past-ev { margin-top: 8px; display: grid; gap: 10px; }
+.past-ev ul { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+.past-ev li { display: grid; gap: 2px; padding: 12px 0; border-bottom: 1px solid var(--line); }
+.past-ev li strong { font-weight: 500; }
+.past-ev li span { color: var(--muted); font-size: .92rem; }

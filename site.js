@@ -146,3 +146,87 @@ var SITE = {
 
 
 })();
+
+/* =====================================================================
+   Slideshow (menu & events): flips on its own every few seconds.
+   Pauses while someone touches/hovers it, when it's off screen,
+   or when the pause button is pressed. Swipe or arrows to move by hand.
+   ===================================================================== */
+(function () {
+  document.querySelectorAll(".carousel").forEach(function (car) {
+    var track = car.querySelector(".car-track");
+    var slides = Array.prototype.slice.call(car.querySelectorAll(".car-slide"));
+    var sec = car.closest("section") || car.parentNode;
+    var prev = sec.querySelector(".car-prev"), next = sec.querySelector(".car-next"), pauseBtn = sec.querySelector(".car-pause");
+    var dotsBox = car.querySelector(".car-dots");
+    var interval = parseInt(car.getAttribute("data-interval"), 10) || 4500;
+    if (!track || slides.length < 2) return;
+
+    function target(i) {
+      var s = slides[i];
+      var center = getComputedStyle(s).scrollSnapAlign.indexOf("center") !== -1;
+      var left = center ? s.offsetLeft - (track.clientWidth - s.offsetWidth) / 2 : s.offsetLeft;
+      return Math.max(0, Math.min(left, track.scrollWidth - track.clientWidth));
+    }
+    function current() {
+      var best = 0, dist = Infinity;
+      slides.forEach(function (_, i) { var d = Math.abs(target(i) - track.scrollLeft); if (d < dist) { dist = d; best = i; } });
+      return best;
+    }
+    function atEnd() { return track.scrollLeft >= track.scrollWidth - track.clientWidth - 4; }
+    function go(i) {
+      var n = slides.length;
+      i = (i + n) % n;
+      track.scrollTo({ left: target(i), behavior: "smooth" });
+    }
+
+    /* dots */
+    var dots = slides.map(function (_, i) {
+      var b = document.createElement("button");
+      b.type = "button"; b.tabIndex = -1;
+      b.setAttribute("aria-label", "Go to slide " + (i + 1));
+      b.addEventListener("click", function () { go(i); hold(); });
+      dotsBox && dotsBox.appendChild(b);
+      return b;
+    });
+    var ticking = false;
+    function mark() {
+      var c = atEnd() ? slides.length - 1 : current();
+      dots.forEach(function (d, i) { d.setAttribute("aria-current", i === c ? "true" : "false"); });
+      var t = sec.querySelector("[data-cap-title]"), sub = sec.querySelector("[data-cap-sub]"), cnt = sec.querySelector("[data-cap-count]");
+      if (t && slides[c].getAttribute("data-title")) t.innerHTML = slides[c].getAttribute("data-title");
+      if (sub && slides[c].getAttribute("data-sub")) sub.innerHTML = slides[c].getAttribute("data-sub");
+      if (cnt) cnt.textContent = String(c + 1).padStart(2, "0") + " / " + String(slides.length).padStart(2, "0");
+      ticking = false;
+    }
+    track.addEventListener("scroll", function () { if (!ticking) { ticking = true; requestAnimationFrame(mark); } }, { passive: true });
+    window.addEventListener("resize", mark);
+    mark();
+
+    /* autoplay */
+    var paused = false, hovering = false, visible = true, holdUntil = 0;
+    function hold() { holdUntil = Date.now() + 8000; }
+    function step() {
+      if (paused || hovering || !visible || document.hidden || Date.now() < holdUntil) return;
+      if (atEnd()) go(0); else go(current() + 1);
+    }
+    setInterval(step, interval);
+
+    prev && prev.addEventListener("click", function () { go(current() - 1); hold(); });
+    next && next.addEventListener("click", function () { if (atEnd()) go(0); else go(current() + 1); hold(); });
+    pauseBtn && pauseBtn.addEventListener("click", function () {
+      paused = !paused;
+      pauseBtn.setAttribute("aria-label", paused ? "Play slideshow" : "Pause slideshow");
+      pauseBtn.innerHTML = paused
+        ? '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg>'
+        : '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>';
+    });
+    car.addEventListener("mouseenter", function () { hovering = true; });
+    car.addEventListener("mouseleave", function () { hovering = false; });
+    car.addEventListener("touchstart", hold, { passive: true });
+    car.addEventListener("focusin", hold);
+    if ("IntersectionObserver" in window) {
+      new IntersectionObserver(function (e) { visible = e[0].isIntersecting; }, { threshold: 0.3 }).observe(car);
+    }
+  });
+})();
