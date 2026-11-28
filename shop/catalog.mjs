@@ -33,8 +33,8 @@ export const CATALOG = {
   /* Shipping: based on how many items are in the order (in cents).
      Change these numbers anytime; the cart and checkout update together. */
   shipping: [
-    { upToItems: 3,    fee: 1000 },   // 1–3 items: $10
-    { upToItems: null, fee: 1500 }    // 4 or more: $15
+    { upToItems: 3,    fee: 600 },    // 1–3 items: $6
+    { upToItems: null, fee: 1000 }    // 4 or more: $10
   ],
 
   maxQtyPerItem: 50

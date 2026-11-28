@@ -50,7 +50,7 @@ Open `site.js` and edit the lines at the top. The footer, contact page and card 
 6. **Test with real money:** buy a $5 bar with your own card, check the order and payment show up in Square, then refund it in Square.
 
 ## Products and prices
-Edit `shop/catalog.mjs`. Prices are in cents (`1200` = $12). Each product has an `id`; its Add to cart button uses `data-add="that-id"`. Deals are in the `deals` list. Shipping amounts are in the `shipping` list ($10 for 1–3 items, $15 for 4+).
+Edit `shop/catalog.mjs`. Prices are in cents (`1200` = $12). Each product has an `id`; its Add to cart button uses `data-add="that-id"`. Deals are in the `deals` list. Shipping amounts are in the `shipping` list ($6 for 1–3 items, $10 for 4+).
 
 ## Prices, events, photos
 - **Prices:** change them in `shop/catalog.mjs` and in the words on the collection page.
