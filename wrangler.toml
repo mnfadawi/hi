@@ -1,0 +1,15 @@
+# Cloudflare settings for the Sahara Bites website.
+name = "sahara-bites"
+main = "worker.js"
+compatibility_date = "2024-11-01"
+
+[assets]
+directory = "."
+binding = "ASSETS"
+html_handling = "auto-trailing-slash"
+not_found_handling = "404-page"
+
+[vars]
+SQUARE_LOCATION_ID = "L67CTDRJABFMT"
+SQUARE_ENV = "production"
+# SQUARE_ACCESS_TOKEN is a secret, added in the Cloudflare dashboard (never in this file).

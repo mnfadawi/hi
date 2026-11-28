@@ -10,7 +10,7 @@
      SQUARE_ACCESS_TOKEN  (secret)   your Square access token
      SQUARE_LOCATION_ID              your Square location id
      SQUARE_ENV                      "production" (real money) or "sandbox" (test)
-     SITE_URL                        https://saharabites.com
+     SITE_URL (optional)             https://saharabites.com (otherwise the current address is used)
    ===================================================================== */
 import { CATALOG } from "../../shop/catalog.mjs";
 import { priceCart } from "../../shop/pricing.mjs";
@@ -18,9 +18,9 @@ import { priceCart } from "../../shop/pricing.mjs";
 const json = (data, status = 200) =>
   new Response(JSON.stringify(data), { status, headers: { "content-type": "application/json", "cache-control": "no-store" } });
 
-export function buildSquareRequest(cart, env, idempotencyKey) {
+export function buildSquareRequest(cart, env, idempotencyKey, origin) {
   const currency = CATALOG.currency;
-  const site = (env.SITE_URL || "https://saharabites.com").replace(/\/$/, "");
+  const site = (env.SITE_URL || origin || "https://saharabites.com").replace(/\/$/, "");
   const discounts = cart.discounts.map((d, i) => ({
     uid: "deal-" + i,
     name: d.name,
@@ -84,7 +84,7 @@ export async function onRequestPost({ request, env }) {
   }
 
   const base = env.SQUARE_ENV === "sandbox" ? "https://connect.squareupsandbox.com" : "https://connect.squareup.com";
-  const payload = buildSquareRequest(cart, env, crypto.randomUUID());
+  const payload = buildSquareRequest(cart, env, crypto.randomUUID(), new URL(request.url).origin);
   let res;
   try {
     res = await fetch(base + "/v2/online-checkout/payment-links", {

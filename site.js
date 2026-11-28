@@ -28,7 +28,7 @@ var SITE = {
   /* ----- ONLINE CHECKOUT (Square) -----
      Products, prices and deals live in shop/catalog.mjs.
      Set this to true once Square is connected on Cloudflare. */
-  checkoutLive: false
+  checkoutLive: true
 };
 
 /* =====================================================================
@@ -41,7 +41,7 @@ var SITE = {
 
   /* On saharabites.com (and GitHub Pages) folder links like "menu/" work.
      Anywhere else (a preview, or a file opened on a computer) use "menu/index.html". */
-  var PRETTY = /(^|\.)saharabites\.com$|\.github\.io$/.test(location.hostname);
+  var PRETTY = /(^|\.)saharabites\.com$|\.workers\.dev$|\.pages\.dev$|\.github\.io$/.test(location.hostname);
   function pageUrl(u) { return (!PRETTY && /\/$/.test(u)) ? u + "index.html" : u; }
   if (!PRETTY) {
     document.querySelectorAll("a[href]").forEach(function (a) {

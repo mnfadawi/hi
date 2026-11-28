@@ -10,7 +10,7 @@ import { priceCart, money } from "./pricing.mjs";
 const ROOT = new URL("../", import.meta.url);
 const KEY = "sahara-bites-cart";
 const SITE = window.SITE || {};
-const PRETTY = /(^|\.)saharabites\.com$|\.pages\.dev$|\.github\.io$/.test(location.hostname);
+const PRETTY = /(^|\.)saharabites\.com$|\.workers\.dev$|\.pages\.dev$|\.github\.io$/.test(location.hostname);
 const page = (p) => new URL(PRETTY ? p : p + "index.html", ROOT).href;
 const byId = new Map(CATALOG.products.map((p) => [p.id, p]));
 
