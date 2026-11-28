@@ -496,3 +496,15 @@ button { font: inherit; }
 .past-ev li { display: grid; gap: 2px; padding: 12px 0; border-bottom: 1px solid var(--line); }
 .past-ev li strong { font-weight: 500; }
 .past-ev li span { color: var(--muted); font-size: .92rem; }
+
+/* ---------- Show every photo in full (never cropped) ---------- */
+.hero-media, .split-media { position: relative; }
+.hero-media::before, .split-media[style*="--bg"]::before { content: ""; position: absolute; inset: -12%; background: var(--bg) center / cover no-repeat; filter: blur(26px) brightness(.55); }
+.hero-media img, .split-media img { position: relative; object-fit: contain !important; }
+.product-media > img, .order-thumb img { object-fit: contain !important; }
+.split-media { aspect-ratio: 4 / 5; }
+@media (min-width: 900px) { .split-media { aspect-ratio: 1 / 1; } }
+/* family band lines up with the page; slideshow frame square on phones */
+.family-in { max-width: var(--max); }
+.family-in > * { max-width: 760px; }
+.show-frame { aspect-ratio: 1 / 1; }
