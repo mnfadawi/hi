@@ -131,7 +131,7 @@ var SITE = {
           '<div class="f-col"><h4>Contact</h4><ul>' + contact + "</ul></div>" +
         "</div>" +
         '<div class="f-bottom"><span>&copy; ' + new Date().getFullYear() + " Sahara Bites · Torrance, CA</span>" +
-          '<a href="' + pageUrl(new URL("card/", ROOT).href) + '">Digital business card</a></div>' +
+          '<span><a href="' + pageUrl(new URL("links/", ROOT).href) + '">All links</a> · <a href="' + pageUrl(new URL("card/", ROOT).href) + '">Digital business card</a></span></div>' +
       "</div>";
   }
 
@@ -204,7 +204,7 @@ var SITE = {
     mark();
 
     /* autoplay */
-    var paused = false, hovering = false, visible = true, holdUntil = 0;
+    var paused = car.getAttribute("data-autoplay") === "off", hovering = false, visible = true, holdUntil = 0;
     function hold() { holdUntil = Date.now() + 8000; }
     function step() {
       if (paused || hovering || !visible || document.hidden || Date.now() < holdUntil) return;
