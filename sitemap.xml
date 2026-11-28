@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Add a <url> line here for every new page. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://sahara-bites.saharabites.workers.dev/</loc><lastmod>2026-11-25</lastmod></url>
-  <url><loc>https://sahara-bites.saharabites.workers.dev/dubai-chocolate/</loc><lastmod>2026-11-25</lastmod></url>
-  <url><loc>https://sahara-bites.saharabites.workers.dev/chamoy/</loc><lastmod>2026-11-25</lastmod></url>
-  <url><loc>https://sahara-bites.saharabites.workers.dev/contact/</loc><lastmod>2026-11-25</lastmod></url>
-  <url><loc>https://sahara-bites.saharabites.workers.dev/card/</loc><lastmod>2026-11-25</lastmod></url>
+  <url><loc>https://sahara-bites.saharabites.workers.dev/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://sahara-bites.saharabites.workers.dev/dubai-chocolate/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://sahara-bites.saharabites.workers.dev/chamoy/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://sahara-bites.saharabites.workers.dev/what-is-dubai-chocolate/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://sahara-bites.saharabites.workers.dev/contact/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://sahara-bites.saharabites.workers.dev/card/</loc><lastmod>2026-11-28</lastmod></url>
 </urlset>
