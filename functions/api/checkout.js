@@ -57,7 +57,7 @@ export function buildSquareRequest(cart, env, idempotencyKey, origin) {
     description: "Sahara Bites website order",
     order: {
       location_id: env.SQUARE_LOCATION_ID,
-      source: { name: "saharabites.com" },
+      source: { name: "Sahara Bites website" },
       line_items,
       ...(discounts.length ? { discounts } : {})
     },

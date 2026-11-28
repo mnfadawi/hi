@@ -44,7 +44,7 @@ Open `site.js` and edit the lines at the top. The footer, contact page and card 
 2. **Cloudflare:** create a free account at dash.cloudflare.com → Workers & Pages → Create → Pages → upload this folder (or connect the GitHub repo).
 3. In the Pages project → Settings → Variables and Secrets, add:
    - `SQUARE_ACCESS_TOKEN` (as a **secret**), `SQUARE_LOCATION_ID`, `SQUARE_ENV` = `production`,
-   - `SITE_URL` = `https://saharabites.com`.
+   - `SITE_URL` = `https://sahara-bites.saharabites.workers.dev`.
 4. In `site.js`, set `checkoutLive: true` and upload again.
 5. Connect the domain: Pages project → Custom domains → add `saharabites.com`, then follow the DNS steps Cloudflare shows for GoDaddy.
 6. **Test with real money:** buy a $5 bar with your own card, check the order and payment show up in Square, then refund it in Square.
