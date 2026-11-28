@@ -125,7 +125,7 @@ var SITE = {
       '<div class="wrap">' +
         '<div class="footer-grid">' +
           '<div class="f-brand"><span class="brand-name">Sahara Bites</span>' +
-            "<p>A small shop from Torrance, CA. Now selling authentic Dubai chocolate, with more on the way. Order online anytime; shipping available.</p>" +
+            "<p>A small online business from Torrance, CA. Now selling authentic Dubai chocolate, with more on the way. Order online anytime; shipping available.</p>" +
             '<p>Follow @' + SITE.instagram + ' on Instagram for updates and our next event.</p><p class="f-note">Text only, please — no calls.</p></div>' +
           '<div class="f-col"><h4>Pages</h4><ul>' + shop + "</ul></div>" +
           '<div class="f-col"><h4>Contact</h4><ul>' + contact + "</ul></div>" +
