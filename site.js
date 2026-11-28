@@ -7,7 +7,7 @@ var SITE = {
 
   phoneDisplay: "424-362-9312",
   phoneSms:     "+14243629312",          // used for Text links (country code +1)
-  email:        "mnfadawi@gmail.com",
+  email:        "info.dubaichoco@gmail.com",
   instagram:    "premiumdubaichocolate", // handle without the @
   tiktok:       "",                      // handle without the @ (leave "" to hide TikTok)
 
