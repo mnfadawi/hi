@@ -1956,3 +1956,44 @@ This iPhone 17 Pro came in with a broken screen 😬 We opened it up, took out t
 
 #iphone17pro #screenrepair #iphonerepair #phonerepair #phoneelectrik #torrance #southbay #shorts
 ```
+
+## 50-three-things-never-do.mp4: 3 things a phone repair tech would never do with their phone
+
+**TikTok**
+```
+3 things I'd never do with my phone, as a phone repair tech 📱⚠️ 1. Take it in the shower or near any liquid. 2. Use a cheap charger from a gas station or 7-Eleven. 3. Keep using it or charging it while it's overheating. Battery not charging or swelling? Don't wait, bring it in. Share this with someone who needs to hear it 👇
+
+📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
+🛡️ 90-day warranty · 🚶 Walk-ins welcome
+
+#phonetips #phonesafety #batterysafety #techtips #phoneelectrik #torrance #southbay #phonerepair
+```
+**Instagram Reels**
+```
+3 things I'd never do with my phone, as a phone repair tech 📱⚠️ 1. Take it in the shower or near any liquid. 2. Use a cheap charger from a gas station or 7-Eleven. 3. Keep using it or charging it while it's overheating. Battery not charging or swelling? Don't wait, bring it in. Share this with someone who needs to hear it 👇
+
+📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
+📞 Call or text (323) 348-6756
+🕘 Mon–Sat 9AM–8PM · Sun 10AM–6PM
+🚶 No appointment needed · 🛡️ 90-day warranty on every repair
+
+#phonetips #phonesafety #batterysafety #techtips #phoneelectrik #torrance #southbay #phonerepair
+```
+**YouTube Shorts**
+
+Title:
+```
+3 things a phone repair tech would never do with their phone #shorts
+```
+Description:
+```
+3 things I'd never do with my phone, as a phone repair tech 📱⚠️ 1. Take it in the shower or near any liquid. 2. Use a cheap charger from a gas station or 7-Eleven. 3. Keep using it or charging it while it's overheating. Battery not charging or swelling? Don't wait, bring it in. Share this with someone who needs to hear it 👇
+
+📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
+📞 Call or text (323) 348-6756
+🕘 Mon–Sat 9AM–8PM · Sun 10AM–6PM
+🚶 No appointment needed · 🛡️ 90-day warranty on every repair
+🌐 phoneelectrik.com
+
+#phonetips #phonesafety #batterysafety #techtips #phoneelectrik #torrance #southbay #phonerepair #shorts
+```

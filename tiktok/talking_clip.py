@@ -15,7 +15,7 @@ import make_videos as mv
 W, H, FPS = mv.W, mv.H, mv.FPS
 
 
-def caption_layer(text):
+def caption_layer(text, label=None):
     """A dark rounded box with big white text, orange for *starred* words, sitting at chest height."""
     layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     words = mv.parse(text)
@@ -28,6 +28,11 @@ def caption_layer(text):
     bw = max(widths) + 80
     d.rounded_rectangle((W / 2 - bw / 2, top, W / 2 + bw / 2, top + box_h), 28, fill=(17, 17, 17, 200))
     mv.draw_lines(layer, lines, fnt, size, W / 2, top + 26, 10, line_gap=1.15)
+    if label:  # big orange number/label above the caption, e.g. "1"
+        lf = mv.font("Black", 110)
+        lw = lf.getlength(label)
+        d.rounded_rectangle((W / 2 - lw / 2 - 40, top - 170, W / 2 + lw / 2 + 40, top - 24), 30, fill=mv.ORANGE)
+        d.text((W / 2 - lw / 2, top - 168), label, font=lf, fill=mv.WHITE)
     return layer
 
 
@@ -47,13 +52,13 @@ def main(cfg_path):
     os.makedirs(mv.OUT, exist_ok=True)
     out = os.path.join(mv.OUT, cfg["id"] + ".mp4")
     tag = top_tag()
-    caps = [(a, b, caption_layer(t)) for a, b, t in cfg["captions"]]
+    caps = [(c[0], c[1], caption_layer(c[2], c[3] if len(c) > 3 else None)) for c in cfg["captions"]]
 
     # 1) the talking part(s): each kept piece of the recording, with overlays and cleaned-up audio.
     #    "segments" lists the [start, end] pieces to keep (repeats and stumbles left out); captions use
     #    the recording's own times, so they stay on the words they belong to.
     pieces = []
-    for k, (start, end) in enumerate(cfg.get("segments", [[cfg["start"], cfg["end"]]])):
+    for k, (start, end) in enumerate(cfg.get("segments") or [[cfg["start"], cfg["end"]]]):
         talk = f"{out}.talk{k}.mp4"
         reader = subprocess.Popen(
             ["ffmpeg", "-loglevel", "error", "-ss", str(start), "-to", str(end), "-i", cfg["source"],
@@ -100,9 +105,21 @@ def main(cfg_path):
     # 3) join them
     lst = out + ".txt"
     open(lst, "w").write("".join(f"file '{os.path.abspath(p)}'\n" for p in pieces + [end_card]))
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst,
-                    "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p",
-                    "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", out], check=True)
+    if cfg.get("music"):  # soft background music under the whole clip
+        import music
+        total = sum(float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", p],
+                                         capture_output=True, text=True).stdout) for p in pieces + [end_card])
+        bed = music.make(total, out + ".music.wav")
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst, "-i", bed,
+                        "-filter_complex", f"[1:a]volume={cfg['music']}[m];[0:a][m]amix=inputs=2:duration=first:normalize=0,"
+                        "loudnorm=I=-14:TP=-1.5:LRA=11,aresample=44100[a]", "-map", "0:v", "-map", "[a]",
+                        "-c:v", "libx264", "-preset", "medium", "-crf", "23", "-pix_fmt", "yuv420p",
+                        "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", out], check=True)
+        os.remove(bed)
+    else:
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst,
+                        "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p",
+                        "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", out], check=True)
     for f in pieces + [end_card, lst]:
         os.remove(f)
     print("made", os.path.relpath(out, mv.ROOT))
