@@ -36,6 +36,20 @@ def caption_layer(text, label=None):
     return layer
 
 
+def hook_layer(text):
+    """A big headline across the upper part of the screen for the first seconds (the scroll-stopper)."""
+    layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    fnt, lines, size = mv.fit(mv.parse(text), "Black", 96, W - 140, 420)
+    lh = size * 1.12
+    widths = [sum(fnt.getlength(w) for w, _ in ln) + fnt.getlength(" ") * (len(ln) - 1) for ln in lines]
+    bw, bh = max(widths) + 80, len(lines) * lh + 56
+    top = 250
+    d = ImageDraw.Draw(layer)
+    d.rounded_rectangle((W / 2 - bw / 2, top, W / 2 + bw / 2, top + bh), 30, fill=(255, 255, 255, 240))
+    mv.draw_lines(layer, lines, fnt, size, W / 2, top + 26, 10, color=(17, 17, 17), line_gap=1.12)
+    return layer
+
+
 def top_tag():
     layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(layer)
@@ -58,6 +72,9 @@ def main(cfg_path):
     #    "segments" lists the [start, end] pieces to keep (repeats and stumbles left out); captions use
     #    the recording's own times, so they stay on the words they belong to.
     pieces = []
+    hook = hook_layer(cfg["hook"]) if cfg.get("hook") else None
+    hook_secs = cfg.get("hook_seconds", 3.0)
+    out_n = 0  # frames written so far across all pieces
     for k, (start, end) in enumerate(cfg.get("segments") or [[cfg["start"], cfg["end"]]]):
         talk = f"{out}.talk{k}.mp4"
         reader = subprocess.Popen(
@@ -79,6 +96,9 @@ def main(cfg_path):
             t = start + n / FPS  # time in the original recording
             img = Image.frombuffer("RGB", (W, H), buf).convert("RGBA")
             img.alpha_composite(tag)
+            if hook is not None and out_n / FPS < hook_secs:
+                img.alpha_composite(hook)
+            out_n += 1
             for a, b, layer in caps:
                 if a <= t < b:
                     img.alpha_composite(layer)
@@ -90,13 +110,14 @@ def main(cfg_path):
     # 2) the shop's end card (no voice)
     end_card = out + ".end.mp4"
     data = json.load(open(os.path.join(mv.HERE, "videos.json")))
-    slide = dict(data["end"], seconds=3.0)
+    end_secs = cfg.get("end_seconds", 3.0)
+    slide = dict(data["end"], seconds=end_secs)
     w2 = subprocess.Popen(
         ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
          "-r", str(FPS), "-i", "-", "-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo", "-shortest",
          "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p", "-c:a", "aac", end_card],
         stdin=subprocess.PIPE)
-    for i in range(int(3.0 * FPS)):
+    for i in range(int(end_secs * FPS)):
         img = mv.background(i)
         mv.render_slide(img, slide, i / FPS, 0, 1, "")
         w2.stdin.write(img.convert("RGB").tobytes())

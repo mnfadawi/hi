@@ -1764,6 +1764,22 @@
       "tags": "#phonetips #phonesafety #batterysafety #techtips",
       "slides": [],
       "source": "clips/50-three-things-never-do.json"
+    },
+    {
+      "id": "51-three-things-tiktok",
+      "title": "3 things a phone repair tech would NEVER do",
+      "caption": "3 things I'd NEVER do with my phone as a repair tech 📱⚠️ Which one are you guilty of? 👇",
+      "tags": "#phonetips #iphonetips #techtok #phonerepair",
+      "slides": [],
+      "source": "clips/51-three-things-tiktok.json"
+    },
+    {
+      "id": "52-dont-buy-new-phone-tiktok",
+      "title": "Cracked screen? Don't buy a new phone",
+      "caption": "Cracked screen? Don't buy a new phone 📱 Fix it. It's cheaper and you keep everything. Would you fix it or replace it? 👇",
+      "tags": "#crackedscreen #iphonerepair #techtok #phonerepair",
+      "slides": [],
+      "source": "clips/52-dont-buy-new-phone-tiktok.json"
     }
   ]
 }

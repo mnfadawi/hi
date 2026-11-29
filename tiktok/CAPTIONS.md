@@ -1997,3 +1997,85 @@ Description:
 
 #phonetips #phonesafety #batterysafety #techtips #phoneelectrik #torrance #southbay #phonerepair #shorts
 ```
+
+## 51-three-things-tiktok.mp4: 3 things a phone repair tech would NEVER do
+
+**TikTok**
+```
+3 things I'd NEVER do with my phone as a repair tech 📱⚠️ Which one are you guilty of? 👇
+
+📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
+🛡️ 90-day warranty · 🚶 Walk-ins welcome
+
+#phonetips #iphonetips #techtok #phonerepair #phoneelectrik #torrance #southbay
+```
+**Instagram Reels**
+```
+3 things I'd NEVER do with my phone as a repair tech 📱⚠️ Which one are you guilty of? 👇
+
+📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
+📞 Call or text (323) 348-6756
+🕘 Mon–Sat 9AM–8PM · Sun 10AM–6PM
+🚶 No appointment needed · 🛡️ 90-day warranty on every repair
+
+#phonetips #iphonetips #techtok #phonerepair #phoneelectrik #torrance #southbay
+```
+**YouTube Shorts**
+
+Title:
+```
+3 things a phone repair tech would NEVER do #shorts
+```
+Description:
+```
+3 things I'd NEVER do with my phone as a repair tech 📱⚠️ Which one are you guilty of? 👇
+
+📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
+📞 Call or text (323) 348-6756
+🕘 Mon–Sat 9AM–8PM · Sun 10AM–6PM
+🚶 No appointment needed · 🛡️ 90-day warranty on every repair
+🌐 phoneelectrik.com
+
+#phonetips #iphonetips #techtok #phonerepair #phoneelectrik #torrance #southbay #shorts
+```
+
+## 52-dont-buy-new-phone-tiktok.mp4: Cracked screen? Don't buy a new phone
+
+**TikTok**
+```
+Cracked screen? Don't buy a new phone 📱 Fix it. It's cheaper and you keep everything. Would you fix it or replace it? 👇
+
+📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
+🛡️ 90-day warranty · 🚶 Walk-ins welcome
+
+#crackedscreen #iphonerepair #techtok #phonerepair #phoneelectrik #torrance #southbay
+```
+**Instagram Reels**
+```
+Cracked screen? Don't buy a new phone 📱 Fix it. It's cheaper and you keep everything. Would you fix it or replace it? 👇
+
+📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
+📞 Call or text (323) 348-6756
+🕘 Mon–Sat 9AM–8PM · Sun 10AM–6PM
+🚶 No appointment needed · 🛡️ 90-day warranty on every repair
+
+#crackedscreen #iphonerepair #techtok #phonerepair #phoneelectrik #torrance #southbay
+```
+**YouTube Shorts**
+
+Title:
+```
+Cracked screen? Don't buy a new phone #shorts
+```
+Description:
+```
+Cracked screen? Don't buy a new phone 📱 Fix it. It's cheaper and you keep everything. Would you fix it or replace it? 👇
+
+📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
+📞 Call or text (323) 348-6756
+🕘 Mon–Sat 9AM–8PM · Sun 10AM–6PM
+🚶 No appointment needed · 🛡️ 90-day warranty on every repair
+🌐 phoneelectrik.com
+
+#crackedscreen #iphonerepair #techtok #phonerepair #phoneelectrik #torrance #southbay #shorts
+```

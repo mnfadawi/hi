@@ -1,0 +1,84 @@
+{
+ "id": "52-dont-buy-new-phone-tiktok",
+ "source": "raw/44-mohammed.mov",
+ "start": 0.5,
+ "end": 57.1,
+ "captions": [
+  [
+   0.8,
+   2.2,
+   "Is this your *phone* right now?"
+  ],
+  [
+   2.2,
+   3.6,
+   "*Cracked* screen?"
+  ],
+  [
+   3.8,
+   5.2,
+   "Don't buy a *new phone!*"
+  ],
+  [
+   5.3,
+   6.1,
+   "*Fix it.*"
+  ],
+  [
+   6.1,
+   7.8,
+   "It is *cheaper.*"
+  ],
+  [
+   7.9,
+   10.0,
+   "You keep your *info,*"
+  ],
+  [
+   10.1,
+   12.4,
+   "your *photos,* your *contacts* and everything,"
+  ],
+  [
+   41.5,
+   42.9,
+   "I'm *Mohammed Fadawi*"
+  ],
+  [
+   42.9,
+   44.2,
+   "from *Phone ElectriK.*"
+  ],
+  [
+   51.6,
+   54.5,
+   "Come see us at *Phone ElectriK* in Torrance."
+  ]
+ ],
+ "segments": [
+  [
+   0.6,
+   7.85
+  ],
+  [
+   7.9,
+   12.4
+  ],
+  [
+   37.65,
+   39.8
+  ],
+  [
+   41.5,
+   44.2
+  ],
+  [
+   51.6,
+   54.5
+  ]
+ ],
+ "hook": "Cracked screen? *DON'T* buy a new phone",
+ "hook_seconds": 3.0,
+ "end_seconds": 2.0,
+ "music": 0.14
+}
