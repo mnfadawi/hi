@@ -17,6 +17,7 @@ Every video ends with the same screen: **Torrance's Phone ElectriK · 90-day war
 ```
 VIDEO: 01-water-damage.mp4
 TOPIC: Dropped your phone in water? Don't wait 24 hours in rice
+📍 When posting: tap Add location → Phone ElectriK, Torrance
 
 ----------------------------------------
 TIKTOK (caption)
@@ -26,7 +27,7 @@ Rice won't save your phone. Time will. 💧 The faster your phone gets to us, th
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
-#waterdamage #phonerepair #iphonetips #ricemyth #phoneelectrik #torrance #southbay
+#waterdamage #phonerepair #iphonetips #ricemyth #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson
 
 ----------------------------------------
 INSTAGRAM REELS (caption)
@@ -38,7 +39,7 @@ Rice won't save your phone. Time will. 💧 The faster your phone gets to us, th
 🕘 Mon–Sat 9AM–8PM · Sun 10AM–6PM
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 
-#waterdamage #phonerepair #iphonetips #ricemyth #phoneelectrik #torrance #southbay
+#waterdamage #phonerepair #iphonetips #ricemyth #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson
 
 ----------------------------------------
 YOUTUBE SHORTS
@@ -55,7 +56,7 @@ Rice won't save your phone. Time will. 💧 The faster your phone gets to us, th
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#waterdamage #phonerepair #iphonetips #ricemyth #phoneelectrik #torrance #southbay #shorts
+#waterdamage #phonerepair #iphonetips #ricemyth #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #shorts
 ```
 
 ---
@@ -78,6 +79,7 @@ Rice won't save your phone. Time will. 💧 The faster your phone gets to us, th
 ```
 VIDEO: 02-battery-signs.mp4
 TOPIC: Your phone battery could be a fire hazard
+📍 When posting: tap Add location → Phone ElectriK, Torrance
 
 ----------------------------------------
 TIKTOK (caption)
@@ -87,7 +89,7 @@ Your phone battery could be a FIRE HAZARD 🔥 Does your phone do any of these? 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
-#batterylife #iphonebattery #swollenbattery #firehazard #phoneelectrik #torrance #southbay #phonerepair
+#batterylife #iphonebattery #swollenbattery #firehazard #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair
 
 ----------------------------------------
 INSTAGRAM REELS (caption)
@@ -99,7 +101,7 @@ Your phone battery could be a FIRE HAZARD 🔥 Does your phone do any of these? 
 🕘 Mon–Sat 9AM–8PM · Sun 10AM–6PM
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 
-#batterylife #iphonebattery #swollenbattery #firehazard #phoneelectrik #torrance #southbay #phonerepair
+#batterylife #iphonebattery #swollenbattery #firehazard #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair
 
 ----------------------------------------
 YOUTUBE SHORTS
@@ -116,7 +118,7 @@ Your phone battery could be a FIRE HAZARD 🔥 Does your phone do any of these? 
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#batterylife #iphonebattery #swollenbattery #firehazard #phoneelectrik #torrance #southbay #phonerepair #shorts
+#batterylife #iphonebattery #swollenbattery #firehazard #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #shorts
 ```
 
 ---
@@ -134,6 +136,7 @@ Your phone battery could be a FIRE HAZARD 🔥 Does your phone do any of these? 
 ```
 VIDEO: 03-cracked-screen.mp4
 TOPIC: That crack is about to get worse
+📍 When posting: tap Add location → Phone ElectriK, Torrance
 
 ----------------------------------------
 TIKTOK (caption)
@@ -143,7 +146,7 @@ That 'small' crack isn't staying small 📱💥 How long have you been ignoring 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
-#crackedscreen #screenrepair #iphonerepair #samsungrepair #phoneelectrik #torrance #southbay #phonerepair
+#crackedscreen #screenrepair #iphonerepair #samsungrepair #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair
 
 ----------------------------------------
 INSTAGRAM REELS (caption)
@@ -155,7 +158,7 @@ That 'small' crack isn't staying small 📱💥 How long have you been ignoring 
 🕘 Mon–Sat 9AM–8PM · Sun 10AM–6PM
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 
-#crackedscreen #screenrepair #iphonerepair #samsungrepair #phoneelectrik #torrance #southbay #phonerepair
+#crackedscreen #screenrepair #iphonerepair #samsungrepair #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair
 
 ----------------------------------------
 YOUTUBE SHORTS
@@ -172,7 +175,7 @@ That 'small' crack isn't staying small 📱💥 How long have you been ignoring 
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#crackedscreen #screenrepair #iphonerepair #samsungrepair #phoneelectrik #torrance #southbay #phonerepair #shorts
+#crackedscreen #screenrepair #iphonerepair #samsungrepair #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #shorts
 ```
 
 ---
@@ -190,6 +193,7 @@ That 'small' crack isn't staying small 📱💥 How long have you been ignoring 
 ```
 VIDEO: 04-charging-port.mp4
 TOPIC: Phone not charging right? Bring it to us
+📍 When posting: tap Add location → Phone ElectriK, Torrance
 
 ----------------------------------------
 TIKTOK (caption)
@@ -199,7 +203,7 @@ Only charges sometimes? Have to hold the cable at an angle? Won't charge at all?
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
-#chargingport #phonenotcharging #iphonerepair #phonerepair #phoneelectrik #torrance #southbay
+#chargingport #phonenotcharging #iphonerepair #phonerepair #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson
 
 ----------------------------------------
 INSTAGRAM REELS (caption)
@@ -211,7 +215,7 @@ Only charges sometimes? Have to hold the cable at an angle? Won't charge at all?
 🕘 Mon–Sat 9AM–8PM · Sun 10AM–6PM
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 
-#chargingport #phonenotcharging #iphonerepair #phonerepair #phoneelectrik #torrance #southbay
+#chargingport #phonenotcharging #iphonerepair #phonerepair #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson
 
 ----------------------------------------
 YOUTUBE SHORTS
@@ -228,7 +232,7 @@ Only charges sometimes? Have to hold the cable at an angle? Won't charge at all?
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#chargingport #phonenotcharging #iphonerepair #phonerepair #phoneelectrik #torrance #southbay #shorts
+#chargingport #phonenotcharging #iphonerepair #phonerepair #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #shorts
 ```
 
 ---
@@ -247,6 +251,7 @@ Only charges sometimes? Have to hold the cable at an angle? Won't charge at all?
 ```
 VIDEO: 05-more-than-phones.mp4
 TOPIC: We fix more than phones
+📍 When posting: tap Add location → Phone ElectriK, Torrance
 
 ----------------------------------------
 TIKTOK (caption)
@@ -256,7 +261,7 @@ iPads, MacBooks, Apple Watch, PlayStation, Xbox, Nintendo Switch 🎮💻⌚ If 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
-#ipadrepair #macbookrepair #ps5repair #nintendoswitch #phoneelectrik #torrance #southbay #phonerepair
+#ipadrepair #macbookrepair #ps5repair #nintendoswitch #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair
 
 ----------------------------------------
 INSTAGRAM REELS (caption)
@@ -268,7 +273,7 @@ iPads, MacBooks, Apple Watch, PlayStation, Xbox, Nintendo Switch 🎮💻⌚ If 
 🕘 Mon–Sat 9AM–8PM · Sun 10AM–6PM
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 
-#ipadrepair #macbookrepair #ps5repair #nintendoswitch #phoneelectrik #torrance #southbay #phonerepair
+#ipadrepair #macbookrepair #ps5repair #nintendoswitch #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair
 
 ----------------------------------------
 YOUTUBE SHORTS
@@ -285,7 +290,7 @@ iPads, MacBooks, Apple Watch, PlayStation, Xbox, Nintendo Switch 🎮💻⌚ If 
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#ipadrepair #macbookrepair #ps5repair #nintendoswitch #phoneelectrik #torrance #southbay #phonerepair #shorts
+#ipadrepair #macbookrepair #ps5repair #nintendoswitch #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #shorts
 ```
 
 ---
@@ -304,6 +309,7 @@ iPads, MacBooks, Apple Watch, PlayStation, Xbox, Nintendo Switch 🎮💻⌚ If 
 ```
 VIDEO: 06-screen-signs.mp4
 TOPIC: Your screen is broken if you see this
+📍 When posting: tap Add location → Phone ElectriK, Torrance
 
 ----------------------------------------
 TIKTOK (caption)
@@ -313,7 +319,7 @@ Lines, black screen, ghost touch, ink spreading? 📱 That screen needs replacin
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
-#screenrepair #ghosttouch #brokenscreen #iphonerepair #phoneelectrik #torrance #southbay #phonerepair
+#screenrepair #ghosttouch #brokenscreen #iphonerepair #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair
 
 ----------------------------------------
 INSTAGRAM REELS (caption)
@@ -325,7 +331,7 @@ Lines, black screen, ghost touch, ink spreading? 📱 That screen needs replacin
 🕘 Mon–Sat 9AM–8PM · Sun 10AM–6PM
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 
-#screenrepair #ghosttouch #brokenscreen #iphonerepair #phoneelectrik #torrance #southbay #phonerepair
+#screenrepair #ghosttouch #brokenscreen #iphonerepair #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair
 
 ----------------------------------------
 YOUTUBE SHORTS
@@ -342,7 +348,7 @@ Lines, black screen, ghost touch, ink spreading? 📱 That screen needs replacin
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#screenrepair #ghosttouch #brokenscreen #iphonerepair #phoneelectrik #torrance #southbay #phonerepair #shorts
+#screenrepair #ghosttouch #brokenscreen #iphonerepair #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #shorts
 ```
 
 ---
@@ -360,6 +366,7 @@ Lines, black screen, ghost touch, ink spreading? 📱 That screen needs replacin
 ```
 VIDEO: 07-why-us.mp4
 TOPIC: Why Torrance trusts us with their phones
+📍 When posting: tap Add location → Phone ElectriK, Torrance
 
 ----------------------------------------
 TIKTOK (caption)
@@ -369,7 +376,7 @@ TIKTOK (caption)
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
-#phonerepair #smallbusiness #yelp #torrance #phoneelectrik #southbay
+#phonerepair #smallbusiness #yelp #torrance #phoneelectrik #southbay #redondobeach #gardena #lomita #carson
 
 ----------------------------------------
 INSTAGRAM REELS (caption)
@@ -381,7 +388,7 @@ INSTAGRAM REELS (caption)
 🕘 Mon–Sat 9AM–8PM · Sun 10AM–6PM
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 
-#phonerepair #smallbusiness #yelp #torrance #phoneelectrik #southbay
+#phonerepair #smallbusiness #yelp #torrance #phoneelectrik #southbay #redondobeach #gardena #lomita #carson
 
 ----------------------------------------
 YOUTUBE SHORTS
@@ -398,7 +405,7 @@ DESCRIPTION:
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#phonerepair #smallbusiness #yelp #torrance #phoneelectrik #southbay #shorts
+#phonerepair #smallbusiness #yelp #torrance #phoneelectrik #southbay #redondobeach #gardena #lomita #carson #shorts
 ```
 
 ---
@@ -416,6 +423,7 @@ DESCRIPTION:
 ```
 VIDEO: 08-walk-in.mp4
 TOPIC: No appointment. Just walk in.
+📍 When posting: tap Add location → Phone ElectriK, Torrance
 
 ----------------------------------------
 TIKTOK (caption)
@@ -425,7 +433,7 @@ No appointment. No waiting weeks. 🚶 Walk in and most repairs are done the sam
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
-#phonerepair #walkin #sameday #iphonerepair #phoneelectrik #torrance #southbay
+#phonerepair #walkin #sameday #iphonerepair #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson
 
 ----------------------------------------
 INSTAGRAM REELS (caption)
@@ -437,7 +445,7 @@ No appointment. No waiting weeks. 🚶 Walk in and most repairs are done the sam
 🕘 Mon–Sat 9AM–8PM · Sun 10AM–6PM
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 
-#phonerepair #walkin #sameday #iphonerepair #phoneelectrik #torrance #southbay
+#phonerepair #walkin #sameday #iphonerepair #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson
 
 ----------------------------------------
 YOUTUBE SHORTS
@@ -454,7 +462,7 @@ No appointment. No waiting weeks. 🚶 Walk in and most repairs are done the sam
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#phonerepair #walkin #sameday #iphonerepair #phoneelectrik #torrance #southbay #shorts
+#phonerepair #walkin #sameday #iphonerepair #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #shorts
 ```
 
 ---
@@ -471,6 +479,7 @@ No appointment. No waiting weeks. 🚶 Walk in and most repairs are done the sam
 ```
 VIDEO: 09-we-buy-phones.mp4
 TOPIC: Old phone in your drawer? We buy devices
+📍 When posting: tap Add location → Phone ElectriK, Torrance
 
 ----------------------------------------
 TIKTOK (caption)
@@ -480,7 +489,7 @@ That old phone in your drawer could be cash 💵 We buy phones, tablets and more
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
-#sellyourphone #webuyphones #cashforphones #oldphone #phoneelectrik #torrance #southbay #phonerepair
+#sellyourphone #webuyphones #cashforphones #oldphone #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair
 
 ----------------------------------------
 INSTAGRAM REELS (caption)
@@ -492,7 +501,7 @@ That old phone in your drawer could be cash 💵 We buy phones, tablets and more
 🕘 Mon–Sat 9AM–8PM · Sun 10AM–6PM
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 
-#sellyourphone #webuyphones #cashforphones #oldphone #phoneelectrik #torrance #southbay #phonerepair
+#sellyourphone #webuyphones #cashforphones #oldphone #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair
 
 ----------------------------------------
 YOUTUBE SHORTS
@@ -509,7 +518,7 @@ That old phone in your drawer could be cash 💵 We buy phones, tablets and more
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#sellyourphone #webuyphones #cashforphones #oldphone #phoneelectrik #torrance #southbay #phonerepair #shorts
+#sellyourphone #webuyphones #cashforphones #oldphone #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #shorts
 ```
 
 ---
@@ -527,6 +536,7 @@ That old phone in your drawer could be cash 💵 We buy phones, tablets and more
 ```
 VIDEO: 10-refurbished.mp4
 TOPIC: Need a phone today?
+📍 When posting: tap Add location → Phone ElectriK, Torrance
 
 ----------------------------------------
 TIKTOK (caption)
@@ -536,7 +546,7 @@ Phone broke and you need one TODAY? 📱 Refurbished iPhone, Samsung, Google Pix
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
-#refurbishediphone #usedphones #cheapphones #iphone #phoneelectrik #torrance #southbay #phonerepair
+#refurbishediphone #usedphones #cheapphones #iphone #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair
 
 ----------------------------------------
 INSTAGRAM REELS (caption)
@@ -548,7 +558,7 @@ Phone broke and you need one TODAY? 📱 Refurbished iPhone, Samsung, Google Pix
 🕘 Mon–Sat 9AM–8PM · Sun 10AM–6PM
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 
-#refurbishediphone #usedphones #cheapphones #iphone #phoneelectrik #torrance #southbay #phonerepair
+#refurbishediphone #usedphones #cheapphones #iphone #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair
 
 ----------------------------------------
 YOUTUBE SHORTS
@@ -565,7 +575,7 @@ Phone broke and you need one TODAY? 📱 Refurbished iPhone, Samsung, Google Pix
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#refurbishediphone #usedphones #cheapphones #iphone #phoneelectrik #torrance #southbay #phonerepair #shorts
+#refurbishediphone #usedphones #cheapphones #iphone #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #shorts
 ```
 
 ---
@@ -583,6 +593,7 @@ Phone broke and you need one TODAY? 📱 Refurbished iPhone, Samsung, Google Pix
 ```
 VIDEO: 11-diagnostic.mp4
 TOPIC: Phone won't turn on? We'll find out why
+📍 When posting: tap Add location → Phone ElectriK, Torrance
 
 ----------------------------------------
 TIKTOK (caption)
@@ -592,7 +603,7 @@ Won't turn on? Stuck on the logo? Keeps restarting? 🔍 We find out exactly wha
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
-#phonewontturnon #bootloop #phonerepair #iphonerepair #phoneelectrik #torrance #southbay
+#phonewontturnon #bootloop #phonerepair #iphonerepair #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson
 
 ----------------------------------------
 INSTAGRAM REELS (caption)
@@ -604,7 +615,7 @@ Won't turn on? Stuck on the logo? Keeps restarting? 🔍 We find out exactly wha
 🕘 Mon–Sat 9AM–8PM · Sun 10AM–6PM
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 
-#phonewontturnon #bootloop #phonerepair #iphonerepair #phoneelectrik #torrance #southbay
+#phonewontturnon #bootloop #phonerepair #iphonerepair #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson
 
 ----------------------------------------
 YOUTUBE SHORTS
@@ -621,7 +632,7 @@ Won't turn on? Stuck on the logo? Keeps restarting? 🔍 We find out exactly wha
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#phonewontturnon #bootloop #phonerepair #iphonerepair #phoneelectrik #torrance #southbay #shorts
+#phonewontturnon #bootloop #phonerepair #iphonerepair #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #shorts
 ```
 
 ---
@@ -638,6 +649,7 @@ Won't turn on? Stuck on the logo? Keeps restarting? 🔍 We find out exactly wha
 ```
 VIDEO: 12-data-transfer.mp4
 TOPIC: New phone? We move everything
+📍 When posting: tap Add location → Phone ElectriK, Torrance
 
 ----------------------------------------
 TIKTOK (caption)
@@ -647,7 +659,7 @@ Got a new phone? 📲 We move your photos, contacts, messages and apps. iPhone t
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
-#newphone #iphonetosamsung #datatransfer #techhelp #phoneelectrik #torrance #southbay #phonerepair
+#newphone #iphonetosamsung #datatransfer #techhelp #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair
 
 ----------------------------------------
 INSTAGRAM REELS (caption)
@@ -659,7 +671,7 @@ Got a new phone? 📲 We move your photos, contacts, messages and apps. iPhone t
 🕘 Mon–Sat 9AM–8PM · Sun 10AM–6PM
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 
-#newphone #iphonetosamsung #datatransfer #techhelp #phoneelectrik #torrance #southbay #phonerepair
+#newphone #iphonetosamsung #datatransfer #techhelp #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair
 
 ----------------------------------------
 YOUTUBE SHORTS
@@ -676,7 +688,7 @@ Got a new phone? 📲 We move your photos, contacts, messages and apps. iPhone t
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#newphone #iphonetosamsung #datatransfer #techhelp #phoneelectrik #torrance #southbay #phonerepair #shorts
+#newphone #iphonetosamsung #datatransfer #techhelp #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #shorts
 ```
 
 ---
@@ -693,6 +705,7 @@ Got a new phone? 📲 We move your photos, contacts, messages and apps. iPhone t
 ```
 VIDEO: 13-unlocking.mp4
 TOPIC: Locked out of your phone?
+📍 When posting: tap Add location → Phone ElectriK, Torrance
 
 ----------------------------------------
 TIKTOK (caption)
@@ -702,7 +715,7 @@ Forgot your passcode? Want to switch carriers? 🔓 iPhone, Samsung, Google Pixe
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
-#phoneunlock #carrierunlock #forgotpasscode #lockedout #phoneelectrik #torrance #southbay #phonerepair
+#phoneunlock #carrierunlock #forgotpasscode #lockedout #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair
 
 ----------------------------------------
 INSTAGRAM REELS (caption)
@@ -714,7 +727,7 @@ Forgot your passcode? Want to switch carriers? 🔓 iPhone, Samsung, Google Pixe
 🕘 Mon–Sat 9AM–8PM · Sun 10AM–6PM
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 
-#phoneunlock #carrierunlock #forgotpasscode #lockedout #phoneelectrik #torrance #southbay #phonerepair
+#phoneunlock #carrierunlock #forgotpasscode #lockedout #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair
 
 ----------------------------------------
 YOUTUBE SHORTS
@@ -731,7 +744,7 @@ Forgot your passcode? Want to switch carriers? 🔓 iPhone, Samsung, Google Pixe
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#phoneunlock #carrierunlock #forgotpasscode #lockedout #phoneelectrik #torrance #southbay #phonerepair #shorts
+#phoneunlock #carrierunlock #forgotpasscode #lockedout #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #shorts
 ```
 
 ---
@@ -748,6 +761,7 @@ Forgot your passcode? Want to switch carriers? 🔓 iPhone, Samsung, Google Pixe
 ```
 VIDEO: 14-slow-phone.mp4
 TOPIC: Phone slow for no reason?
+📍 When posting: tap Add location → Phone ElectriK, Torrance
 
 ----------------------------------------
 TIKTOK (caption)
@@ -757,7 +771,7 @@ Slow phone? Pop-ups everywhere? 🦠 It could be a virus. We remove it and speed
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
-#slowphone #phonevirus #popups #techhelp #phoneelectrik #torrance #southbay #phonerepair
+#slowphone #phonevirus #popups #techhelp #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair
 
 ----------------------------------------
 INSTAGRAM REELS (caption)
@@ -769,7 +783,7 @@ Slow phone? Pop-ups everywhere? 🦠 It could be a virus. We remove it and speed
 🕘 Mon–Sat 9AM–8PM · Sun 10AM–6PM
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 
-#slowphone #phonevirus #popups #techhelp #phoneelectrik #torrance #southbay #phonerepair
+#slowphone #phonevirus #popups #techhelp #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair
 
 ----------------------------------------
 YOUTUBE SHORTS
@@ -786,7 +800,7 @@ Slow phone? Pop-ups everywhere? 🦠 It could be a virus. We remove it and speed
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#slowphone #phonevirus #popups #techhelp #phoneelectrik #torrance #southbay #phonerepair #shorts
+#slowphone #phonevirus #popups #techhelp #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #shorts
 ```
 
 ---
@@ -802,6 +816,7 @@ Slow phone? Pop-ups everywhere? 🦠 It could be a virus. We remove it and speed
 ```
 VIDEO: 15-back-glass.mp4
 TOPIC: Cracked the back of your iPhone?
+📍 When posting: tap Add location → Phone ElectriK, Torrance
 
 ----------------------------------------
 TIKTOK (caption)
@@ -811,7 +826,7 @@ Cracked back glass? 🪟 We make it look like new again. All iPhone models, 90-d
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
-#backglass #iphonerepair #crackediphone #iphoneback #phoneelectrik #torrance #southbay #phonerepair
+#backglass #iphonerepair #crackediphone #iphoneback #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair
 
 ----------------------------------------
 INSTAGRAM REELS (caption)
@@ -823,7 +838,7 @@ Cracked back glass? 🪟 We make it look like new again. All iPhone models, 90-d
 🕘 Mon–Sat 9AM–8PM · Sun 10AM–6PM
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 
-#backglass #iphonerepair #crackediphone #iphoneback #phoneelectrik #torrance #southbay #phonerepair
+#backglass #iphonerepair #crackediphone #iphoneback #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair
 
 ----------------------------------------
 YOUTUBE SHORTS
@@ -840,7 +855,7 @@ Cracked back glass? 🪟 We make it look like new again. All iPhone models, 90-d
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#backglass #iphonerepair #crackediphone #iphoneback #phoneelectrik #torrance #southbay #phonerepair #shorts
+#backglass #iphonerepair #crackediphone #iphoneback #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #shorts
 ```
 
 ---
@@ -856,6 +871,7 @@ Cracked back glass? 🪟 We make it look like new again. All iPhone models, 90-d
 ```
 VIDEO: 16-camera-lens.mp4
 TOPIC: Blurry photos? Check your camera lens
+📍 When posting: tap Add location → Phone ElectriK, Torrance
 
 ----------------------------------------
 TIKTOK (caption)
@@ -865,7 +881,7 @@ Photos coming out blurry? 📷 A cracked camera lens could be why. We replace th
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
-#cameralens #iphonecamera #blurryphotos #iphonerepair #phoneelectrik #torrance #southbay #phonerepair
+#cameralens #iphonecamera #blurryphotos #iphonerepair #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair
 
 ----------------------------------------
 INSTAGRAM REELS (caption)
@@ -877,7 +893,7 @@ Photos coming out blurry? 📷 A cracked camera lens could be why. We replace th
 🕘 Mon–Sat 9AM–8PM · Sun 10AM–6PM
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 
-#cameralens #iphonecamera #blurryphotos #iphonerepair #phoneelectrik #torrance #southbay #phonerepair
+#cameralens #iphonecamera #blurryphotos #iphonerepair #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair
 
 ----------------------------------------
 YOUTUBE SHORTS
@@ -894,7 +910,7 @@ Photos coming out blurry? 📷 A cracked camera lens could be why. We replace th
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#cameralens #iphonecamera #blurryphotos #iphonerepair #phoneelectrik #torrance #southbay #phonerepair #shorts
+#cameralens #iphonecamera #blurryphotos #iphonerepair #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #shorts
 ```
 
 ---
@@ -911,6 +927,7 @@ Photos coming out blurry? 📷 A cracked camera lens could be why. We replace th
 ```
 VIDEO: 17-game-consoles.mp4
 TOPIC: PS5 showing no picture?
+📍 When posting: tap Add location → Phone ElectriK, Torrance
 
 ----------------------------------------
 TIKTOK (caption)
@@ -920,7 +937,7 @@ PS5 no picture? Joy-Con acting up? 🎮 We fix PlayStation, Xbox and Nintendo Sw
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
-#ps5repair #hdmiport #nintendoswitch #xboxrepair #phoneelectrik #torrance #southbay #phonerepair
+#ps5repair #hdmiport #nintendoswitch #xboxrepair #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair
 
 ----------------------------------------
 INSTAGRAM REELS (caption)
@@ -932,7 +949,7 @@ PS5 no picture? Joy-Con acting up? 🎮 We fix PlayStation, Xbox and Nintendo Sw
 🕘 Mon–Sat 9AM–8PM · Sun 10AM–6PM
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 
-#ps5repair #hdmiport #nintendoswitch #xboxrepair #phoneelectrik #torrance #southbay #phonerepair
+#ps5repair #hdmiport #nintendoswitch #xboxrepair #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair
 
 ----------------------------------------
 YOUTUBE SHORTS
@@ -949,7 +966,7 @@ PS5 no picture? Joy-Con acting up? 🎮 We fix PlayStation, Xbox and Nintendo Sw
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#ps5repair #hdmiport #nintendoswitch #xboxrepair #phoneelectrik #torrance #southbay #phonerepair #shorts
+#ps5repair #hdmiport #nintendoswitch #xboxrepair #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #shorts
 ```
 
 ---
@@ -965,6 +982,7 @@ PS5 no picture? Joy-Con acting up? 🎮 We fix PlayStation, Xbox and Nintendo Sw
 ```
 VIDEO: 18-apple-watch.mp4
 TOPIC: Cracked your Apple Watch?
+📍 When posting: tap Add location → Phone ElectriK, Torrance
 
 ----------------------------------------
 TIKTOK (caption)
@@ -974,7 +992,7 @@ Cracked Apple Watch screen? Battery dying fast? ⌚ We fix every series. Torranc
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
-#applewatch #applewatchrepair #crackedwatch #apple #phoneelectrik #torrance #southbay #phonerepair
+#applewatch #applewatchrepair #crackedwatch #apple #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair
 
 ----------------------------------------
 INSTAGRAM REELS (caption)
@@ -986,7 +1004,7 @@ Cracked Apple Watch screen? Battery dying fast? ⌚ We fix every series. Torranc
 🕘 Mon–Sat 9AM–8PM · Sun 10AM–6PM
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 
-#applewatch #applewatchrepair #crackedwatch #apple #phoneelectrik #torrance #southbay #phonerepair
+#applewatch #applewatchrepair #crackedwatch #apple #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair
 
 ----------------------------------------
 YOUTUBE SHORTS
@@ -1003,7 +1021,7 @@ Cracked Apple Watch screen? Battery dying fast? ⌚ We fix every series. Torranc
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#applewatch #applewatchrepair #crackedwatch #apple #phoneelectrik #torrance #southbay #phonerepair #shorts
+#applewatch #applewatchrepair #crackedwatch #apple #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #shorts
 ```
 
 ---
@@ -1021,6 +1039,7 @@ Cracked Apple Watch screen? Battery dying fast? ⌚ We fix every series. Torranc
 ```
 VIDEO: 19-accessories.mp4
 TOPIC: Need a charger right now?
+📍 When posting: tap Add location → Phone ElectriK, Torrance
 
 ----------------------------------------
 TIKTOK (caption)
@@ -1030,7 +1049,7 @@ Need a charger right now? 🔌 Cases, cables, power banks, car mounts and screen
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
-#phonecase #phoneaccessories #charger #screenprotector #phoneelectrik #torrance #southbay #phonerepair
+#phonecase #phoneaccessories #charger #screenprotector #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair
 
 ----------------------------------------
 INSTAGRAM REELS (caption)
@@ -1042,7 +1061,7 @@ Need a charger right now? 🔌 Cases, cables, power banks, car mounts and screen
 🕘 Mon–Sat 9AM–8PM · Sun 10AM–6PM
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 
-#phonecase #phoneaccessories #charger #screenprotector #phoneelectrik #torrance #southbay #phonerepair
+#phonecase #phoneaccessories #charger #screenprotector #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair
 
 ----------------------------------------
 YOUTUBE SHORTS
@@ -1059,7 +1078,7 @@ Need a charger right now? 🔌 Cases, cables, power banks, car mounts and screen
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#phonecase #phoneaccessories #charger #screenprotector #phoneelectrik #torrance #southbay #phonerepair #shorts
+#phonecase #phoneaccessories #charger #screenprotector #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #shorts
 ```
 
 ---
@@ -1077,6 +1096,7 @@ Need a charger right now? 🔌 Cases, cables, power banks, car mounts and screen
 ```
 VIDEO: 20-south-bay.mp4
 TOPIC: South Bay, we're your repair shop
+📍 When posting: tap Add location → Phone ElectriK, Torrance
 
 ----------------------------------------
 TIKTOK (caption)
@@ -1086,7 +1106,7 @@ Redondo, Hermosa, Manhattan Beach, Gardena, Carson, Lomita, Long Beach 📍 We'r
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
-#southbay #redondobeach #manhattanbeach #gardena #phoneelectrik #torrance #phonerepair
+#southbay #redondobeach #manhattanbeach #gardena #phoneelectrik #torrance #lomita #carson #phonerepair
 
 ----------------------------------------
 INSTAGRAM REELS (caption)
@@ -1098,7 +1118,7 @@ Redondo, Hermosa, Manhattan Beach, Gardena, Carson, Lomita, Long Beach 📍 We'r
 🕘 Mon–Sat 9AM–8PM · Sun 10AM–6PM
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 
-#southbay #redondobeach #manhattanbeach #gardena #phoneelectrik #torrance #phonerepair
+#southbay #redondobeach #manhattanbeach #gardena #phoneelectrik #torrance #lomita #carson #phonerepair
 
 ----------------------------------------
 YOUTUBE SHORTS
@@ -1115,7 +1135,7 @@ Redondo, Hermosa, Manhattan Beach, Gardena, Carson, Lomita, Long Beach 📍 We'r
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#southbay #redondobeach #manhattanbeach #gardena #phoneelectrik #torrance #phonerepair #shorts
+#southbay #redondobeach #manhattanbeach #gardena #phoneelectrik #torrance #lomita #carson #phonerepair #shorts
 ```
 
 ---
@@ -1136,6 +1156,7 @@ Redondo, Hermosa, Manhattan Beach, Gardena, Carson, Lomita, Long Beach 📍 We'r
 ```
 VIDEO: 21-fix-dont-replace.mp4
 TOPIC: Phone broken? Fix it, don't replace it
+📍 When posting: tap Add location → Phone ElectriK, Torrance
 
 ----------------------------------------
 TIKTOK (caption)
@@ -1145,7 +1166,7 @@ Fix it, don't replace it 📱🔧 Most repairs are done while you wait. You keep
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
-#fixdontreplace #phonerepair #savemoney #righttorepair #phoneelectrik #torrance #southbay
+#fixdontreplace #phonerepair #savemoney #righttorepair #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson
 
 ----------------------------------------
 INSTAGRAM REELS (caption)
@@ -1157,7 +1178,7 @@ Fix it, don't replace it 📱🔧 Most repairs are done while you wait. You keep
 🕘 Mon–Sat 9AM–8PM · Sun 10AM–6PM
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 
-#fixdontreplace #phonerepair #savemoney #righttorepair #phoneelectrik #torrance #southbay
+#fixdontreplace #phonerepair #savemoney #righttorepair #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson
 
 ----------------------------------------
 YOUTUBE SHORTS
@@ -1174,7 +1195,7 @@ Fix it, don't replace it 📱🔧 Most repairs are done while you wait. You keep
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#fixdontreplace #phonerepair #savemoney #righttorepair #phoneelectrik #torrance #southbay #shorts
+#fixdontreplace #phonerepair #savemoney #righttorepair #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #shorts
 ```
 
 ---
@@ -1193,6 +1214,7 @@ Fix it, don't replace it 📱🔧 Most repairs are done while you wait. You keep
 ```
 VIDEO: 22-warranty.mp4
 TOPIC: Every repair comes with a 90-day warranty
+📍 When posting: tap Add location → Phone ElectriK, Torrance
 
 ----------------------------------------
 TIKTOK (caption)
@@ -1202,7 +1224,7 @@ Every repair at Phone ElectriK comes with a 90-day warranty 🛡️ If the part 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
-#warranty #phonerepair #iphonerepair #honestbusiness #phoneelectrik #torrance #southbay
+#warranty #phonerepair #iphonerepair #honestbusiness #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson
 
 ----------------------------------------
 INSTAGRAM REELS (caption)
@@ -1214,7 +1236,7 @@ Every repair at Phone ElectriK comes with a 90-day warranty 🛡️ If the part 
 🕘 Mon–Sat 9AM–8PM · Sun 10AM–6PM
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 
-#warranty #phonerepair #iphonerepair #honestbusiness #phoneelectrik #torrance #southbay
+#warranty #phonerepair #iphonerepair #honestbusiness #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson
 
 ----------------------------------------
 YOUTUBE SHORTS
@@ -1231,7 +1253,7 @@ Every repair at Phone ElectriK comes with a 90-day warranty 🛡️ If the part 
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#warranty #phonerepair #iphonerepair #honestbusiness #phoneelectrik #torrance #southbay #shorts
+#warranty #phonerepair #iphonerepair #honestbusiness #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #shorts
 ```
 
 ---
@@ -1249,6 +1271,7 @@ Every repair at Phone ElectriK comes with a 90-day warranty 🛡️ If the part 
 ```
 VIDEO: 23-laptop-macbook.mp4
 TOPIC: MacBook or laptop broken? We fix it
+📍 When posting: tap Add location → Phone ElectriK, Torrance
 
 ----------------------------------------
 TIKTOK (caption)
@@ -1258,7 +1281,7 @@ Cracked laptop screen? Battery dead? Keys not working? 💻 We fix MacBooks and 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
-#macbookrepair #laptoprepair #macbook #brokenlaptop #phoneelectrik #torrance #southbay #phonerepair
+#macbookrepair #laptoprepair #macbook #brokenlaptop #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair
 
 ----------------------------------------
 INSTAGRAM REELS (caption)
@@ -1270,7 +1293,7 @@ Cracked laptop screen? Battery dead? Keys not working? 💻 We fix MacBooks and 
 🕘 Mon–Sat 9AM–8PM · Sun 10AM–6PM
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 
-#macbookrepair #laptoprepair #macbook #brokenlaptop #phoneelectrik #torrance #southbay #phonerepair
+#macbookrepair #laptoprepair #macbook #brokenlaptop #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair
 
 ----------------------------------------
 YOUTUBE SHORTS
@@ -1287,7 +1310,7 @@ Cracked laptop screen? Battery dead? Keys not working? 💻 We fix MacBooks and 
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#macbookrepair #laptoprepair #macbook #brokenlaptop #phoneelectrik #torrance #southbay #phonerepair #shorts
+#macbookrepair #laptoprepair #macbook #brokenlaptop #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #shorts
 ```
 
 ---
@@ -1304,6 +1327,7 @@ Cracked laptop screen? Battery dead? Keys not working? 💻 We fix MacBooks and 
 ```
 VIDEO: 24-ipad-tablet.mp4
 TOPIC: Cracked your iPad? We fix it
+📍 When posting: tap Add location → Phone ElectriK, Torrance
 
 ----------------------------------------
 TIKTOK (caption)
@@ -1313,7 +1337,7 @@ Cracked iPad screen? Not charging? Battery dying? 📱 We fix iPads and Android 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
-#ipadrepair #crackedipad #tabletrepair #ipad #phoneelectrik #torrance #southbay #phonerepair
+#ipadrepair #crackedipad #tabletrepair #ipad #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair
 
 ----------------------------------------
 INSTAGRAM REELS (caption)
@@ -1325,7 +1349,7 @@ Cracked iPad screen? Not charging? Battery dying? 📱 We fix iPads and Android 
 🕘 Mon–Sat 9AM–8PM · Sun 10AM–6PM
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 
-#ipadrepair #crackedipad #tabletrepair #ipad #phoneelectrik #torrance #southbay #phonerepair
+#ipadrepair #crackedipad #tabletrepair #ipad #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair
 
 ----------------------------------------
 YOUTUBE SHORTS
@@ -1342,7 +1366,7 @@ Cracked iPad screen? Not charging? Battery dying? 📱 We fix iPads and Android 
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#ipadrepair #crackedipad #tabletrepair #ipad #phoneelectrik #torrance #southbay #phonerepair #shorts
+#ipadrepair #crackedipad #tabletrepair #ipad #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #shorts
 ```
 
 ---
@@ -1359,6 +1383,7 @@ Cracked iPad screen? Not charging? Battery dying? 📱 We fix iPads and Android 
 ```
 VIDEO: 25-data-recovery.mp4
 TOPIC: Phone won't turn on? Your photos might still be saved
+📍 When posting: tap Add location → Phone ElectriK, Torrance
 
 ----------------------------------------
 TIKTOK (caption)
@@ -1368,7 +1393,7 @@ Phone won't turn on and your photos are stuck inside? 📸 Bring it in and we'll
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
-#datarecovery #lostphotos #phonewontturnon #recoverphotos #phoneelectrik #torrance #southbay #phonerepair
+#datarecovery #lostphotos #phonewontturnon #recoverphotos #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair
 
 ----------------------------------------
 INSTAGRAM REELS (caption)
@@ -1380,7 +1405,7 @@ Phone won't turn on and your photos are stuck inside? 📸 Bring it in and we'll
 🕘 Mon–Sat 9AM–8PM · Sun 10AM–6PM
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 
-#datarecovery #lostphotos #phonewontturnon #recoverphotos #phoneelectrik #torrance #southbay #phonerepair
+#datarecovery #lostphotos #phonewontturnon #recoverphotos #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair
 
 ----------------------------------------
 YOUTUBE SHORTS
@@ -1397,7 +1422,7 @@ Phone won't turn on and your photos are stuck inside? 📸 Bring it in and we'll
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#datarecovery #lostphotos #phonewontturnon #recoverphotos #phoneelectrik #torrance #southbay #phonerepair #shorts
+#datarecovery #lostphotos #phonewontturnon #recoverphotos #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #shorts
 ```
 
 ---
@@ -1414,6 +1439,7 @@ Phone won't turn on and your photos are stuck inside? 📸 Bring it in and we'll
 ```
 VIDEO: 26-factory-reset.mp4
 TOPIC: Selling your phone? Wipe it first
+📍 When posting: tap Add location → Phone ElectriK, Torrance
 
 ----------------------------------------
 TIKTOK (caption)
@@ -1423,7 +1449,7 @@ Selling or giving away your phone? 🔁 We'll wipe it clean so nobody sees your 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
-#factoryreset #sellyourphone #privacy #phonetips #phoneelectrik #torrance #southbay #phonerepair
+#factoryreset #sellyourphone #privacy #phonetips #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair
 
 ----------------------------------------
 INSTAGRAM REELS (caption)
@@ -1435,7 +1461,7 @@ Selling or giving away your phone? 🔁 We'll wipe it clean so nobody sees your 
 🕘 Mon–Sat 9AM–8PM · Sun 10AM–6PM
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 
-#factoryreset #sellyourphone #privacy #phonetips #phoneelectrik #torrance #southbay #phonerepair
+#factoryreset #sellyourphone #privacy #phonetips #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair
 
 ----------------------------------------
 YOUTUBE SHORTS
@@ -1452,7 +1478,7 @@ Selling or giving away your phone? 🔁 We'll wipe it clean so nobody sees your 
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#factoryreset #sellyourphone #privacy #phonetips #phoneelectrik #torrance #southbay #phonerepair #shorts
+#factoryreset #sellyourphone #privacy #phonetips #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #shorts
 ```
 
 ---
@@ -1469,6 +1495,7 @@ Selling or giving away your phone? 🔁 We'll wipe it clean so nobody sees your 
 ```
 VIDEO: 27-special-orders.mp4
 TOPIC: Rare phone? We can order the part
+📍 When posting: tap Add location → Phone ElectriK, Torrance
 
 ----------------------------------------
 TIKTOK (caption)
@@ -1478,7 +1505,7 @@ Got a less common phone or device? 📦 Bring it in so we can see it, confirm th
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
-#phonerepair #rarephone #specialorder #anyphone #phoneelectrik #torrance #southbay
+#phonerepair #rarephone #specialorder #anyphone #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson
 
 ----------------------------------------
 INSTAGRAM REELS (caption)
@@ -1490,7 +1517,7 @@ Got a less common phone or device? 📦 Bring it in so we can see it, confirm th
 🕘 Mon–Sat 9AM–8PM · Sun 10AM–6PM
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 
-#phonerepair #rarephone #specialorder #anyphone #phoneelectrik #torrance #southbay
+#phonerepair #rarephone #specialorder #anyphone #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson
 
 ----------------------------------------
 YOUTUBE SHORTS
@@ -1507,7 +1534,7 @@ Got a less common phone or device? 📦 Bring it in so we can see it, confirm th
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#phonerepair #rarephone #specialorder #anyphone #phoneelectrik #torrance #southbay #shorts
+#phonerepair #rarephone #specialorder #anyphone #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #shorts
 ```
 
 ---
@@ -1524,6 +1551,7 @@ Got a less common phone or device? 📦 Bring it in so we can see it, confirm th
 ```
 VIDEO: 28-samsung-foldables.mp4
 TOPIC: Samsung Z Fold or Z Flip broken?
+📍 When posting: tap Add location → Phone ElectriK, Torrance
 
 ----------------------------------------
 TIKTOK (caption)
@@ -1533,7 +1561,7 @@ Z Fold or Z Flip screen broken? 📱 We fix Samsung foldables, plus every S, A a
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
-#zfold #zflip #samsungrepair #galaxy #phoneelectrik #torrance #southbay #phonerepair
+#zfold #zflip #samsungrepair #galaxy #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair
 
 ----------------------------------------
 INSTAGRAM REELS (caption)
@@ -1545,7 +1573,7 @@ Z Fold or Z Flip screen broken? 📱 We fix Samsung foldables, plus every S, A a
 🕘 Mon–Sat 9AM–8PM · Sun 10AM–6PM
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 
-#zfold #zflip #samsungrepair #galaxy #phoneelectrik #torrance #southbay #phonerepair
+#zfold #zflip #samsungrepair #galaxy #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair
 
 ----------------------------------------
 YOUTUBE SHORTS
@@ -1562,7 +1590,7 @@ Z Fold or Z Flip screen broken? 📱 We fix Samsung foldables, plus every S, A a
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#zfold #zflip #samsungrepair #galaxy #phoneelectrik #torrance #southbay #phonerepair #shorts
+#zfold #zflip #samsungrepair #galaxy #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #shorts
 ```
 
 ---
@@ -1579,6 +1607,7 @@ Z Fold or Z Flip screen broken? 📱 We fix Samsung foldables, plus every S, A a
 ```
 VIDEO: 29-all-brands.mp4
 TOPIC: Not an iPhone? We fix it too
+📍 When posting: tap Add location → Phone ElectriK, Torrance
 
 ----------------------------------------
 TIKTOK (caption)
@@ -1588,7 +1617,7 @@ Not an iPhone? No problem 📱 We fix Samsung, Google Pixel, Motorola, OnePlus, 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
-#googlepixel #motorola #oneplus #androidrepair #phoneelectrik #torrance #southbay #phonerepair
+#googlepixel #motorola #oneplus #androidrepair #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair
 
 ----------------------------------------
 INSTAGRAM REELS (caption)
@@ -1600,7 +1629,7 @@ Not an iPhone? No problem 📱 We fix Samsung, Google Pixel, Motorola, OnePlus, 
 🕘 Mon–Sat 9AM–8PM · Sun 10AM–6PM
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 
-#googlepixel #motorola #oneplus #androidrepair #phoneelectrik #torrance #southbay #phonerepair
+#googlepixel #motorola #oneplus #androidrepair #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair
 
 ----------------------------------------
 YOUTUBE SHORTS
@@ -1617,7 +1646,7 @@ Not an iPhone? No problem 📱 We fix Samsung, Google Pixel, Motorola, OnePlus, 
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#googlepixel #motorola #oneplus #androidrepair #phoneelectrik #torrance #southbay #phonerepair #shorts
+#googlepixel #motorola #oneplus #androidrepair #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #shorts
 ```
 
 ---
@@ -1634,6 +1663,7 @@ Not an iPhone? No problem 📱 We fix Samsung, Google Pixel, Motorola, OnePlus, 
 ```
 VIDEO: 30-battery-17.mp4
 TOPIC: Phone says 100% then dies at 17%?
+📍 When posting: tap Add location → Phone ElectriK, Torrance
 
 ----------------------------------------
 TIKTOK (caption)
@@ -1643,7 +1673,7 @@ Phone shows 100%, then jumps to 17% and shuts off? 🔋 That's your battery. We 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
-#batterydrain #iphonebattery #batteryreplacement #phonedies #phoneelectrik #torrance #southbay #phonerepair
+#batterydrain #iphonebattery #batteryreplacement #phonedies #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair
 
 ----------------------------------------
 INSTAGRAM REELS (caption)
@@ -1655,7 +1685,7 @@ Phone shows 100%, then jumps to 17% and shuts off? 🔋 That's your battery. We 
 🕘 Mon–Sat 9AM–8PM · Sun 10AM–6PM
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 
-#batterydrain #iphonebattery #batteryreplacement #phonedies #phoneelectrik #torrance #southbay #phonerepair
+#batterydrain #iphonebattery #batteryreplacement #phonedies #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair
 
 ----------------------------------------
 YOUTUBE SHORTS
@@ -1672,7 +1702,7 @@ Phone shows 100%, then jumps to 17% and shuts off? 🔋 That's your battery. We 
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#batterydrain #iphonebattery #batteryreplacement #phonedies #phoneelectrik #torrance #southbay #phonerepair #shorts
+#batterydrain #iphonebattery #batteryreplacement #phonedies #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #shorts
 ```
 
 ---
@@ -1689,6 +1719,7 @@ Phone shows 100%, then jumps to 17% and shuts off? 🔋 That's your battery. We 
 ```
 VIDEO: 31-swollen-battery.mp4
 TOPIC: Swollen battery? Stop charging it now
+📍 When posting: tap Add location → Phone ElectriK, Torrance
 
 ----------------------------------------
 TIKTOK (caption)
@@ -1698,7 +1729,7 @@ Is your phone's back bulging or the screen lifting? ⚠️ That's a swollen batt
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
-#swollenbattery #batterysafety #firehazard #phonesafety #phoneelectrik #torrance #southbay #phonerepair
+#swollenbattery #batterysafety #firehazard #phonesafety #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair
 
 ----------------------------------------
 INSTAGRAM REELS (caption)
@@ -1710,7 +1741,7 @@ Is your phone's back bulging or the screen lifting? ⚠️ That's a swollen batt
 🕘 Mon–Sat 9AM–8PM · Sun 10AM–6PM
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 
-#swollenbattery #batterysafety #firehazard #phonesafety #phoneelectrik #torrance #southbay #phonerepair
+#swollenbattery #batterysafety #firehazard #phonesafety #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair
 
 ----------------------------------------
 YOUTUBE SHORTS
@@ -1727,7 +1758,7 @@ Is your phone's back bulging or the screen lifting? ⚠️ That's a swollen batt
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#swollenbattery #batterysafety #firehazard #phonesafety #phoneelectrik #torrance #southbay #phonerepair #shorts
+#swollenbattery #batterysafety #firehazard #phonesafety #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #shorts
 ```
 
 ---
@@ -1744,6 +1775,7 @@ Is your phone's back bulging or the screen lifting? ⚠️ That's a swollen batt
 ```
 VIDEO: 32-black-screen.mp4
 TOPIC: Phone rings but the screen is black?
+📍 When posting: tap Add location → Phone ElectriK, Torrance
 
 ----------------------------------------
 TIKTOK (caption)
@@ -1753,7 +1785,7 @@ Phone rings but the screen stays black? 📱 It's probably the screen, not the w
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
-#blackscreen #screenrepair #iphonerepair #phonerepair #phoneelectrik #torrance #southbay
+#blackscreen #screenrepair #iphonerepair #phonerepair #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson
 
 ----------------------------------------
 INSTAGRAM REELS (caption)
@@ -1765,7 +1797,7 @@ Phone rings but the screen stays black? 📱 It's probably the screen, not the w
 🕘 Mon–Sat 9AM–8PM · Sun 10AM–6PM
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 
-#blackscreen #screenrepair #iphonerepair #phonerepair #phoneelectrik #torrance #southbay
+#blackscreen #screenrepair #iphonerepair #phonerepair #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson
 
 ----------------------------------------
 YOUTUBE SHORTS
@@ -1782,7 +1814,7 @@ Phone rings but the screen stays black? 📱 It's probably the screen, not the w
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#blackscreen #screenrepair #iphonerepair #phonerepair #phoneelectrik #torrance #southbay #shorts
+#blackscreen #screenrepair #iphonerepair #phonerepair #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #shorts
 ```
 
 ---
@@ -1799,6 +1831,7 @@ Phone rings but the screen stays black? 📱 It's probably the screen, not the w
 ```
 VIDEO: 33-how-it-works.mp4
 TOPIC: What happens when you walk in
+📍 When posting: tap Add location → Phone ElectriK, Torrance
 
 ----------------------------------------
 TIKTOK (caption)
@@ -1808,7 +1841,7 @@ Never been in? Here's how it works 🚶 Walk in, we check your device, tell you 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
-#phonerepair #howitworks #honestbusiness #walkin #phoneelectrik #torrance #southbay
+#phonerepair #howitworks #honestbusiness #walkin #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson
 
 ----------------------------------------
 INSTAGRAM REELS (caption)
@@ -1820,7 +1853,7 @@ Never been in? Here's how it works 🚶 Walk in, we check your device, tell you 
 🕘 Mon–Sat 9AM–8PM · Sun 10AM–6PM
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 
-#phonerepair #howitworks #honestbusiness #walkin #phoneelectrik #torrance #southbay
+#phonerepair #howitworks #honestbusiness #walkin #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson
 
 ----------------------------------------
 YOUTUBE SHORTS
@@ -1837,7 +1870,7 @@ Never been in? Here's how it works 🚶 Walk in, we check your device, tell you 
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#phonerepair #howitworks #honestbusiness #walkin #phoneelectrik #torrance #southbay #shorts
+#phonerepair #howitworks #honestbusiness #walkin #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #shorts
 ```
 
 ---
@@ -1854,6 +1887,7 @@ Never been in? Here's how it works 🚶 Walk in, we check your device, tell you 
 ```
 VIDEO: 34-text-for-quote.mp4
 TOPIC: Want a price? Call or text us
+📍 When posting: tap Add location → Phone ElectriK, Torrance
 
 ----------------------------------------
 TIKTOK (caption)
@@ -1863,7 +1897,7 @@ Want a price on your repair? 📞 Call or text (323) 348-6756. It's the fastest 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
-#phonerepair #repairquote #callortext #torrance #phoneelectrik #southbay
+#phonerepair #repairquote #callortext #torrance #phoneelectrik #southbay #redondobeach #gardena #lomita #carson
 
 ----------------------------------------
 INSTAGRAM REELS (caption)
@@ -1875,7 +1909,7 @@ Want a price on your repair? 📞 Call or text (323) 348-6756. It's the fastest 
 🕘 Mon–Sat 9AM–8PM · Sun 10AM–6PM
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 
-#phonerepair #repairquote #callortext #torrance #phoneelectrik #southbay
+#phonerepair #repairquote #callortext #torrance #phoneelectrik #southbay #redondobeach #gardena #lomita #carson
 
 ----------------------------------------
 YOUTUBE SHORTS
@@ -1892,7 +1926,7 @@ Want a price on your repair? 📞 Call or text (323) 348-6756. It's the fastest 
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#phonerepair #repairquote #callortext #torrance #phoneelectrik #southbay #shorts
+#phonerepair #repairquote #callortext #torrance #phoneelectrik #southbay #redondobeach #gardena #lomita #carson #shorts
 ```
 
 ---
@@ -1909,6 +1943,7 @@ Want a price on your repair? 📞 Call or text (323) 348-6756. It's the fastest 
 ```
 VIDEO: 35-open-sunday.mp4
 TOPIC: Phone broke on a Sunday? We're open
+📍 When posting: tap Add location → Phone ElectriK, Torrance
 
 ----------------------------------------
 TIKTOK (caption)
@@ -1918,7 +1953,7 @@ Phone broke on a Sunday? 📅 We're open! Sunday 10AM–6PM, Monday–Saturday 9
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
-#opensunday #phonerepair #weekend #torrance #phoneelectrik #southbay
+#opensunday #phonerepair #weekend #torrance #phoneelectrik #southbay #redondobeach #gardena #lomita #carson
 
 ----------------------------------------
 INSTAGRAM REELS (caption)
@@ -1930,7 +1965,7 @@ Phone broke on a Sunday? 📅 We're open! Sunday 10AM–6PM, Monday–Saturday 9
 🕘 Mon–Sat 9AM–8PM · Sun 10AM–6PM
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 
-#opensunday #phonerepair #weekend #torrance #phoneelectrik #southbay
+#opensunday #phonerepair #weekend #torrance #phoneelectrik #southbay #redondobeach #gardena #lomita #carson
 
 ----------------------------------------
 YOUTUBE SHORTS
@@ -1947,7 +1982,7 @@ Phone broke on a Sunday? 📅 We're open! Sunday 10AM–6PM, Monday–Saturday 9
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#opensunday #phonerepair #weekend #torrance #phoneelectrik #southbay #shorts
+#opensunday #phonerepair #weekend #torrance #phoneelectrik #southbay #redondobeach #gardena #lomita #carson #shorts
 ```
 
 ---
@@ -1964,6 +1999,7 @@ Phone broke on a Sunday? 📅 We're open! Sunday 10AM–6PM, Monday–Saturday 9
 ```
 VIDEO: 36-screen-protector.mp4
 TOPIC: A screen protector costs less than a new screen
+📍 When posting: tap Add location → Phone ElectriK, Torrance
 
 ----------------------------------------
 TIKTOK (caption)
@@ -1973,7 +2009,7 @@ A screen protector costs way less than a new screen 🛡️ Grab one when you're
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
-#screenprotector #protectyourphone #phonecase #phoneaccessories #phoneelectrik #torrance #southbay #phonerepair
+#screenprotector #protectyourphone #phonecase #phoneaccessories #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair
 
 ----------------------------------------
 INSTAGRAM REELS (caption)
@@ -1985,7 +2021,7 @@ A screen protector costs way less than a new screen 🛡️ Grab one when you're
 🕘 Mon–Sat 9AM–8PM · Sun 10AM–6PM
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 
-#screenprotector #protectyourphone #phonecase #phoneaccessories #phoneelectrik #torrance #southbay #phonerepair
+#screenprotector #protectyourphone #phonecase #phoneaccessories #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair
 
 ----------------------------------------
 YOUTUBE SHORTS
@@ -2002,7 +2038,7 @@ A screen protector costs way less than a new screen 🛡️ Grab one when you're
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#screenprotector #protectyourphone #phonecase #phoneaccessories #phoneelectrik #torrance #southbay #phonerepair #shorts
+#screenprotector #protectyourphone #phonecase #phoneaccessories #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #shorts
 ```
 
 ---
@@ -2022,6 +2058,7 @@ A screen protector costs way less than a new screen 🛡️ Grab one when you're
 ```
 VIDEO: 37-holiday-gifts.mp4
 TOPIC: Holiday shopping? We've got you covered
+📍 When posting: tap Add location → Phone ElectriK, Torrance
 
 ----------------------------------------
 TIKTOK (caption)
@@ -2031,7 +2068,7 @@ Holiday shopping for your kids, family or someone you care about? 🎁 We've got
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
-#holidaygifts #giftideas #techgifts #holidayshopping #phoneelectrik #torrance #southbay #phonerepair
+#holidaygifts #giftideas #techgifts #holidayshopping #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair
 
 ----------------------------------------
 INSTAGRAM REELS (caption)
@@ -2043,7 +2080,7 @@ Holiday shopping for your kids, family or someone you care about? 🎁 We've got
 🕘 Mon–Sat 9AM–8PM · Sun 10AM–6PM
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 
-#holidaygifts #giftideas #techgifts #holidayshopping #phoneelectrik #torrance #southbay #phonerepair
+#holidaygifts #giftideas #techgifts #holidayshopping #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair
 
 ----------------------------------------
 YOUTUBE SHORTS
@@ -2060,7 +2097,7 @@ Holiday shopping for your kids, family or someone you care about? 🎁 We've got
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#holidaygifts #giftideas #techgifts #holidayshopping #phoneelectrik #torrance #southbay #phonerepair #shorts
+#holidaygifts #giftideas #techgifts #holidayshopping #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #shorts
 ```
 
 ---
@@ -2077,6 +2114,7 @@ Holiday shopping for your kids, family or someone you care about? 🎁 We've got
 ```
 VIDEO: 38-screen-options.mp4
 TOPIC: Screen repair for every budget
+📍 When posting: tap Add location → Phone ElectriK, Torrance
 
 ----------------------------------------
 TIKTOK (caption)
@@ -2086,7 +2124,7 @@ Screen repair for every budget 📱 We have more than one screen quality option,
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
-#screenrepair #affordable #iphonerepair #samsungrepair #phoneelectrik #torrance #southbay #phonerepair
+#screenrepair #affordable #iphonerepair #samsungrepair #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair
 
 ----------------------------------------
 INSTAGRAM REELS (caption)
@@ -2098,7 +2136,7 @@ Screen repair for every budget 📱 We have more than one screen quality option,
 🕘 Mon–Sat 9AM–8PM · Sun 10AM–6PM
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 
-#screenrepair #affordable #iphonerepair #samsungrepair #phoneelectrik #torrance #southbay #phonerepair
+#screenrepair #affordable #iphonerepair #samsungrepair #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair
 
 ----------------------------------------
 YOUTUBE SHORTS
@@ -2115,7 +2153,7 @@ Screen repair for every budget 📱 We have more than one screen quality option,
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#screenrepair #affordable #iphonerepair #samsungrepair #phoneelectrik #torrance #southbay #phonerepair #shorts
+#screenrepair #affordable #iphonerepair #samsungrepair #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #shorts
 ```
 
 ---
@@ -2136,6 +2174,7 @@ Screen repair for every budget 📱 We have more than one screen quality option,
 ```
 VIDEO: 39-follow-us.mp4
 TOPIC: Follow us, save our contact, and leave us a review
+📍 When posting: tap Add location → Phone ElectriK, Torrance
 
 ----------------------------------------
 TIKTOK (caption)
@@ -2154,7 +2193,7 @@ Follow @phoneelectrik on TikTok, Instagram and YouTube. Already been in? A revie
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
-#supportlocal #smallbusiness #followus #leaveareview #phoneelectrik #torrance #southbay #phonerepair
+#supportlocal #smallbusiness #followus #leaveareview #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair
 
 ----------------------------------------
 INSTAGRAM REELS (caption)
@@ -2175,7 +2214,7 @@ Follow @phoneelectrik on TikTok, Instagram and YouTube. Already been in? A revie
 🕘 Mon–Sat 9AM–8PM · Sun 10AM–6PM
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 
-#supportlocal #smallbusiness #followus #leaveareview #phoneelectrik #torrance #southbay #phonerepair
+#supportlocal #smallbusiness #followus #leaveareview #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair
 
 ----------------------------------------
 YOUTUBE SHORTS
@@ -2201,7 +2240,7 @@ Follow @phoneelectrik on TikTok, Instagram and YouTube. Already been in? A revie
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#supportlocal #smallbusiness #followus #leaveareview #phoneelectrik #torrance #southbay #phonerepair #shorts
+#supportlocal #smallbusiness #followus #leaveareview #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #shorts
 ```
 
 ---
@@ -2223,6 +2262,7 @@ Follow @phoneelectrik on TikTok, Instagram and YouTube. Already been in? A revie
 ```
 VIDEO: 40-why-trust-us.mp4
 TOPIC: Why you can trust Phone ElectriK
+📍 When posting: tap Add location → Phone ElectriK, Torrance
 
 ----------------------------------------
 TIKTOK (caption)
@@ -2232,7 +2272,7 @@ Why the South Bay trusts us with their phones ⭐ 4.7 stars on Yelp, 4.6 on Goog
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
-#trustedrepair #phonerepair #honestbusiness #5stars #phoneelectrik #torrance #southbay
+#trustedrepair #phonerepair #honestbusiness #5stars #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson
 
 ----------------------------------------
 INSTAGRAM REELS (caption)
@@ -2244,7 +2284,7 @@ Why the South Bay trusts us with their phones ⭐ 4.7 stars on Yelp, 4.6 on Goog
 🕘 Mon–Sat 9AM–8PM · Sun 10AM–6PM
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 
-#trustedrepair #phonerepair #honestbusiness #5stars #phoneelectrik #torrance #southbay
+#trustedrepair #phonerepair #honestbusiness #5stars #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson
 
 ----------------------------------------
 YOUTUBE SHORTS
@@ -2261,7 +2301,7 @@ Why the South Bay trusts us with their phones ⭐ 4.7 stars on Yelp, 4.6 on Goog
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#trustedrepair #phonerepair #honestbusiness #5stars #phoneelectrik #torrance #southbay #shorts
+#trustedrepair #phonerepair #honestbusiness #5stars #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #shorts
 ```
 
 ---
@@ -2283,6 +2323,7 @@ Why the South Bay trusts us with their phones ⭐ 4.7 stars on Yelp, 4.6 on Goog
 ```
 VIDEO: 41-why-different.mp4
 TOPIC: What makes us different from other repair shops
+📍 When posting: tap Add location → Phone ElectriK, Torrance
 
 ----------------------------------------
 TIKTOK (caption)
@@ -2292,7 +2333,7 @@ What makes Phone ElectriK different 🔧 We tell you the truth, most repairs are
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
-#phonerepair #localbusiness #honestbusiness #fixdontreplace #phoneelectrik #torrance #southbay
+#phonerepair #localbusiness #honestbusiness #fixdontreplace #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson
 
 ----------------------------------------
 INSTAGRAM REELS (caption)
@@ -2304,7 +2345,7 @@ What makes Phone ElectriK different 🔧 We tell you the truth, most repairs are
 🕘 Mon–Sat 9AM–8PM · Sun 10AM–6PM
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 
-#phonerepair #localbusiness #honestbusiness #fixdontreplace #phoneelectrik #torrance #southbay
+#phonerepair #localbusiness #honestbusiness #fixdontreplace #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson
 
 ----------------------------------------
 YOUTUBE SHORTS
@@ -2321,7 +2362,7 @@ What makes Phone ElectriK different 🔧 We tell you the truth, most repairs are
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#phonerepair #localbusiness #honestbusiness #fixdontreplace #phoneelectrik #torrance #southbay #shorts
+#phonerepair #localbusiness #honestbusiness #fixdontreplace #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #shorts
 ```
 
 ---
@@ -2343,6 +2384,7 @@ What makes Phone ElectriK different 🔧 We tell you the truth, most repairs are
 ```
 VIDEO: 42-thank-you-south-bay.mp4
 TOPIC: Thank you, South Bay
+📍 When posting: tap Add location → Phone ElectriK, Torrance
 
 ----------------------------------------
 TIKTOK (caption)
@@ -2352,7 +2394,7 @@ Thank you, South Bay 🧡 To everyone in Torrance, Redondo Beach, Hermosa Beach,
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
-#thankyou #southbay #supportlocal #smallbusiness #phoneelectrik #torrance #phonerepair
+#thankyou #southbay #supportlocal #smallbusiness #phoneelectrik #torrance #redondobeach #gardena #lomita #carson #phonerepair
 
 ----------------------------------------
 INSTAGRAM REELS (caption)
@@ -2364,7 +2406,7 @@ Thank you, South Bay 🧡 To everyone in Torrance, Redondo Beach, Hermosa Beach,
 🕘 Mon–Sat 9AM–8PM · Sun 10AM–6PM
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 
-#thankyou #southbay #supportlocal #smallbusiness #phoneelectrik #torrance #phonerepair
+#thankyou #southbay #supportlocal #smallbusiness #phoneelectrik #torrance #redondobeach #gardena #lomita #carson #phonerepair
 
 ----------------------------------------
 YOUTUBE SHORTS
@@ -2381,7 +2423,7 @@ Thank you, South Bay 🧡 To everyone in Torrance, Redondo Beach, Hermosa Beach,
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#thankyou #southbay #supportlocal #smallbusiness #phoneelectrik #torrance #phonerepair #shorts
+#thankyou #southbay #supportlocal #smallbusiness #phoneelectrik #torrance #redondobeach #gardena #lomita #carson #phonerepair #shorts
 ```
 
 ---
@@ -2400,6 +2442,7 @@ Thank you, South Bay 🧡 To everyone in Torrance, Redondo Beach, Hermosa Beach,
 ```
 VIDEO: 43-holiday-travel.mp4
 TOPIC: Traveling this week? Don't let your phone die
+📍 When posting: tap Add location → Phone ElectriK, Torrance
 
 ----------------------------------------
 TIKTOK (caption)
@@ -2409,7 +2452,7 @@ Heading out to see family this week? 🚗✈️ Don't get stuck with a dying bat
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
-#holidaytravel #roadtrip #phonebattery #powerbank #phoneelectrik #torrance #southbay #phonerepair
+#holidaytravel #roadtrip #phonebattery #powerbank #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair
 
 ----------------------------------------
 INSTAGRAM REELS (caption)
@@ -2421,7 +2464,7 @@ Heading out to see family this week? 🚗✈️ Don't get stuck with a dying bat
 🕘 Mon–Sat 9AM–8PM · Sun 10AM–6PM
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 
-#holidaytravel #roadtrip #phonebattery #powerbank #phoneelectrik #torrance #southbay #phonerepair
+#holidaytravel #roadtrip #phonebattery #powerbank #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair
 
 ----------------------------------------
 YOUTUBE SHORTS
@@ -2438,7 +2481,7 @@ Heading out to see family this week? 🚗✈️ Don't get stuck with a dying bat
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#holidaytravel #roadtrip #phonebattery #powerbank #phoneelectrik #torrance #southbay #phonerepair #shorts
+#holidaytravel #roadtrip #phonebattery #powerbank #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #shorts
 ```
 
 ---
@@ -2451,6 +2494,7 @@ Heading out to see family this week? 🚗✈️ Don't get stuck with a dying bat
 ```
 VIDEO: 44-mohammed-fix-it.mp4
 TOPIC: Cracked screen? Don't buy a new phone, fix it
+📍 When posting: tap Add location → Phone ElectriK, Torrance
 
 ----------------------------------------
 TIKTOK (caption)
@@ -2460,7 +2504,7 @@ Is this your phone right now? 📱 Don't buy a new one, fix it. It's cheaper, yo
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
-#crackedscreen #fixdontreplace #phonerepair #smallbusiness #phoneelectrik #torrance #southbay
+#crackedscreen #fixdontreplace #phonerepair #smallbusiness #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson
 
 ----------------------------------------
 INSTAGRAM REELS (caption)
@@ -2472,7 +2516,7 @@ Is this your phone right now? 📱 Don't buy a new one, fix it. It's cheaper, yo
 🕘 Mon–Sat 9AM–8PM · Sun 10AM–6PM
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 
-#crackedscreen #fixdontreplace #phonerepair #smallbusiness #phoneelectrik #torrance #southbay
+#crackedscreen #fixdontreplace #phonerepair #smallbusiness #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson
 
 ----------------------------------------
 YOUTUBE SHORTS
@@ -2489,7 +2533,7 @@ Is this your phone right now? 📱 Don't buy a new one, fix it. It's cheaper, yo
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#crackedscreen #fixdontreplace #phonerepair #smallbusiness #phoneelectrik #torrance #southbay #shorts
+#crackedscreen #fixdontreplace #phonerepair #smallbusiness #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #shorts
 ```
 
 ---
@@ -2513,6 +2557,7 @@ Is this your phone right now? 📱 Don't buy a new one, fix it. It's cheaper, yo
 ```
 VIDEO: 45-thank-you-followers.mp4
 TOPIC: Thank you for following & subscribing
+📍 When posting: tap Add location → Phone ElectriK, Torrance
 
 ----------------------------------------
 TIKTOK (caption)
@@ -2522,7 +2567,7 @@ Thank you 🧡 To everyone who follows, subscribes, watches, likes, comments and
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
-#thankyou #followers #supportlocal #smallbusiness #phoneelectrik #torrance #southbay #phonerepair
+#thankyou #followers #supportlocal #smallbusiness #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair
 
 ----------------------------------------
 INSTAGRAM REELS (caption)
@@ -2534,7 +2579,7 @@ Thank you 🧡 To everyone who follows, subscribes, watches, likes, comments and
 🕘 Mon–Sat 9AM–8PM · Sun 10AM–6PM
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 
-#thankyou #followers #supportlocal #smallbusiness #phoneelectrik #torrance #southbay #phonerepair
+#thankyou #followers #supportlocal #smallbusiness #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair
 
 ----------------------------------------
 YOUTUBE SHORTS
@@ -2551,7 +2596,7 @@ Thank you 🧡 To everyone who follows, subscribes, watches, likes, comments and
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#thankyou #followers #supportlocal #smallbusiness #phoneelectrik #torrance #southbay #phonerepair #shorts
+#thankyou #followers #supportlocal #smallbusiness #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #shorts
 ```
 
 ---
@@ -2564,6 +2609,7 @@ Thank you 🧡 To everyone who follows, subscribes, watches, likes, comments and
 ```
 VIDEO: 46-iphone17pro-full-youtube.mp4
 TOPIC: iPhone 17 Pro Screen Replacement | Full Repair | Phone ElectriK Torrance
+📍 When posting: tap Add location → Phone ElectriK, Torrance
 
 ----------------------------------------
 TIKTOK (caption)
@@ -2573,7 +2619,7 @@ iPhone 17 Pro screen replacement 📱🔧 This iPhone 17 Pro came in with a brok
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
-#iphone17pro #screenreplacement #iphonerepair #phonerepair #phoneelectrik #torrance #southbay
+#iphone17pro #screenreplacement #iphonerepair #phonerepair #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson
 
 ----------------------------------------
 INSTAGRAM REELS (caption)
@@ -2585,7 +2631,7 @@ iPhone 17 Pro screen replacement 📱🔧 This iPhone 17 Pro came in with a brok
 🕘 Mon–Sat 9AM–8PM · Sun 10AM–6PM
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 
-#iphone17pro #screenreplacement #iphonerepair #phonerepair #phoneelectrik #torrance #southbay
+#iphone17pro #screenreplacement #iphonerepair #phonerepair #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson
 
 ----------------------------------------
 YOUTUBE SHORTS
@@ -2602,7 +2648,7 @@ iPhone 17 Pro screen replacement 📱🔧 This iPhone 17 Pro came in with a brok
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#iphone17pro #screenreplacement #iphonerepair #phonerepair #phoneelectrik #torrance #southbay #shorts
+#iphone17pro #screenreplacement #iphonerepair #phonerepair #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #shorts
 ```
 
 ---
@@ -2615,6 +2661,7 @@ iPhone 17 Pro screen replacement 📱🔧 This iPhone 17 Pro came in with a brok
 ```
 VIDEO: 47-iphone17pro-teaser.mp4
 TOPIC: This iPhone 17 Pro came in broken… will it turn back on?
+📍 When posting: tap Add location → Phone ElectriK, Torrance
 
 ----------------------------------------
 TIKTOK (caption)
@@ -2624,7 +2671,7 @@ This iPhone 17 Pro came in with a broken screen 😬 We opened it up, took out t
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
-#iphone17pro #screenrepair #iphonerepair #phonerepair #phoneelectrik #torrance #southbay
+#iphone17pro #screenrepair #iphonerepair #phonerepair #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson
 
 ----------------------------------------
 INSTAGRAM REELS (caption)
@@ -2636,7 +2683,7 @@ This iPhone 17 Pro came in with a broken screen 😬 We opened it up, took out t
 🕘 Mon–Sat 9AM–8PM · Sun 10AM–6PM
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 
-#iphone17pro #screenrepair #iphonerepair #phonerepair #phoneelectrik #torrance #southbay
+#iphone17pro #screenrepair #iphonerepair #phonerepair #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson
 
 ----------------------------------------
 YOUTUBE SHORTS
@@ -2653,7 +2700,7 @@ This iPhone 17 Pro came in with a broken screen 😬 We opened it up, took out t
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#iphone17pro #screenrepair #iphonerepair #phonerepair #phoneelectrik #torrance #southbay #shorts
+#iphone17pro #screenrepair #iphonerepair #phonerepair #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #shorts
 ```
 
 ---
@@ -2666,6 +2713,7 @@ This iPhone 17 Pro came in with a broken screen 😬 We opened it up, took out t
 ```
 VIDEO: 50-three-things-never-do.mp4
 TOPIC: 3 things a phone repair tech would never do with their phone
+📍 When posting: tap Add location → Phone ElectriK, Torrance
 
 ----------------------------------------
 TIKTOK (caption)
@@ -2675,7 +2723,7 @@ TIKTOK (caption)
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
-#phonetips #phonesafety #batterysafety #techtips #phoneelectrik #torrance #southbay #phonerepair
+#phonetips #phonesafety #batterysafety #techtips #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair
 
 ----------------------------------------
 INSTAGRAM REELS (caption)
@@ -2687,7 +2735,7 @@ INSTAGRAM REELS (caption)
 🕘 Mon–Sat 9AM–8PM · Sun 10AM–6PM
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 
-#phonetips #phonesafety #batterysafety #techtips #phoneelectrik #torrance #southbay #phonerepair
+#phonetips #phonesafety #batterysafety #techtips #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair
 
 ----------------------------------------
 YOUTUBE SHORTS
@@ -2704,7 +2752,7 @@ DESCRIPTION:
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#phonetips #phonesafety #batterysafety #techtips #phoneelectrik #torrance #southbay #phonerepair #shorts
+#phonetips #phonesafety #batterysafety #techtips #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #shorts
 ```
 
 ---
@@ -2717,6 +2765,7 @@ DESCRIPTION:
 ```
 VIDEO: 51-three-things-tiktok.mp4
 TOPIC: 3 things a phone repair tech would NEVER do
+📍 When posting: tap Add location → Phone ElectriK, Torrance
 
 ----------------------------------------
 TIKTOK (caption)
@@ -2726,7 +2775,7 @@ TIKTOK (caption)
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
-#phonetips #iphonetips #techtok #phonerepair #phoneelectrik #torrance #southbay
+#phonetips #iphonetips #techtok #phonerepair #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson
 
 ----------------------------------------
 INSTAGRAM REELS (caption)
@@ -2738,7 +2787,7 @@ INSTAGRAM REELS (caption)
 🕘 Mon–Sat 9AM–8PM · Sun 10AM–6PM
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 
-#phonetips #iphonetips #techtok #phonerepair #phoneelectrik #torrance #southbay
+#phonetips #iphonetips #techtok #phonerepair #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson
 
 ----------------------------------------
 YOUTUBE SHORTS
@@ -2755,7 +2804,7 @@ DESCRIPTION:
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#phonetips #iphonetips #techtok #phonerepair #phoneelectrik #torrance #southbay #shorts
+#phonetips #iphonetips #techtok #phonerepair #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #shorts
 ```
 
 ---
@@ -2768,6 +2817,7 @@ DESCRIPTION:
 ```
 VIDEO: 52-dont-buy-new-phone-tiktok.mp4
 TOPIC: Cracked screen? Don't buy a new phone
+📍 When posting: tap Add location → Phone ElectriK, Torrance
 
 ----------------------------------------
 TIKTOK (caption)
@@ -2777,7 +2827,7 @@ Cracked screen? Don't buy a new phone 📱 Fix it. It's cheaper and you keep eve
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
-#crackedscreen #iphonerepair #techtok #phonerepair #phoneelectrik #torrance #southbay
+#crackedscreen #iphonerepair #techtok #phonerepair #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson
 
 ----------------------------------------
 INSTAGRAM REELS (caption)
@@ -2789,7 +2839,7 @@ Cracked screen? Don't buy a new phone 📱 Fix it. It's cheaper and you keep eve
 🕘 Mon–Sat 9AM–8PM · Sun 10AM–6PM
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 
-#crackedscreen #iphonerepair #techtok #phonerepair #phoneelectrik #torrance #southbay
+#crackedscreen #iphonerepair #techtok #phonerepair #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson
 
 ----------------------------------------
 YOUTUBE SHORTS
@@ -2806,5 +2856,5 @@ Cracked screen? Don't buy a new phone 📱 Fix it. It's cheaper and you keep eve
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#crackedscreen #iphonerepair #techtok #phonerepair #phoneelectrik #torrance #southbay #shorts
+#crackedscreen #iphonerepair #techtok #phonerepair #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #shorts
 ```

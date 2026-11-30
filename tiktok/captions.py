@@ -9,7 +9,7 @@ SHOP = ["📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504",
         "📞 Call or text (323) 348-6756",
         "🕘 Mon–Sat 9AM–8PM · Sun 10AM–6PM",
         "🚶 No appointment needed · 🛡️ 90-day warranty on every repair"]
-LOCAL = "#phoneelectrik #torrance #southbay #phonerepair"
+LOCAL = "#phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair"
 
 TIKTOK_END = "📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504\n🛡️ 90-day warranty · 🚶 Walk-ins welcome"
 
@@ -23,7 +23,8 @@ for v in data["videos"]:
     # a plain-text caption file next to each video, with the same name: 01-water-damage.mp4 -> 01-water-damage.txt
     line = "-" * 40
     open(os.path.join(HERE, "out", v["id"] + ".txt"), "w").write("\n".join([
-        f"VIDEO: {v['id']}.mp4", f"TOPIC: {v['title']}", "",
+        f"VIDEO: {v['id']}.mp4", f"TOPIC: {v['title']}",
+        "📍 When posting: tap Add location → Phone ElectriK, Torrance", "",
         line, "TIKTOK (caption)", line,
         v["caption"], "", TIKTOK_END, "", tags, "",
         line, "INSTAGRAM REELS (caption)", line,
