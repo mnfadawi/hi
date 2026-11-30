@@ -25,7 +25,9 @@ def local(caption):
 
 for v in data["videos"]:
     v = dict(v, caption=local(v["caption"]))
-    tags = " ".join(dict.fromkeys(f"{v['tags']} {LOCAL}".split()))  # no repeats
+    # Instagram and TikTok allow 5 hashtags: 2 about the topic + #torrance #southbay #phonerepair
+    topic = [t for t in v["tags"].split() if t not in ("#torrance", "#southbay", "#phonerepair", "#phoneelectrik")]
+    tags = " ".join((topic[:2] + ["#torrance", "#southbay", "#phonerepair"])[:5])
     # a plain-text caption file next to each video, with the same name: 01-water-damage.mp4 -> 01-water-damage.txt
     line = "-" * 40
     open(os.path.join(HERE, "out", v["id"] + ".txt"), "w").write("\n".join([
