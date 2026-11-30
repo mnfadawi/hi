@@ -18,7 +18,13 @@ out = ["# Captions for every video",
        "Copy the box for the platform you're posting on. Every caption ends with the shop's info and hashtags.",
        "On TikTok and Instagram, always tag the location **Phone ElectriK, Torrance**.",
        ""]
+def local(caption):
+    """Start every caption with Torrance so the apps (and people) see it's a local shop."""
+    return caption if "Torrance" in caption[:70] else "📍Torrance · " + caption
+
+
 for v in data["videos"]:
+    v = dict(v, caption=local(v["caption"]))
     tags = " ".join(dict.fromkeys(f"{v['tags']} {LOCAL}".split()))  # no repeats
     # a plain-text caption file next to each video, with the same name: 01-water-damage.mp4 -> 01-water-damage.txt
     line = "-" * 40

@@ -37,7 +37,9 @@ and Instagram algorithms, from what works for repair shops, and from the shop's 
 - Whole shot visible, no ugly crops; vertical only.
 
 ## Every caption
-- First line = the hook or a question. Name **Torrance**.
+- First line starts with **📍Torrance** (added automatically if the hook doesn't name it), then the hook or a question.
+- Local hashtags every time: #torrance #southbay #redondobeach #gardena #lomita #carson.
+- Remind to tag the location **Phone ElectriK, Torrance** when posting.
 - End with a question or share ask. Then the address block and 4–8 hashtags.
 - YouTube title: the hook + keyword ("Phone repair tech: …") + #shorts.
 
