@@ -41,7 +41,7 @@ Description:
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#waterdamage #iphonetips #torrance #southbay #phonerepair #shorts
+#waterdamage #iphonetips #ricemyth #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #iphonerepair #screenrepair #losangeles #shorts
 ```
 
 ## 02-battery-signs.mp4: Your phone battery could be a fire hazard
@@ -82,7 +82,7 @@ Description:
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#batterylife #iphonebattery #torrance #southbay #phonerepair #shorts
+#batterylife #iphonebattery #swollenbattery #firehazard #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #iphonerepair #screenrepair #shorts
 ```
 
 ## 03-cracked-screen.mp4: That crack is about to get worse
@@ -123,7 +123,7 @@ Description:
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#crackedscreen #screenrepair #torrance #southbay #phonerepair #shorts
+#crackedscreen #screenrepair #iphonerepair #samsungrepair #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #losangeles #shorts
 ```
 
 ## 04-charging-port.mp4: Phone not charging right? Bring it to us
@@ -164,7 +164,7 @@ Description:
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#chargingport #phonenotcharging #torrance #southbay #phonerepair #shorts
+#chargingport #phonenotcharging #iphonerepair #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #screenrepair #losangeles #shorts
 ```
 
 ## 05-more-than-phones.mp4: We fix more than phones
@@ -205,7 +205,7 @@ Description:
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#ipadrepair #macbookrepair #torrance #southbay #phonerepair #shorts
+#ipadrepair #macbookrepair #ps5repair #nintendoswitch #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #iphonerepair #screenrepair #shorts
 ```
 
 ## 06-screen-signs.mp4: Your screen is broken if you see this
@@ -246,7 +246,7 @@ Description:
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#screenrepair #ghosttouch #torrance #southbay #phonerepair #shorts
+#screenrepair #ghosttouch #brokenscreen #iphonerepair #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #losangeles #shorts
 ```
 
 ## 07-why-us.mp4: Why Torrance trusts us with their phones
@@ -287,7 +287,7 @@ Description:
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#smallbusiness #yelp #torrance #southbay #phonerepair #shorts
+#smallbusiness #yelp #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #iphonerepair #screenrepair #losangeles #shorts
 ```
 
 ## 08-walk-in.mp4: No appointment. Just walk in.
@@ -328,7 +328,7 @@ Description:
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#walkin #sameday #torrance #southbay #phonerepair #shorts
+#walkin #sameday #iphonerepair #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #screenrepair #losangeles #shorts
 ```
 
 ## 09-we-buy-phones.mp4: Old phone in your drawer? We buy devices
@@ -369,7 +369,7 @@ Description:
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#sellyourphone #webuyphones #torrance #southbay #phonerepair #shorts
+#sellyourphone #webuyphones #cashforphones #oldphone #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #iphonerepair #screenrepair #shorts
 ```
 
 ## 10-refurbished.mp4: Need a phone today?
@@ -410,7 +410,7 @@ Description:
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#refurbishediphone #usedphones #torrance #southbay #phonerepair #shorts
+#refurbishediphone #usedphones #cheapphones #iphone #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #iphonerepair #screenrepair #shorts
 ```
 
 ## 11-diagnostic.mp4: Phone won't turn on? We'll find out why
@@ -451,7 +451,7 @@ Description:
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#phonewontturnon #bootloop #torrance #southbay #phonerepair #shorts
+#phonewontturnon #bootloop #iphonerepair #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #screenrepair #losangeles #shorts
 ```
 
 ## 12-data-transfer.mp4: New phone? We move everything
@@ -492,7 +492,7 @@ Description:
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#newphone #iphonetosamsung #torrance #southbay #phonerepair #shorts
+#newphone #iphonetosamsung #datatransfer #techhelp #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #iphonerepair #screenrepair #shorts
 ```
 
 ## 13-unlocking.mp4: Locked out of your phone?
@@ -533,7 +533,7 @@ Description:
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#phoneunlock #carrierunlock #torrance #southbay #phonerepair #shorts
+#phoneunlock #carrierunlock #forgotpasscode #lockedout #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #iphonerepair #screenrepair #shorts
 ```
 
 ## 14-slow-phone.mp4: Phone slow for no reason?
@@ -574,7 +574,7 @@ Description:
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#slowphone #phonevirus #torrance #southbay #phonerepair #shorts
+#slowphone #phonevirus #popups #techhelp #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #iphonerepair #screenrepair #shorts
 ```
 
 ## 15-back-glass.mp4: Cracked the back of your iPhone?
@@ -615,7 +615,7 @@ Description:
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#backglass #iphonerepair #torrance #southbay #phonerepair #shorts
+#backglass #iphonerepair #crackediphone #iphoneback #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #screenrepair #losangeles #shorts
 ```
 
 ## 16-camera-lens.mp4: Blurry photos? Check your camera lens
@@ -656,7 +656,7 @@ Description:
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#cameralens #iphonecamera #torrance #southbay #phonerepair #shorts
+#cameralens #iphonecamera #blurryphotos #iphonerepair #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #screenrepair #losangeles #shorts
 ```
 
 ## 17-game-consoles.mp4: PS5 showing no picture?
@@ -697,7 +697,7 @@ Description:
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#ps5repair #hdmiport #torrance #southbay #phonerepair #shorts
+#ps5repair #hdmiport #nintendoswitch #xboxrepair #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #iphonerepair #screenrepair #shorts
 ```
 
 ## 18-apple-watch.mp4: Cracked your Apple Watch?
@@ -738,7 +738,7 @@ Description:
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#applewatch #applewatchrepair #torrance #southbay #phonerepair #shorts
+#applewatch #applewatchrepair #crackedwatch #apple #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #iphonerepair #screenrepair #shorts
 ```
 
 ## 19-accessories.mp4: Need a charger right now?
@@ -779,7 +779,7 @@ Description:
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#phonecase #phoneaccessories #torrance #southbay #phonerepair #shorts
+#phonecase #phoneaccessories #charger #screenprotector #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #iphonerepair #screenrepair #shorts
 ```
 
 ## 20-south-bay.mp4: South Bay, we're your repair shop
@@ -820,7 +820,7 @@ Description:
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#redondobeach #manhattanbeach #torrance #southbay #phonerepair #shorts
+#redondobeach #manhattanbeach #gardena #phoneelectrik #torrance #southbay #lomita #carson #phonerepair #iphonerepair #screenrepair #losangeles #shorts
 ```
 
 ## 21-fix-dont-replace.mp4: Phone broken? Fix it, don't replace it
@@ -861,7 +861,7 @@ Description:
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#fixdontreplace #savemoney #torrance #southbay #phonerepair #shorts
+#fixdontreplace #savemoney #righttorepair #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #iphonerepair #screenrepair #losangeles #shorts
 ```
 
 ## 22-warranty.mp4: Every repair comes with a 90-day warranty
@@ -902,7 +902,7 @@ Description:
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#warranty #iphonerepair #torrance #southbay #phonerepair #shorts
+#warranty #iphonerepair #honestbusiness #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #screenrepair #losangeles #shorts
 ```
 
 ## 23-laptop-macbook.mp4: MacBook or laptop broken? We fix it
@@ -943,7 +943,7 @@ Description:
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#macbookrepair #laptoprepair #torrance #southbay #phonerepair #shorts
+#macbookrepair #laptoprepair #macbook #brokenlaptop #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #iphonerepair #screenrepair #shorts
 ```
 
 ## 24-ipad-tablet.mp4: Cracked your iPad? We fix it
@@ -984,7 +984,7 @@ Description:
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#ipadrepair #crackedipad #torrance #southbay #phonerepair #shorts
+#ipadrepair #crackedipad #tabletrepair #ipad #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #iphonerepair #screenrepair #shorts
 ```
 
 ## 25-data-recovery.mp4: Phone won't turn on? Your photos might still be saved
@@ -1025,7 +1025,7 @@ Description:
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#datarecovery #lostphotos #torrance #southbay #phonerepair #shorts
+#datarecovery #lostphotos #phonewontturnon #recoverphotos #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #iphonerepair #screenrepair #shorts
 ```
 
 ## 26-factory-reset.mp4: Selling your phone? Wipe it first
@@ -1066,7 +1066,7 @@ Description:
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#factoryreset #sellyourphone #torrance #southbay #phonerepair #shorts
+#factoryreset #sellyourphone #privacy #phonetips #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #iphonerepair #screenrepair #shorts
 ```
 
 ## 27-special-orders.mp4: Rare phone? We can order the part
@@ -1107,7 +1107,7 @@ Description:
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#rarephone #specialorder #torrance #southbay #phonerepair #shorts
+#rarephone #specialorder #anyphone #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #iphonerepair #screenrepair #losangeles #shorts
 ```
 
 ## 28-samsung-foldables.mp4: Samsung Z Fold or Z Flip broken?
@@ -1148,7 +1148,7 @@ Description:
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#zfold #zflip #torrance #southbay #phonerepair #shorts
+#zfold #zflip #samsungrepair #galaxy #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #iphonerepair #screenrepair #shorts
 ```
 
 ## 29-all-brands.mp4: Not an iPhone? We fix it too
@@ -1189,7 +1189,7 @@ Description:
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#googlepixel #motorola #torrance #southbay #phonerepair #shorts
+#googlepixel #motorola #oneplus #androidrepair #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #iphonerepair #screenrepair #shorts
 ```
 
 ## 30-battery-17.mp4: Phone says 100% then dies at 17%?
@@ -1230,7 +1230,7 @@ Description:
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#batterydrain #iphonebattery #torrance #southbay #phonerepair #shorts
+#batterydrain #iphonebattery #batteryreplacement #phonedies #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #iphonerepair #screenrepair #shorts
 ```
 
 ## 31-swollen-battery.mp4: Swollen battery? Stop charging it now
@@ -1271,7 +1271,7 @@ Description:
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#swollenbattery #batterysafety #torrance #southbay #phonerepair #shorts
+#swollenbattery #batterysafety #firehazard #phonesafety #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #iphonerepair #screenrepair #shorts
 ```
 
 ## 32-black-screen.mp4: Phone rings but the screen is black?
@@ -1312,7 +1312,7 @@ Description:
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#blackscreen #screenrepair #torrance #southbay #phonerepair #shorts
+#blackscreen #screenrepair #iphonerepair #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #losangeles #shorts
 ```
 
 ## 33-how-it-works.mp4: What happens when you walk in
@@ -1353,7 +1353,7 @@ Description:
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#howitworks #honestbusiness #torrance #southbay #phonerepair #shorts
+#howitworks #honestbusiness #walkin #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #iphonerepair #screenrepair #losangeles #shorts
 ```
 
 ## 34-text-for-quote.mp4: Want a price? Call or text us
@@ -1394,7 +1394,7 @@ Description:
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#repairquote #callortext #torrance #southbay #phonerepair #shorts
+#repairquote #callortext #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #iphonerepair #screenrepair #losangeles #shorts
 ```
 
 ## 35-open-sunday.mp4: Phone broke on a Sunday? We're open
@@ -1435,7 +1435,7 @@ Description:
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#opensunday #weekend #torrance #southbay #phonerepair #shorts
+#opensunday #weekend #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #iphonerepair #screenrepair #losangeles #shorts
 ```
 
 ## 36-screen-protector.mp4: A screen protector costs less than a new screen
@@ -1476,7 +1476,7 @@ Description:
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#screenprotector #protectyourphone #torrance #southbay #phonerepair #shorts
+#screenprotector #protectyourphone #phonecase #phoneaccessories #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #iphonerepair #screenrepair #shorts
 ```
 
 ## 37-holiday-gifts.mp4: Holiday shopping? We've got you covered
@@ -1517,7 +1517,7 @@ Description:
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#holidaygifts #giftideas #torrance #southbay #phonerepair #shorts
+#holidaygifts #giftideas #techgifts #holidayshopping #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #iphonerepair #screenrepair #shorts
 ```
 
 ## 38-screen-options.mp4: Screen repair for every budget
@@ -1558,7 +1558,7 @@ Description:
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#screenrepair #affordable #torrance #southbay #phonerepair #shorts
+#screenrepair #affordable #iphonerepair #samsungrepair #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #losangeles #shorts
 ```
 
 ## 39-follow-us.mp4: Follow us, save our contact, and leave us a review
@@ -1626,7 +1626,7 @@ Follow @phoneelectrik on TikTok, Instagram and YouTube. Already been in? A revie
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#supportlocal #smallbusiness #torrance #southbay #phonerepair #shorts
+#supportlocal #smallbusiness #followus #leaveareview #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #iphonerepair #screenrepair #shorts
 ```
 
 ## 40-why-trust-us.mp4: Why you can trust Phone ElectriK
@@ -1667,7 +1667,7 @@ Description:
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#trustedrepair #honestbusiness #torrance #southbay #phonerepair #shorts
+#trustedrepair #honestbusiness #5stars #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #iphonerepair #screenrepair #losangeles #shorts
 ```
 
 ## 41-why-different.mp4: What makes us different from other repair shops
@@ -1708,7 +1708,7 @@ Description:
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#localbusiness #honestbusiness #torrance #southbay #phonerepair #shorts
+#localbusiness #honestbusiness #fixdontreplace #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #iphonerepair #screenrepair #losangeles #shorts
 ```
 
 ## 42-thank-you-south-bay.mp4: Thank you, South Bay
@@ -1749,7 +1749,7 @@ Thank you, South Bay 🧡 To everyone in Torrance, Redondo Beach, Hermosa Beach,
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#thankyou #supportlocal #torrance #southbay #phonerepair #shorts
+#thankyou #supportlocal #smallbusiness #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #iphonerepair #screenrepair #losangeles #shorts
 ```
 
 ## 43-holiday-travel.mp4: Traveling this week? Don't let your phone die
@@ -1790,7 +1790,7 @@ Description:
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#holidaytravel #roadtrip #torrance #southbay #phonerepair #shorts
+#holidaytravel #roadtrip #phonebattery #powerbank #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #iphonerepair #screenrepair #shorts
 ```
 
 ## 44-mohammed-fix-it.mp4: Cracked screen? Don't buy a new phone, fix it
@@ -1831,7 +1831,7 @@ Description:
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#crackedscreen #fixdontreplace #torrance #southbay #phonerepair #shorts
+#crackedscreen #fixdontreplace #smallbusiness #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #iphonerepair #screenrepair #losangeles #shorts
 ```
 
 ## 45-thank-you-followers.mp4: Thank you for following & subscribing
@@ -1872,7 +1872,7 @@ Description:
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#thankyou #followers #torrance #southbay #phonerepair #shorts
+#thankyou #followers #supportlocal #smallbusiness #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #iphonerepair #screenrepair #shorts
 ```
 
 ## 46-iphone17pro-full-youtube.mp4: iPhone 17 Pro Screen Replacement | Full Repair | Phone ElectriK Torrance
@@ -1913,7 +1913,7 @@ Description:
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#iphone17pro #screenreplacement #torrance #southbay #phonerepair #shorts
+#iphone17pro #screenreplacement #iphonerepair #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #screenrepair #losangeles #shorts
 ```
 
 ## 47-iphone17pro-teaser.mp4: This iPhone 17 Pro came in broken… will it turn back on?
@@ -1954,7 +1954,7 @@ Description:
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#iphone17pro #screenrepair #torrance #southbay #phonerepair #shorts
+#iphone17pro #screenrepair #iphonerepair #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #losangeles #shorts
 ```
 
 ## 50-three-things-never-do.mp4: 3 things a phone repair tech would never do with their phone
@@ -1995,7 +1995,7 @@ Description:
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#phonetips #phonesafety #torrance #southbay #phonerepair #shorts
+#phonetips #phonesafety #batterysafety #techtips #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #iphonerepair #screenrepair #shorts
 ```
 
 ## 51-three-things-tiktok.mp4: 3 things a phone repair tech would NEVER do
@@ -2036,7 +2036,7 @@ Description:
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#phonetips #iphonetips #torrance #southbay #phonerepair #shorts
+#phonetips #iphonetips #techtok #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #iphonerepair #screenrepair #losangeles #shorts
 ```
 
 ## 52-dont-buy-new-phone-tiktok.mp4: Cracked screen? Don't buy a new phone
@@ -2077,5 +2077,5 @@ Description:
 🚶 No appointment needed · 🛡️ 90-day warranty on every repair
 🌐 phoneelectrik.com
 
-#crackedscreen #iphonerepair #torrance #southbay #phonerepair #shorts
+#crackedscreen #iphonerepair #techtok #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #screenrepair #losangeles #shorts
 ```

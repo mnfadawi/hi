@@ -28,6 +28,8 @@ for v in data["videos"]:
     # Instagram and TikTok allow 5 hashtags: 2 about the topic + #torrance #southbay #phonerepair
     topic = [t for t in v["tags"].split() if t not in ("#torrance", "#southbay", "#phonerepair", "#phoneelectrik")]
     tags = " ".join((topic[:2] + ["#torrance", "#southbay", "#phonerepair"])[:5])
+    # YouTube allows more (it ignores all hashtags past 15): every topic tag + all local tags + #shorts
+    yt_tags = " ".join(list(dict.fromkeys(topic + LOCAL.split() + ["#iphonerepair", "#screenrepair", "#losangeles"]))[:14] + ["#shorts"])
     # a plain-text caption file next to each video, with the same name: 01-water-damage.mp4 -> 01-water-damage.txt
     line = "-" * 40
     open(os.path.join(HERE, "out", v["id"] + ".txt"), "w").write("\n".join([
@@ -39,12 +41,12 @@ for v in data["videos"]:
         v["caption"], "", *SHOP, "", tags, "",
         line, "YOUTUBE SHORTS", line,
         "TITLE:", f"{v['title']} #shorts", "", "DESCRIPTION:",
-        v["caption"], "", *SHOP, "🌐 phoneelectrik.com", "", tags + " #shorts", ""]))
+        v["caption"], "", *SHOP, "🌐 phoneelectrik.com", "", yt_tags, ""]))
     out += [f"## {v['id']}.mp4: {v['title']}", "",
             "**TikTok**", "```", v["caption"], "", TIKTOK_END, "", tags, "```",
             "**Instagram Reels**", "```", v["caption"], "", *SHOP, "", tags, "```",
             "**YouTube Shorts**", "",
             "Title:", "```", f"{v['title']} #shorts", "```",
-            "Description:", "```", v["caption"], "", *SHOP, "🌐 phoneelectrik.com", "", tags + " #shorts", "```", ""]
+            "Description:", "```", v["caption"], "", *SHOP, "🌐 phoneelectrik.com", "", yt_tags, "```", ""]
 open(os.path.join(HERE, "CAPTIONS.md"), "w").write("\n".join(out))
 print("wrote CAPTIONS.md for", len(data["videos"]), "videos")
