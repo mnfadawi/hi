@@ -3,3 +3,4 @@ models/
 out/*.tmp.wav
 __pycache__/
 raw/
+out/*.mp4.*
