@@ -77,15 +77,24 @@ def main(cfg_path):
     out_n = 0  # frames written so far across all pieces
     for k, (start, end) in enumerate(cfg.get("segments") or [[cfg["start"], cfg["end"]]]):
         talk = f"{out}.talk{k}.mp4"
+        smooth = cfg.get("smooth_cuts")
+        # Smooth cuts: every other piece is framed slightly closer ("punch-in"), so a cut reads as a camera
+        # change instead of a jump, and each piece's audio fades in/out over a few ms so cuts don't click.
+        z = cfg.get("punch_in", 1.12) if smooth and k % 2 == 1 else 1.0
+        zoom = (f",scale={int(W * z) // 2 * 2}:{int(H * z) // 2 * 2},crop={W}:{H}:{(int(W * z) // 2 * 2 - W) // 2}:"
+                f"{int((int(H * z) // 2 * 2 - H) * 0.38)}") if z > 1 else ""
+        dur = end - start
+        afx = ("highpass=f=80,afftdn=nf=-25," + f"afade=t=in:d=0.03,afade=t=out:st={max(dur - 0.05, 0):.3f}:d=0.05,aresample=44100"
+               if smooth else "highpass=f=80,afftdn=nf=-25,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=44100")
         reader = subprocess.Popen(
             ["ffmpeg", "-loglevel", "error", "-ss", str(start), "-to", str(end), "-i", cfg["source"],
-             "-vf", f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS}",
+             "-vf", f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H}{zoom},fps={FPS}",
              "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
         writer = subprocess.Popen(
             ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
              "-r", str(FPS), "-i", "-", "-ss", str(start), "-to", str(end), "-i", cfg["source"],
              "-map", "0:v", "-map", "1:a", "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p",
-             "-af", "highpass=f=80,afftdn=nf=-25,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=44100", "-ac", "2",
+             "-af", afx, "-ac", "2",
              "-c:a", "aac", "-b:a", "160k", "-shortest", talk], stdin=subprocess.PIPE)
         n = 0
         frame_bytes = W * H * 3
