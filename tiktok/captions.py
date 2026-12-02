@@ -11,6 +11,8 @@ SHOP = ["📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504",
         "🚶 No appointment needed · 🛡️ 90-day warranty on every repair"]
 LOCAL = "#phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair"
 
+GROW = "👉 Follow, like, comment & share for more phone tips"
+GROW_YT = "🔔 Subscribe, like, comment & share for more phone tips"
 TIKTOK_END = "📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504\n🛡️ 90-day warranty · 🚶 Walk-ins welcome"
 
 out = ["# Captions for every video",
@@ -36,17 +38,17 @@ for v in data["videos"]:
         f"VIDEO: {v['id']}.mp4", f"TOPIC: {v['title']}",
         "📍 When posting: tap Add location → Phone ElectriK, Torrance", "",
         line, "TIKTOK (caption)", line,
-        v["caption"], "", TIKTOK_END, "", tags, "",
+        v["caption"], "", GROW, "", TIKTOK_END, "", tags, "",
         line, "INSTAGRAM REELS (caption)", line,
-        v["caption"], "", *SHOP, "", tags, "",
+        v["caption"], "", GROW, "", *SHOP, "", tags, "",
         line, "YOUTUBE SHORTS", line,
         "TITLE:", f"{v['title']} #shorts", "", "DESCRIPTION:",
-        v["caption"], "", *SHOP, "🌐 phoneelectrik.com", "", yt_tags, ""]))
+        v["caption"], "", GROW_YT, "", *SHOP, "🌐 phoneelectrik.com", "", yt_tags, ""]))
     out += [f"## {v['id']}.mp4: {v['title']}", "",
-            "**TikTok**", "```", v["caption"], "", TIKTOK_END, "", tags, "```",
-            "**Instagram Reels**", "```", v["caption"], "", *SHOP, "", tags, "```",
+            "**TikTok**", "```", v["caption"], "", GROW, "", TIKTOK_END, "", tags, "```",
+            "**Instagram Reels**", "```", v["caption"], "", GROW, "", *SHOP, "", tags, "```",
             "**YouTube Shorts**", "",
             "Title:", "```", f"{v['title']} #shorts", "```",
-            "Description:", "```", v["caption"], "", *SHOP, "🌐 phoneelectrik.com", "", yt_tags, "```", ""]
+            "Description:", "```", v["caption"], "", GROW_YT, "", *SHOP, "🌐 phoneelectrik.com", "", yt_tags, "```", ""]
 open(os.path.join(HERE, "CAPTIONS.md"), "w").write("\n".join(out))
 print("wrote CAPTIONS.md for", len(data["videos"]), "videos")

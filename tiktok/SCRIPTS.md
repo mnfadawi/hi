@@ -24,6 +24,8 @@ TIKTOK (caption)
 ----------------------------------------
 📍Torrance · Rice won't save your phone. Time will. 💧 The faster your phone gets to us, the better the chance we can save it.
 
+👉 Follow, like, comment & share for more phone tips
+
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
@@ -33,6 +35,8 @@ TIKTOK (caption)
 INSTAGRAM REELS (caption)
 ----------------------------------------
 📍Torrance · Rice won't save your phone. Time will. 💧 The faster your phone gets to us, the better the chance we can save it.
+
+👉 Follow, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -49,6 +53,8 @@ Dropped your phone in water? Don't wait 24 hours in rice #shorts
 
 DESCRIPTION:
 📍Torrance · Rice won't save your phone. Time will. 💧 The faster your phone gets to us, the better the chance we can save it.
+
+🔔 Subscribe, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -86,6 +92,8 @@ TIKTOK (caption)
 ----------------------------------------
 📍Torrance · Your phone battery could be a FIRE HAZARD 🔥 Does your phone do any of these? Tell us in the comments 👇 Battery replacement in Torrance, most done while you wait.
 
+👉 Follow, like, comment & share for more phone tips
+
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
@@ -95,6 +103,8 @@ TIKTOK (caption)
 INSTAGRAM REELS (caption)
 ----------------------------------------
 📍Torrance · Your phone battery could be a FIRE HAZARD 🔥 Does your phone do any of these? Tell us in the comments 👇 Battery replacement in Torrance, most done while you wait.
+
+👉 Follow, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -111,6 +121,8 @@ Your phone battery could be a fire hazard #shorts
 
 DESCRIPTION:
 📍Torrance · Your phone battery could be a FIRE HAZARD 🔥 Does your phone do any of these? Tell us in the comments 👇 Battery replacement in Torrance, most done while you wait.
+
+🔔 Subscribe, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -143,6 +155,8 @@ TIKTOK (caption)
 ----------------------------------------
 📍Torrance · That 'small' crack isn't staying small 📱💥 How long have you been ignoring yours? 👇 Screen repair in Torrance, most done while you wait.
 
+👉 Follow, like, comment & share for more phone tips
+
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
@@ -152,6 +166,8 @@ TIKTOK (caption)
 INSTAGRAM REELS (caption)
 ----------------------------------------
 📍Torrance · That 'small' crack isn't staying small 📱💥 How long have you been ignoring yours? 👇 Screen repair in Torrance, most done while you wait.
+
+👉 Follow, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -168,6 +184,8 @@ That crack is about to get worse #shorts
 
 DESCRIPTION:
 📍Torrance · That 'small' crack isn't staying small 📱💥 How long have you been ignoring yours? 👇 Screen repair in Torrance, most done while you wait.
+
+🔔 Subscribe, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -200,6 +218,8 @@ TIKTOK (caption)
 ----------------------------------------
 📍Torrance · Only charges sometimes? Have to hold the cable at an angle? Won't charge at all? 🔌 Bring it to us. We fix or replace charging ports in Torrance. Which one is yours? 👇
 
+👉 Follow, like, comment & share for more phone tips
+
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
@@ -209,6 +229,8 @@ TIKTOK (caption)
 INSTAGRAM REELS (caption)
 ----------------------------------------
 📍Torrance · Only charges sometimes? Have to hold the cable at an angle? Won't charge at all? 🔌 Bring it to us. We fix or replace charging ports in Torrance. Which one is yours? 👇
+
+👉 Follow, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -225,6 +247,8 @@ Phone not charging right? Bring it to us #shorts
 
 DESCRIPTION:
 📍Torrance · Only charges sometimes? Have to hold the cable at an angle? Won't charge at all? 🔌 Bring it to us. We fix or replace charging ports in Torrance. Which one is yours? 👇
+
+🔔 Subscribe, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -258,6 +282,8 @@ TIKTOK (caption)
 ----------------------------------------
 📍Torrance · iPads, MacBooks, Apple Watch, PlayStation, Xbox, Nintendo Switch 🎮💻⌚ If it's broken, bring it in. What should we fix next? 👇
 
+👉 Follow, like, comment & share for more phone tips
+
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
@@ -267,6 +293,8 @@ TIKTOK (caption)
 INSTAGRAM REELS (caption)
 ----------------------------------------
 📍Torrance · iPads, MacBooks, Apple Watch, PlayStation, Xbox, Nintendo Switch 🎮💻⌚ If it's broken, bring it in. What should we fix next? 👇
+
+👉 Follow, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -283,6 +311,8 @@ We fix more than phones #shorts
 
 DESCRIPTION:
 📍Torrance · iPads, MacBooks, Apple Watch, PlayStation, Xbox, Nintendo Switch 🎮💻⌚ If it's broken, bring it in. What should we fix next? 👇
+
+🔔 Subscribe, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -316,6 +346,8 @@ TIKTOK (caption)
 ----------------------------------------
 📍Torrance · Lines, black screen, ghost touch, ink spreading? 📱 That screen needs replacing. Screens replaced while you wait in Torrance. Seen any of these? 👇
 
+👉 Follow, like, comment & share for more phone tips
+
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
@@ -325,6 +357,8 @@ TIKTOK (caption)
 INSTAGRAM REELS (caption)
 ----------------------------------------
 📍Torrance · Lines, black screen, ghost touch, ink spreading? 📱 That screen needs replacing. Screens replaced while you wait in Torrance. Seen any of these? 👇
+
+👉 Follow, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -341,6 +375,8 @@ Your screen is broken if you see this #shorts
 
 DESCRIPTION:
 📍Torrance · Lines, black screen, ghost touch, ink spreading? 📱 That screen needs replacing. Screens replaced while you wait in Torrance. Seen any of these? 👇
+
+🔔 Subscribe, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -373,6 +409,8 @@ TIKTOK (caption)
 ----------------------------------------
 📍Torrance · 4.7 stars ⭐ 268 Yelp reviews. 10+ years. We tell you what's wrong before we touch anything. Have you been in? Tell us how it went 👇
 
+👉 Follow, like, comment & share for more phone tips
+
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
@@ -382,6 +420,8 @@ TIKTOK (caption)
 INSTAGRAM REELS (caption)
 ----------------------------------------
 📍Torrance · 4.7 stars ⭐ 268 Yelp reviews. 10+ years. We tell you what's wrong before we touch anything. Have you been in? Tell us how it went 👇
+
+👉 Follow, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -398,6 +438,8 @@ Why Torrance trusts us with their phones #shorts
 
 DESCRIPTION:
 📍Torrance · 4.7 stars ⭐ 268 Yelp reviews. 10+ years. We tell you what's wrong before we touch anything. Have you been in? Tell us how it went 👇
+
+🔔 Subscribe, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -430,6 +472,8 @@ TIKTOK (caption)
 ----------------------------------------
 📍Torrance · No appointment. No waiting weeks. 🚶 Walk in and most repairs are done the same day. Open 7 days in Torrance. Save this for when you need it 📌
 
+👉 Follow, like, comment & share for more phone tips
+
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
@@ -439,6 +483,8 @@ TIKTOK (caption)
 INSTAGRAM REELS (caption)
 ----------------------------------------
 📍Torrance · No appointment. No waiting weeks. 🚶 Walk in and most repairs are done the same day. Open 7 days in Torrance. Save this for when you need it 📌
+
+👉 Follow, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -455,6 +501,8 @@ No appointment. Just walk in. #shorts
 
 DESCRIPTION:
 📍Torrance · No appointment. No waiting weeks. 🚶 Walk in and most repairs are done the same day. Open 7 days in Torrance. Save this for when you need it 📌
+
+🔔 Subscribe, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -486,6 +534,8 @@ TIKTOK (caption)
 ----------------------------------------
 📍Torrance · That old phone in your drawer could be cash 💵 We buy phones, tablets and more. Walk in and we'll take a look. What's sitting in your drawer? 👇
 
+👉 Follow, like, comment & share for more phone tips
+
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
@@ -495,6 +545,8 @@ TIKTOK (caption)
 INSTAGRAM REELS (caption)
 ----------------------------------------
 📍Torrance · That old phone in your drawer could be cash 💵 We buy phones, tablets and more. Walk in and we'll take a look. What's sitting in your drawer? 👇
+
+👉 Follow, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -511,6 +563,8 @@ Old phone in your drawer? We buy devices #shorts
 
 DESCRIPTION:
 📍Torrance · That old phone in your drawer could be cash 💵 We buy phones, tablets and more. Walk in and we'll take a look. What's sitting in your drawer? 👇
+
+🔔 Subscribe, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -543,6 +597,8 @@ TIKTOK (caption)
 ----------------------------------------
 📍Torrance · Phone broke and you need one TODAY? 📱 Refurbished iPhone, Samsung, Google Pixel, iPad and MacBook, without paying full price. New stock every week in Torrance.
 
+👉 Follow, like, comment & share for more phone tips
+
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
@@ -552,6 +608,8 @@ TIKTOK (caption)
 INSTAGRAM REELS (caption)
 ----------------------------------------
 📍Torrance · Phone broke and you need one TODAY? 📱 Refurbished iPhone, Samsung, Google Pixel, iPad and MacBook, without paying full price. New stock every week in Torrance.
+
+👉 Follow, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -568,6 +626,8 @@ Need a phone today? #shorts
 
 DESCRIPTION:
 📍Torrance · Phone broke and you need one TODAY? 📱 Refurbished iPhone, Samsung, Google Pixel, iPad and MacBook, without paying full price. New stock every week in Torrance.
+
+🔔 Subscribe, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -600,6 +660,8 @@ TIKTOK (caption)
 ----------------------------------------
 📍Torrance · Won't turn on? Stuck on the logo? Keeps restarting? 🔍 We find out exactly what's wrong. Then YOU decide. No pressure. Torrance.
 
+👉 Follow, like, comment & share for more phone tips
+
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
@@ -609,6 +671,8 @@ TIKTOK (caption)
 INSTAGRAM REELS (caption)
 ----------------------------------------
 📍Torrance · Won't turn on? Stuck on the logo? Keeps restarting? 🔍 We find out exactly what's wrong. Then YOU decide. No pressure. Torrance.
+
+👉 Follow, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -625,6 +689,8 @@ Phone won't turn on? We'll find out why #shorts
 
 DESCRIPTION:
 📍Torrance · Won't turn on? Stuck on the logo? Keeps restarting? 🔍 We find out exactly what's wrong. Then YOU decide. No pressure. Torrance.
+
+🔔 Subscribe, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -656,6 +722,8 @@ TIKTOK (caption)
 ----------------------------------------
 📍Torrance · Got a new phone? 📲 We move your photos, contacts, messages and apps. iPhone to Samsung, Samsung to iPhone, any brand. Bring both phones in. Torrance.
 
+👉 Follow, like, comment & share for more phone tips
+
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
@@ -665,6 +733,8 @@ TIKTOK (caption)
 INSTAGRAM REELS (caption)
 ----------------------------------------
 📍Torrance · Got a new phone? 📲 We move your photos, contacts, messages and apps. iPhone to Samsung, Samsung to iPhone, any brand. Bring both phones in. Torrance.
+
+👉 Follow, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -681,6 +751,8 @@ New phone? We move everything #shorts
 
 DESCRIPTION:
 📍Torrance · Got a new phone? 📲 We move your photos, contacts, messages and apps. iPhone to Samsung, Samsung to iPhone, any brand. Bring both phones in. Torrance.
+
+🔔 Subscribe, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -712,6 +784,8 @@ TIKTOK (caption)
 ----------------------------------------
 📍Torrance · Forgot your passcode? Want to switch carriers? 🔓 iPhone, Samsung, Google Pixel and more. Walk in or call (323) 348-6756 to check your phone.
 
+👉 Follow, like, comment & share for more phone tips
+
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
@@ -721,6 +795,8 @@ TIKTOK (caption)
 INSTAGRAM REELS (caption)
 ----------------------------------------
 📍Torrance · Forgot your passcode? Want to switch carriers? 🔓 iPhone, Samsung, Google Pixel and more. Walk in or call (323) 348-6756 to check your phone.
+
+👉 Follow, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -737,6 +813,8 @@ Locked out of your phone? #shorts
 
 DESCRIPTION:
 📍Torrance · Forgot your passcode? Want to switch carriers? 🔓 iPhone, Samsung, Google Pixel and more. Walk in or call (323) 348-6756 to check your phone.
+
+🔔 Subscribe, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -768,6 +846,8 @@ TIKTOK (caption)
 ----------------------------------------
 📍Torrance · Slow phone? Pop-ups everywhere? 🦠 It could be a virus. We remove it and speed it up, even if you don't know why it's slow. Phones, laptops and computers. Torrance.
 
+👉 Follow, like, comment & share for more phone tips
+
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
@@ -777,6 +857,8 @@ TIKTOK (caption)
 INSTAGRAM REELS (caption)
 ----------------------------------------
 📍Torrance · Slow phone? Pop-ups everywhere? 🦠 It could be a virus. We remove it and speed it up, even if you don't know why it's slow. Phones, laptops and computers. Torrance.
+
+👉 Follow, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -793,6 +875,8 @@ Phone slow for no reason? #shorts
 
 DESCRIPTION:
 📍Torrance · Slow phone? Pop-ups everywhere? 🦠 It could be a virus. We remove it and speed it up, even if you don't know why it's slow. Phones, laptops and computers. Torrance.
+
+🔔 Subscribe, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -823,6 +907,8 @@ TIKTOK (caption)
 ----------------------------------------
 📍Torrance · Cracked back glass? 🪟 We make it look like new again. All iPhone models, 90-day warranty on the part we replace. Torrance.
 
+👉 Follow, like, comment & share for more phone tips
+
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
@@ -832,6 +918,8 @@ TIKTOK (caption)
 INSTAGRAM REELS (caption)
 ----------------------------------------
 📍Torrance · Cracked back glass? 🪟 We make it look like new again. All iPhone models, 90-day warranty on the part we replace. Torrance.
+
+👉 Follow, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -848,6 +936,8 @@ Cracked the back of your iPhone? #shorts
 
 DESCRIPTION:
 📍Torrance · Cracked back glass? 🪟 We make it look like new again. All iPhone models, 90-day warranty on the part we replace. Torrance.
+
+🔔 Subscribe, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -878,6 +968,8 @@ TIKTOK (caption)
 ----------------------------------------
 📍Torrance · Photos coming out blurry? 📷 A cracked camera lens could be why. We replace the lens glass, front or back. Torrance.
 
+👉 Follow, like, comment & share for more phone tips
+
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
@@ -887,6 +979,8 @@ TIKTOK (caption)
 INSTAGRAM REELS (caption)
 ----------------------------------------
 📍Torrance · Photos coming out blurry? 📷 A cracked camera lens could be why. We replace the lens glass, front or back. Torrance.
+
+👉 Follow, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -903,6 +997,8 @@ Blurry photos? Check your camera lens #shorts
 
 DESCRIPTION:
 📍Torrance · Photos coming out blurry? 📷 A cracked camera lens could be why. We replace the lens glass, front or back. Torrance.
+
+🔔 Subscribe, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -934,6 +1030,8 @@ TIKTOK (caption)
 ----------------------------------------
 📍Torrance · PS5 no picture? Joy-Con acting up? 🎮 We fix PlayStation, Xbox and Nintendo Switch: HDMI ports, disc drives, controllers. Torrance.
 
+👉 Follow, like, comment & share for more phone tips
+
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
@@ -943,6 +1041,8 @@ TIKTOK (caption)
 INSTAGRAM REELS (caption)
 ----------------------------------------
 📍Torrance · PS5 no picture? Joy-Con acting up? 🎮 We fix PlayStation, Xbox and Nintendo Switch: HDMI ports, disc drives, controllers. Torrance.
+
+👉 Follow, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -959,6 +1059,8 @@ PS5 showing no picture? #shorts
 
 DESCRIPTION:
 📍Torrance · PS5 no picture? Joy-Con acting up? 🎮 We fix PlayStation, Xbox and Nintendo Switch: HDMI ports, disc drives, controllers. Torrance.
+
+🔔 Subscribe, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -989,6 +1091,8 @@ TIKTOK (caption)
 ----------------------------------------
 📍Torrance · Cracked Apple Watch screen? Battery dying fast? ⌚ We fix every series. Torrance.
 
+👉 Follow, like, comment & share for more phone tips
+
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
@@ -998,6 +1102,8 @@ TIKTOK (caption)
 INSTAGRAM REELS (caption)
 ----------------------------------------
 📍Torrance · Cracked Apple Watch screen? Battery dying fast? ⌚ We fix every series. Torrance.
+
+👉 Follow, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -1014,6 +1120,8 @@ Cracked your Apple Watch? #shorts
 
 DESCRIPTION:
 📍Torrance · Cracked Apple Watch screen? Battery dying fast? ⌚ We fix every series. Torrance.
+
+🔔 Subscribe, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -1046,6 +1154,8 @@ TIKTOK (caption)
 ----------------------------------------
 📍Torrance · Need a charger right now? 🔌 Cases, cables, power banks, car mounts and screen protectors, in stock in Torrance. Walk in and grab it today.
 
+👉 Follow, like, comment & share for more phone tips
+
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
@@ -1055,6 +1165,8 @@ TIKTOK (caption)
 INSTAGRAM REELS (caption)
 ----------------------------------------
 📍Torrance · Need a charger right now? 🔌 Cases, cables, power banks, car mounts and screen protectors, in stock in Torrance. Walk in and grab it today.
+
+👉 Follow, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -1071,6 +1183,8 @@ Need a charger right now? #shorts
 
 DESCRIPTION:
 📍Torrance · Need a charger right now? 🔌 Cases, cables, power banks, car mounts and screen protectors, in stock in Torrance. Walk in and grab it today.
+
+🔔 Subscribe, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -1103,6 +1217,8 @@ TIKTOK (caption)
 ----------------------------------------
 📍Torrance · Redondo, Hermosa, Manhattan Beach, Gardena, Carson, Lomita, Long Beach 📍 We're your phone repair shop, right here in Torrance. Where are you from? 👇
 
+👉 Follow, like, comment & share for more phone tips
+
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
@@ -1112,6 +1228,8 @@ TIKTOK (caption)
 INSTAGRAM REELS (caption)
 ----------------------------------------
 📍Torrance · Redondo, Hermosa, Manhattan Beach, Gardena, Carson, Lomita, Long Beach 📍 We're your phone repair shop, right here in Torrance. Where are you from? 👇
+
+👉 Follow, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -1128,6 +1246,8 @@ South Bay, we're your repair shop #shorts
 
 DESCRIPTION:
 📍Torrance · Redondo, Hermosa, Manhattan Beach, Gardena, Carson, Lomita, Long Beach 📍 We're your phone repair shop, right here in Torrance. Where are you from? 👇
+
+🔔 Subscribe, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -1163,6 +1283,8 @@ TIKTOK (caption)
 ----------------------------------------
 📍Torrance · Fix it, don't replace it 📱🔧 Most repairs are done while you wait. You keep your phone, your photos and your apps, and you pay way less than a new phone. Would you rather fix or replace? 👇
 
+👉 Follow, like, comment & share for more phone tips
+
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
@@ -1172,6 +1294,8 @@ TIKTOK (caption)
 INSTAGRAM REELS (caption)
 ----------------------------------------
 📍Torrance · Fix it, don't replace it 📱🔧 Most repairs are done while you wait. You keep your phone, your photos and your apps, and you pay way less than a new phone. Would you rather fix or replace? 👇
+
+👉 Follow, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -1188,6 +1312,8 @@ Phone broken? Fix it, don't replace it #shorts
 
 DESCRIPTION:
 📍Torrance · Fix it, don't replace it 📱🔧 Most repairs are done while you wait. You keep your phone, your photos and your apps, and you pay way less than a new phone. Would you rather fix or replace? 👇
+
+🔔 Subscribe, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -1221,6 +1347,8 @@ TIKTOK (caption)
 ----------------------------------------
 📍Torrance · Every repair at Phone ElectriK comes with a 90-day warranty 🛡️ If the part we replaced has a problem, bring it back with your receipt and we'll make it right. Does your repair shop do that? 👇
 
+👉 Follow, like, comment & share for more phone tips
+
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
@@ -1230,6 +1358,8 @@ TIKTOK (caption)
 INSTAGRAM REELS (caption)
 ----------------------------------------
 📍Torrance · Every repair at Phone ElectriK comes with a 90-day warranty 🛡️ If the part we replaced has a problem, bring it back with your receipt and we'll make it right. Does your repair shop do that? 👇
+
+👉 Follow, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -1246,6 +1376,8 @@ Every repair comes with a 90-day warranty #shorts
 
 DESCRIPTION:
 📍Torrance · Every repair at Phone ElectriK comes with a 90-day warranty 🛡️ If the part we replaced has a problem, bring it back with your receipt and we'll make it right. Does your repair shop do that? 👇
+
+🔔 Subscribe, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -1278,6 +1410,8 @@ TIKTOK (caption)
 ----------------------------------------
 📍Torrance · Cracked laptop screen? Battery dead? Keys not working? 💻 We fix MacBooks and Windows laptops: screens, batteries, keyboards and more. Torrance. What's wrong with yours? 👇
 
+👉 Follow, like, comment & share for more phone tips
+
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
@@ -1287,6 +1421,8 @@ TIKTOK (caption)
 INSTAGRAM REELS (caption)
 ----------------------------------------
 📍Torrance · Cracked laptop screen? Battery dead? Keys not working? 💻 We fix MacBooks and Windows laptops: screens, batteries, keyboards and more. Torrance. What's wrong with yours? 👇
+
+👉 Follow, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -1303,6 +1439,8 @@ MacBook or laptop broken? We fix it #shorts
 
 DESCRIPTION:
 📍Torrance · Cracked laptop screen? Battery dead? Keys not working? 💻 We fix MacBooks and Windows laptops: screens, batteries, keyboards and more. Torrance. What's wrong with yours? 👇
+
+🔔 Subscribe, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -1334,6 +1472,8 @@ TIKTOK (caption)
 ----------------------------------------
 📍Torrance · Cracked iPad screen? Not charging? Battery dying? 📱 We fix iPads and Android tablets, and most are done while you wait. Torrance.
 
+👉 Follow, like, comment & share for more phone tips
+
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
@@ -1343,6 +1483,8 @@ TIKTOK (caption)
 INSTAGRAM REELS (caption)
 ----------------------------------------
 📍Torrance · Cracked iPad screen? Not charging? Battery dying? 📱 We fix iPads and Android tablets, and most are done while you wait. Torrance.
+
+👉 Follow, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -1359,6 +1501,8 @@ Cracked your iPad? We fix it #shorts
 
 DESCRIPTION:
 📍Torrance · Cracked iPad screen? Not charging? Battery dying? 📱 We fix iPads and Android tablets, and most are done while you wait. Torrance.
+
+🔔 Subscribe, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -1390,6 +1534,8 @@ TIKTOK (caption)
 ----------------------------------------
 📍Torrance · Phone won't turn on and your photos are stuck inside? 📸 Bring it in and we'll check if we can recover your photos, contacts and files. Torrance.
 
+👉 Follow, like, comment & share for more phone tips
+
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
@@ -1399,6 +1545,8 @@ TIKTOK (caption)
 INSTAGRAM REELS (caption)
 ----------------------------------------
 📍Torrance · Phone won't turn on and your photos are stuck inside? 📸 Bring it in and we'll check if we can recover your photos, contacts and files. Torrance.
+
+👉 Follow, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -1415,6 +1563,8 @@ Phone won't turn on? Your photos might still be saved #shorts
 
 DESCRIPTION:
 📍Torrance · Phone won't turn on and your photos are stuck inside? 📸 Bring it in and we'll check if we can recover your photos, contacts and files. Torrance.
+
+🔔 Subscribe, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -1446,6 +1596,8 @@ TIKTOK (caption)
 ----------------------------------------
 📍Torrance · Selling or giving away your phone? 🔁 We'll wipe it clean so nobody sees your stuff. Back up first, because a reset deletes everything. Torrance.
 
+👉 Follow, like, comment & share for more phone tips
+
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
@@ -1455,6 +1607,8 @@ TIKTOK (caption)
 INSTAGRAM REELS (caption)
 ----------------------------------------
 📍Torrance · Selling or giving away your phone? 🔁 We'll wipe it clean so nobody sees your stuff. Back up first, because a reset deletes everything. Torrance.
+
+👉 Follow, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -1471,6 +1625,8 @@ Selling your phone? Wipe it first #shorts
 
 DESCRIPTION:
 📍Torrance · Selling or giving away your phone? 🔁 We'll wipe it clean so nobody sees your stuff. Back up first, because a reset deletes everything. Torrance.
+
+🔔 Subscribe, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -1502,6 +1658,8 @@ TIKTOK (caption)
 ----------------------------------------
 📍Torrance · Got a less common phone or device? 📦 Bring it in so we can see it, confirm the model and order the right part, usually next day to one week. Torrance.
 
+👉 Follow, like, comment & share for more phone tips
+
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
@@ -1511,6 +1669,8 @@ TIKTOK (caption)
 INSTAGRAM REELS (caption)
 ----------------------------------------
 📍Torrance · Got a less common phone or device? 📦 Bring it in so we can see it, confirm the model and order the right part, usually next day to one week. Torrance.
+
+👉 Follow, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -1527,6 +1687,8 @@ Rare phone? We can order the part #shorts
 
 DESCRIPTION:
 📍Torrance · Got a less common phone or device? 📦 Bring it in so we can see it, confirm the model and order the right part, usually next day to one week. Torrance.
+
+🔔 Subscribe, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -1558,6 +1720,8 @@ TIKTOK (caption)
 ----------------------------------------
 📍Torrance · Z Fold or Z Flip screen broken? 📱 We fix Samsung foldables, plus every S, A and Note model. Torrance.
 
+👉 Follow, like, comment & share for more phone tips
+
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
@@ -1567,6 +1731,8 @@ TIKTOK (caption)
 INSTAGRAM REELS (caption)
 ----------------------------------------
 📍Torrance · Z Fold or Z Flip screen broken? 📱 We fix Samsung foldables, plus every S, A and Note model. Torrance.
+
+👉 Follow, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -1583,6 +1749,8 @@ Samsung Z Fold or Z Flip broken? #shorts
 
 DESCRIPTION:
 📍Torrance · Z Fold or Z Flip screen broken? 📱 We fix Samsung foldables, plus every S, A and Note model. Torrance.
+
+🔔 Subscribe, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -1614,6 +1782,8 @@ TIKTOK (caption)
 ----------------------------------------
 📍Torrance · Not an iPhone? No problem 📱 We fix Samsung, Google Pixel, Motorola, OnePlus, LG, TCL, Nokia and more. Which phone do you have? 👇
 
+👉 Follow, like, comment & share for more phone tips
+
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
@@ -1623,6 +1793,8 @@ TIKTOK (caption)
 INSTAGRAM REELS (caption)
 ----------------------------------------
 📍Torrance · Not an iPhone? No problem 📱 We fix Samsung, Google Pixel, Motorola, OnePlus, LG, TCL, Nokia and more. Which phone do you have? 👇
+
+👉 Follow, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -1639,6 +1811,8 @@ Not an iPhone? We fix it too #shorts
 
 DESCRIPTION:
 📍Torrance · Not an iPhone? No problem 📱 We fix Samsung, Google Pixel, Motorola, OnePlus, LG, TCL, Nokia and more. Which phone do you have? 👇
+
+🔔 Subscribe, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -1670,6 +1844,8 @@ TIKTOK (caption)
 ----------------------------------------
 📍Torrance · Phone shows 100%, then jumps to 17% and shuts off? 🔋 That's your battery. We replace it, and most are done while you wait. Torrance.
 
+👉 Follow, like, comment & share for more phone tips
+
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
@@ -1679,6 +1855,8 @@ TIKTOK (caption)
 INSTAGRAM REELS (caption)
 ----------------------------------------
 📍Torrance · Phone shows 100%, then jumps to 17% and shuts off? 🔋 That's your battery. We replace it, and most are done while you wait. Torrance.
+
+👉 Follow, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -1695,6 +1873,8 @@ Phone says 100% then dies at 17%? #shorts
 
 DESCRIPTION:
 📍Torrance · Phone shows 100%, then jumps to 17% and shuts off? 🔋 That's your battery. We replace it, and most are done while you wait. Torrance.
+
+🔔 Subscribe, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -1726,6 +1906,8 @@ TIKTOK (caption)
 ----------------------------------------
 📍Torrance · Is your phone's back bulging or the screen lifting? ⚠️ That's a swollen battery. Stop charging it and bring it in right away. Torrance.
 
+👉 Follow, like, comment & share for more phone tips
+
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
@@ -1735,6 +1917,8 @@ TIKTOK (caption)
 INSTAGRAM REELS (caption)
 ----------------------------------------
 📍Torrance · Is your phone's back bulging or the screen lifting? ⚠️ That's a swollen battery. Stop charging it and bring it in right away. Torrance.
+
+👉 Follow, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -1751,6 +1935,8 @@ Swollen battery? Stop charging it now #shorts
 
 DESCRIPTION:
 📍Torrance · Is your phone's back bulging or the screen lifting? ⚠️ That's a swollen battery. Stop charging it and bring it in right away. Torrance.
+
+🔔 Subscribe, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -1782,6 +1968,8 @@ TIKTOK (caption)
 ----------------------------------------
 📍Torrance · Phone rings but the screen stays black? 📱 It's probably the screen, not the whole phone. Bring it in and we'll check it. Torrance.
 
+👉 Follow, like, comment & share for more phone tips
+
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
@@ -1791,6 +1979,8 @@ TIKTOK (caption)
 INSTAGRAM REELS (caption)
 ----------------------------------------
 📍Torrance · Phone rings but the screen stays black? 📱 It's probably the screen, not the whole phone. Bring it in and we'll check it. Torrance.
+
+👉 Follow, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -1807,6 +1997,8 @@ Phone rings but the screen is black? #shorts
 
 DESCRIPTION:
 📍Torrance · Phone rings but the screen stays black? 📱 It's probably the screen, not the whole phone. Bring it in and we'll check it. Torrance.
+
+🔔 Subscribe, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -1838,6 +2030,8 @@ TIKTOK (caption)
 ----------------------------------------
 📍Torrance · Never been in? Here's how it works 🚶 Walk in, we check your device, tell you exactly what's wrong and the price, and YOU decide. No pressure. Torrance.
 
+👉 Follow, like, comment & share for more phone tips
+
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
@@ -1847,6 +2041,8 @@ TIKTOK (caption)
 INSTAGRAM REELS (caption)
 ----------------------------------------
 📍Torrance · Never been in? Here's how it works 🚶 Walk in, we check your device, tell you exactly what's wrong and the price, and YOU decide. No pressure. Torrance.
+
+👉 Follow, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -1863,6 +2059,8 @@ What happens when you walk in #shorts
 
 DESCRIPTION:
 📍Torrance · Never been in? Here's how it works 🚶 Walk in, we check your device, tell you exactly what's wrong and the price, and YOU decide. No pressure. Torrance.
+
+🔔 Subscribe, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -1894,6 +2092,8 @@ TIKTOK (caption)
 ----------------------------------------
 📍Torrance · Want a price on your repair? 📞 Call or text (323) 348-6756. It's the fastest way to reach us, and we answer calls and texts. Torrance.
 
+👉 Follow, like, comment & share for more phone tips
+
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
@@ -1903,6 +2103,8 @@ TIKTOK (caption)
 INSTAGRAM REELS (caption)
 ----------------------------------------
 📍Torrance · Want a price on your repair? 📞 Call or text (323) 348-6756. It's the fastest way to reach us, and we answer calls and texts. Torrance.
+
+👉 Follow, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -1919,6 +2121,8 @@ Want a price? Call or text us #shorts
 
 DESCRIPTION:
 📍Torrance · Want a price on your repair? 📞 Call or text (323) 348-6756. It's the fastest way to reach us, and we answer calls and texts. Torrance.
+
+🔔 Subscribe, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -1950,6 +2154,8 @@ TIKTOK (caption)
 ----------------------------------------
 📍Torrance · Phone broke on a Sunday? 📅 We're open! Sunday 10AM–6PM, Monday–Saturday 9AM–8PM. Walk in, no appointment. Torrance.
 
+👉 Follow, like, comment & share for more phone tips
+
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
@@ -1959,6 +2165,8 @@ TIKTOK (caption)
 INSTAGRAM REELS (caption)
 ----------------------------------------
 📍Torrance · Phone broke on a Sunday? 📅 We're open! Sunday 10AM–6PM, Monday–Saturday 9AM–8PM. Walk in, no appointment. Torrance.
+
+👉 Follow, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -1975,6 +2183,8 @@ Phone broke on a Sunday? We're open #shorts
 
 DESCRIPTION:
 📍Torrance · Phone broke on a Sunday? 📅 We're open! Sunday 10AM–6PM, Monday–Saturday 9AM–8PM. Walk in, no appointment. Torrance.
+
+🔔 Subscribe, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -2006,6 +2216,8 @@ TIKTOK (caption)
 ----------------------------------------
 📍Torrance · A screen protector costs way less than a new screen 🛡️ Grab one when you're in, or get one put on after your repair. Torrance.
 
+👉 Follow, like, comment & share for more phone tips
+
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
@@ -2015,6 +2227,8 @@ TIKTOK (caption)
 INSTAGRAM REELS (caption)
 ----------------------------------------
 📍Torrance · A screen protector costs way less than a new screen 🛡️ Grab one when you're in, or get one put on after your repair. Torrance.
+
+👉 Follow, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -2031,6 +2245,8 @@ A screen protector costs less than a new screen #shorts
 
 DESCRIPTION:
 📍Torrance · A screen protector costs way less than a new screen 🛡️ Grab one when you're in, or get one put on after your repair. Torrance.
+
+🔔 Subscribe, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -2065,6 +2281,8 @@ TIKTOK (caption)
 ----------------------------------------
 📍Torrance · Holiday shopping for your kids, family or someone you care about? 🎁 We've got you covered: phones, cases and screen protectors for their new phone, earbuds, speakers and power banks. You can even gift a repair and fix a loved one's broken phone. Who are you shopping for? 👇
 
+👉 Follow, like, comment & share for more phone tips
+
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
@@ -2074,6 +2292,8 @@ TIKTOK (caption)
 INSTAGRAM REELS (caption)
 ----------------------------------------
 📍Torrance · Holiday shopping for your kids, family or someone you care about? 🎁 We've got you covered: phones, cases and screen protectors for their new phone, earbuds, speakers and power banks. You can even gift a repair and fix a loved one's broken phone. Who are you shopping for? 👇
+
+👉 Follow, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -2090,6 +2310,8 @@ Holiday shopping? We've got you covered #shorts
 
 DESCRIPTION:
 📍Torrance · Holiday shopping for your kids, family or someone you care about? 🎁 We've got you covered: phones, cases and screen protectors for their new phone, earbuds, speakers and power banks. You can even gift a repair and fix a loved one's broken phone. Who are you shopping for? 👇
+
+🔔 Subscribe, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -2121,6 +2343,8 @@ TIKTOK (caption)
 ----------------------------------------
 📍Torrance · Screen repair for every budget 📱 We have more than one screen quality option, so you can pick what works for you. Torrance.
 
+👉 Follow, like, comment & share for more phone tips
+
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
@@ -2130,6 +2354,8 @@ TIKTOK (caption)
 INSTAGRAM REELS (caption)
 ----------------------------------------
 📍Torrance · Screen repair for every budget 📱 We have more than one screen quality option, so you can pick what works for you. Torrance.
+
+👉 Follow, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -2146,6 +2372,8 @@ Screen repair for every budget #shorts
 
 DESCRIPTION:
 📍Torrance · Screen repair for every budget 📱 We have more than one screen quality option, so you can pick what works for you. Torrance.
+
+🔔 Subscribe, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -2190,6 +2418,8 @@ Can't scan the QR code? Use these links:
 
 Follow @phoneelectrik on TikTok, Instagram and YouTube. Already been in? A review takes 30 seconds and helps a local shop grow 🙏
 
+👉 Follow, like, comment & share for more phone tips
+
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
@@ -2208,6 +2438,8 @@ Can't scan the QR code? Use these links:
 🌐 Website: phoneelectrik.com
 
 Follow @phoneelectrik on TikTok, Instagram and YouTube. Already been in? A review takes 30 seconds and helps a local shop grow 🙏
+
+👉 Follow, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -2233,6 +2465,8 @@ Can't scan the QR code? Use these links:
 🌐 Website: phoneelectrik.com
 
 Follow @phoneelectrik on TikTok, Instagram and YouTube. Already been in? A review takes 30 seconds and helps a local shop grow 🙏
+
+🔔 Subscribe, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -2269,6 +2503,8 @@ TIKTOK (caption)
 ----------------------------------------
 📍Torrance · Why the South Bay trusts us with their phones ⭐ 4.7 stars on Yelp, 4.6 on Google, 10+ years in Torrance. We tell you what's wrong and the price before we start, with no surprises and no extra charges. Our job is simple: find the problem, fix it, and get you back up and running. We only win when your device works. Have you been in? Tell us how it went 👇
 
+👉 Follow, like, comment & share for more phone tips
+
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
@@ -2278,6 +2514,8 @@ TIKTOK (caption)
 INSTAGRAM REELS (caption)
 ----------------------------------------
 📍Torrance · Why the South Bay trusts us with their phones ⭐ 4.7 stars on Yelp, 4.6 on Google, 10+ years in Torrance. We tell you what's wrong and the price before we start, with no surprises and no extra charges. Our job is simple: find the problem, fix it, and get you back up and running. We only win when your device works. Have you been in? Tell us how it went 👇
+
+👉 Follow, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -2294,6 +2532,8 @@ Why you can trust Phone ElectriK #shorts
 
 DESCRIPTION:
 📍Torrance · Why the South Bay trusts us with their phones ⭐ 4.7 stars on Yelp, 4.6 on Google, 10+ years in Torrance. We tell you what's wrong and the price before we start, with no surprises and no extra charges. Our job is simple: find the problem, fix it, and get you back up and running. We only win when your device works. Have you been in? Tell us how it went 👇
+
+🔔 Subscribe, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -2330,6 +2570,8 @@ TIKTOK (caption)
 ----------------------------------------
 📍Torrance · What makes Phone ElectriK different 🔧 We tell you the truth, most repairs are done while you wait, and we're open 7 days a week with no days off. We're here for Torrance and the whole South Bay: Redondo, Hermosa, Manhattan Beach, Gardena, Carson, Lomita, Long Beach and more. Repair it, don't replace it: save your money, your data and your time. Which one matters most to you? 👇
 
+👉 Follow, like, comment & share for more phone tips
+
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
@@ -2339,6 +2581,8 @@ TIKTOK (caption)
 INSTAGRAM REELS (caption)
 ----------------------------------------
 📍Torrance · What makes Phone ElectriK different 🔧 We tell you the truth, most repairs are done while you wait, and we're open 7 days a week with no days off. We're here for Torrance and the whole South Bay: Redondo, Hermosa, Manhattan Beach, Gardena, Carson, Lomita, Long Beach and more. Repair it, don't replace it: save your money, your data and your time. Which one matters most to you? 👇
+
+👉 Follow, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -2355,6 +2599,8 @@ What makes us different from other repair shops #shorts
 
 DESCRIPTION:
 📍Torrance · What makes Phone ElectriK different 🔧 We tell you the truth, most repairs are done while you wait, and we're open 7 days a week with no days off. We're here for Torrance and the whole South Bay: Redondo, Hermosa, Manhattan Beach, Gardena, Carson, Lomita, Long Beach and more. Repair it, don't replace it: save your money, your data and your time. Which one matters most to you? 👇
+
+🔔 Subscribe, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -2391,6 +2637,8 @@ TIKTOK (caption)
 ----------------------------------------
 Thank you, South Bay 🧡 To everyone in Torrance, Redondo Beach, Hermosa Beach, Manhattan Beach, El Segundo, Lomita, Gardena, Carson, Long Beach, Wilmington, Hawthorne, Lawndale, Compton, Palos Verdes and beyond: thank you for trusting us with your phones for 10+ years. We couldn't do it without you, and we're here for you 7 days a week. Comment your city below 👇 and tag someone who needs a repair. Already been in? A Google or Yelp review helps us more than you know 🙏
 
+👉 Follow, like, comment & share for more phone tips
+
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
@@ -2400,6 +2648,8 @@ Thank you, South Bay 🧡 To everyone in Torrance, Redondo Beach, Hermosa Beach,
 INSTAGRAM REELS (caption)
 ----------------------------------------
 Thank you, South Bay 🧡 To everyone in Torrance, Redondo Beach, Hermosa Beach, Manhattan Beach, El Segundo, Lomita, Gardena, Carson, Long Beach, Wilmington, Hawthorne, Lawndale, Compton, Palos Verdes and beyond: thank you for trusting us with your phones for 10+ years. We couldn't do it without you, and we're here for you 7 days a week. Comment your city below 👇 and tag someone who needs a repair. Already been in? A Google or Yelp review helps us more than you know 🙏
+
+👉 Follow, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -2416,6 +2666,8 @@ Thank you, South Bay #shorts
 
 DESCRIPTION:
 Thank you, South Bay 🧡 To everyone in Torrance, Redondo Beach, Hermosa Beach, Manhattan Beach, El Segundo, Lomita, Gardena, Carson, Long Beach, Wilmington, Hawthorne, Lawndale, Compton, Palos Verdes and beyond: thank you for trusting us with your phones for 10+ years. We couldn't do it without you, and we're here for you 7 days a week. Comment your city below 👇 and tag someone who needs a repair. Already been in? A Google or Yelp review helps us more than you know 🙏
+
+🔔 Subscribe, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -2449,6 +2701,8 @@ TIKTOK (caption)
 ----------------------------------------
 📍Torrance · Heading out to see family this week? 🚗✈️ Don't get stuck with a dying battery, a charger that only works at an angle, or a cracked screen. Most repairs are done while you wait, and we've got power banks, car chargers and cables too. Walk in before your trip. Where are you headed? 👇
 
+👉 Follow, like, comment & share for more phone tips
+
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
@@ -2458,6 +2712,8 @@ TIKTOK (caption)
 INSTAGRAM REELS (caption)
 ----------------------------------------
 📍Torrance · Heading out to see family this week? 🚗✈️ Don't get stuck with a dying battery, a charger that only works at an angle, or a cracked screen. Most repairs are done while you wait, and we've got power banks, car chargers and cables too. Walk in before your trip. Where are you headed? 👇
+
+👉 Follow, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -2474,6 +2730,8 @@ Traveling this week? Don't let your phone die #shorts
 
 DESCRIPTION:
 📍Torrance · Heading out to see family this week? 🚗✈️ Don't get stuck with a dying battery, a charger that only works at an angle, or a cracked screen. Most repairs are done while you wait, and we've got power banks, car chargers and cables too. Walk in before your trip. Where are you headed? 👇
+
+🔔 Subscribe, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -2501,6 +2759,8 @@ TIKTOK (caption)
 ----------------------------------------
 📍Torrance · Is this your phone right now? 📱 Don't buy a new one, fix it. It's cheaper, you keep your info, photos and contacts, and you skip hours of transferring everything to a new phone. Most repairs are done while you wait. Come see us at Phone ElectriK in Torrance, open 7 days a week. We're here for you 🙌
 
+👉 Follow, like, comment & share for more phone tips
+
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
@@ -2510,6 +2770,8 @@ TIKTOK (caption)
 INSTAGRAM REELS (caption)
 ----------------------------------------
 📍Torrance · Is this your phone right now? 📱 Don't buy a new one, fix it. It's cheaper, you keep your info, photos and contacts, and you skip hours of transferring everything to a new phone. Most repairs are done while you wait. Come see us at Phone ElectriK in Torrance, open 7 days a week. We're here for you 🙌
+
+👉 Follow, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -2526,6 +2788,8 @@ Cracked screen? Don't buy a new phone, fix it #shorts
 
 DESCRIPTION:
 📍Torrance · Is this your phone right now? 📱 Don't buy a new one, fix it. It's cheaper, you keep your info, photos and contacts, and you skip hours of transferring everything to a new phone. Most repairs are done while you wait. Come see us at Phone ElectriK in Torrance, open 7 days a week. We're here for you 🙌
+
+🔔 Subscribe, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -2564,6 +2828,8 @@ TIKTOK (caption)
 ----------------------------------------
 📍Torrance · Thank you 🧡 To everyone who follows, subscribes, watches, likes, comments and shares our videos: we see you, and we appreciate you. New here? We're Phone ElectriK in Torrance. We fix phones, iPads, laptops, game consoles and Apple Watches, and most repairs are done while you wait. If you haven't liked, commented, shared, followed or subscribed yet, pause the video and do it right now. It makes a difference and helps us grow 🙏 Find us @phoneelectrik on TikTok, Instagram & YouTube for more real repairs and updates 🔧
 
+👉 Follow, like, comment & share for more phone tips
+
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
@@ -2573,6 +2839,8 @@ TIKTOK (caption)
 INSTAGRAM REELS (caption)
 ----------------------------------------
 📍Torrance · Thank you 🧡 To everyone who follows, subscribes, watches, likes, comments and shares our videos: we see you, and we appreciate you. New here? We're Phone ElectriK in Torrance. We fix phones, iPads, laptops, game consoles and Apple Watches, and most repairs are done while you wait. If you haven't liked, commented, shared, followed or subscribed yet, pause the video and do it right now. It makes a difference and helps us grow 🙏 Find us @phoneelectrik on TikTok, Instagram & YouTube for more real repairs and updates 🔧
+
+👉 Follow, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -2589,6 +2857,8 @@ Thank you for following & subscribing #shorts
 
 DESCRIPTION:
 📍Torrance · Thank you 🧡 To everyone who follows, subscribes, watches, likes, comments and shares our videos: we see you, and we appreciate you. New here? We're Phone ElectriK in Torrance. We fix phones, iPads, laptops, game consoles and Apple Watches, and most repairs are done while you wait. If you haven't liked, commented, shared, followed or subscribed yet, pause the video and do it right now. It makes a difference and helps us grow 🙏 Find us @phoneelectrik on TikTok, Instagram & YouTube for more real repairs and updates 🔧
+
+🔔 Subscribe, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -2616,6 +2886,8 @@ TIKTOK (caption)
 ----------------------------------------
 📍Torrance · iPhone 17 Pro screen replacement 📱🔧 This iPhone 17 Pro came in with a broken screen. Watch the full repair from start to finish: opening it up, removing the broken screen, installing the new one, and testing. Phone ElectriK in Torrance, most repairs done while you wait. Subscribe for more real repairs from our shop!
 
+👉 Follow, like, comment & share for more phone tips
+
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
@@ -2625,6 +2897,8 @@ TIKTOK (caption)
 INSTAGRAM REELS (caption)
 ----------------------------------------
 📍Torrance · iPhone 17 Pro screen replacement 📱🔧 This iPhone 17 Pro came in with a broken screen. Watch the full repair from start to finish: opening it up, removing the broken screen, installing the new one, and testing. Phone ElectriK in Torrance, most repairs done while you wait. Subscribe for more real repairs from our shop!
+
+👉 Follow, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -2641,6 +2915,8 @@ iPhone 17 Pro Screen Replacement | Full Repair | Phone ElectriK Torrance #shorts
 
 DESCRIPTION:
 📍Torrance · iPhone 17 Pro screen replacement 📱🔧 This iPhone 17 Pro came in with a broken screen. Watch the full repair from start to finish: opening it up, removing the broken screen, installing the new one, and testing. Phone ElectriK in Torrance, most repairs done while you wait. Subscribe for more real repairs from our shop!
+
+🔔 Subscribe, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -2668,6 +2944,8 @@ TIKTOK (caption)
 ----------------------------------------
 📍Torrance · This iPhone 17 Pro came in with a broken screen 😬 We opened it up, took out the broken screen, put in a brand-new one… but did it turn back on? 👀 Watch the full repair on our YouTube: Phone ElectriK (link in bio) 🔧
 
+👉 Follow, like, comment & share for more phone tips
+
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
@@ -2677,6 +2955,8 @@ TIKTOK (caption)
 INSTAGRAM REELS (caption)
 ----------------------------------------
 📍Torrance · This iPhone 17 Pro came in with a broken screen 😬 We opened it up, took out the broken screen, put in a brand-new one… but did it turn back on? 👀 Watch the full repair on our YouTube: Phone ElectriK (link in bio) 🔧
+
+👉 Follow, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -2693,6 +2973,8 @@ This iPhone 17 Pro came in broken… will it turn back on? #shorts
 
 DESCRIPTION:
 📍Torrance · This iPhone 17 Pro came in with a broken screen 😬 We opened it up, took out the broken screen, put in a brand-new one… but did it turn back on? 👀 Watch the full repair on our YouTube: Phone ElectriK (link in bio) 🔧
+
+🔔 Subscribe, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -2720,6 +3002,8 @@ TIKTOK (caption)
 ----------------------------------------
 📍Torrance · 3 things I'd never do with my phone, as a phone repair tech 📱⚠️ 1. Take it in the shower or near any liquid. 2. Use a cheap charger from a gas station or 7-Eleven. 3. Keep using it or charging it while it's overheating. Battery not charging or swelling? Don't wait, bring it in. Share this with someone who needs to hear it 👇
 
+👉 Follow, like, comment & share for more phone tips
+
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
@@ -2729,6 +3013,8 @@ TIKTOK (caption)
 INSTAGRAM REELS (caption)
 ----------------------------------------
 📍Torrance · 3 things I'd never do with my phone, as a phone repair tech 📱⚠️ 1. Take it in the shower or near any liquid. 2. Use a cheap charger from a gas station or 7-Eleven. 3. Keep using it or charging it while it's overheating. Battery not charging or swelling? Don't wait, bring it in. Share this with someone who needs to hear it 👇
+
+👉 Follow, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -2745,6 +3031,8 @@ TITLE:
 
 DESCRIPTION:
 📍Torrance · 3 things I'd never do with my phone, as a phone repair tech 📱⚠️ 1. Take it in the shower or near any liquid. 2. Use a cheap charger from a gas station or 7-Eleven. 3. Keep using it or charging it while it's overheating. Battery not charging or swelling? Don't wait, bring it in. Share this with someone who needs to hear it 👇
+
+🔔 Subscribe, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -2772,6 +3060,8 @@ TIKTOK (caption)
 ----------------------------------------
 📍Torrance · 3 things I'd NEVER do with my phone as a repair tech 📱⚠️ Which one are you guilty of? 👇
 
+👉 Follow, like, comment & share for more phone tips
+
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
@@ -2781,6 +3071,8 @@ TIKTOK (caption)
 INSTAGRAM REELS (caption)
 ----------------------------------------
 📍Torrance · 3 things I'd NEVER do with my phone as a repair tech 📱⚠️ Which one are you guilty of? 👇
+
+👉 Follow, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -2797,6 +3089,8 @@ TITLE:
 
 DESCRIPTION:
 📍Torrance · 3 things I'd NEVER do with my phone as a repair tech 📱⚠️ Which one are you guilty of? 👇
+
+🔔 Subscribe, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -2824,6 +3118,8 @@ TIKTOK (caption)
 ----------------------------------------
 📍Torrance · Cracked screen? Don't buy a new phone 📱 Fix it. It's cheaper and you keep everything. Would you fix it or replace it? 👇
 
+👉 Follow, like, comment & share for more phone tips
+
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
@@ -2833,6 +3129,8 @@ TIKTOK (caption)
 INSTAGRAM REELS (caption)
 ----------------------------------------
 📍Torrance · Cracked screen? Don't buy a new phone 📱 Fix it. It's cheaper and you keep everything. Would you fix it or replace it? 👇
+
+👉 Follow, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -2849,6 +3147,8 @@ Cracked screen? Don't buy a new phone #shorts
 
 DESCRIPTION:
 📍Torrance · Cracked screen? Don't buy a new phone 📱 Fix it. It's cheaper and you keep everything. Would you fix it or replace it? 👇
+
+🔔 Subscribe, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -2876,6 +3176,8 @@ TIKTOK (caption)
 ----------------------------------------
 📍Torrance · This rain is no joke 🌧️📱 Your phone is water resistant, NOT waterproof. Keep it in your pocket or bag, and if it got wet, don't put it in rice. Water damage can show up days later, so bring it to us as soon as possible. Send this to someone out in the rain today 👇
 
+👉 Follow, like, comment & share for more phone tips
+
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
@@ -2885,6 +3187,8 @@ TIKTOK (caption)
 INSTAGRAM REELS (caption)
 ----------------------------------------
 📍Torrance · This rain is no joke 🌧️📱 Your phone is water resistant, NOT waterproof. Keep it in your pocket or bag, and if it got wet, don't put it in rice. Water damage can show up days later, so bring it to us as soon as possible. Send this to someone out in the rain today 👇
+
+👉 Follow, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -2901,6 +3205,8 @@ Torrance rain: protect your phone from water damage #shorts
 
 DESCRIPTION:
 📍Torrance · This rain is no joke 🌧️📱 Your phone is water resistant, NOT waterproof. Keep it in your pocket or bag, and if it got wet, don't put it in rice. Water damage can show up days later, so bring it to us as soon as possible. Send this to someone out in the rain today 👇
+
+🔔 Subscribe, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -2928,6 +3234,8 @@ TIKTOK (caption)
 ----------------------------------------
 📍Torrance · This rain is no joke 🌧️📱 Your phone is water resistant, NOT waterproof. Keep it in your pocket or bag, and if it got wet, don't put it in rice. Water damage can show up days later, so bring it to us as soon as possible. Send this to someone out in the rain today 👇
 
+👉 Follow, like, comment & share for more phone tips
+
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
@@ -2937,6 +3245,8 @@ TIKTOK (caption)
 INSTAGRAM REELS (caption)
 ----------------------------------------
 📍Torrance · This rain is no joke 🌧️📱 Your phone is water resistant, NOT waterproof. Keep it in your pocket or bag, and if it got wet, don't put it in rice. Water damage can show up days later, so bring it to us as soon as possible. Send this to someone out in the rain today 👇
+
+👉 Follow, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -2953,6 +3263,8 @@ Your phone is NOT waterproof: rain tips from a repair tech #shorts
 
 DESCRIPTION:
 📍Torrance · This rain is no joke 🌧️📱 Your phone is water resistant, NOT waterproof. Keep it in your pocket or bag, and if it got wet, don't put it in rice. Water damage can show up days later, so bring it to us as soon as possible. Send this to someone out in the rain today 👇
+
+🔔 Subscribe, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -2980,6 +3292,8 @@ TIKTOK (caption)
 ----------------------------------------
 📍Torrance · This rain is no joke 🌧️📱 Your phone is water resistant, NOT waterproof. Keep it in your pocket or bag, and if it got wet, don't put it in rice. Water damage can show up days later, so bring it to us as soon as possible. Send this to someone out in the rain today 👇
 
+👉 Follow, like, comment & share for more phone tips
+
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 🛡️ 90-day warranty · 🚶 Walk-ins welcome
 
@@ -2989,6 +3303,8 @@ TIKTOK (caption)
 INSTAGRAM REELS (caption)
 ----------------------------------------
 📍Torrance · This rain is no joke 🌧️📱 Your phone is water resistant, NOT waterproof. Keep it in your pocket or bag, and if it got wet, don't put it in rice. Water damage can show up days later, so bring it to us as soon as possible. Send this to someone out in the rain today 👇
+
+👉 Follow, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756
@@ -3005,6 +3321,8 @@ Your phone is NOT waterproof: rain tips from a repair tech #shorts
 
 DESCRIPTION:
 📍Torrance · This rain is no joke 🌧️📱 Your phone is water resistant, NOT waterproof. Keep it in your pocket or bag, and if it got wet, don't put it in rice. Water damage can show up days later, so bring it to us as soon as possible. Send this to someone out in the rain today 👇
+
+🔔 Subscribe, like, comment & share for more phone tips
 
 📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
 📞 Call or text (323) 348-6756

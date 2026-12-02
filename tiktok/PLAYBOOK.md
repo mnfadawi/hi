@@ -26,7 +26,8 @@ and Instagram algorithms, from what works for repair shops, and from the shop's 
 3. **One topic, short lines, plain words.** 15–30 s for TikTok/Shorts; Instagram can run to ~60 s.
 4. **Show something visible** (crack, damage, repair, fingers counting 1-2-3).
 5. **End with one action:** share ("Send this to someone with a cracked screen") or comment ("Comment your phone model").
-6. Put the script on the script page in big, short lines.
+6. **Always close with the growth line** (owner's rule): "Follow, like, comment, share, and subscribe for more videos like this."
+7. Put the script on the script page in big, short lines.
 
 ## Every edit
 - Word-for-word captions, key words in orange; number badges for lists.
@@ -41,7 +42,7 @@ and Instagram algorithms, from what works for repair shops, and from the shop's 
 - Instagram/TikTok: exactly 5 hashtags: 2 about the topic + #torrance #southbay #phonerepair.
 - YouTube: up to 15 hashtags (topic + all South Bay tags + #shorts); YouTube ignores them all past 15.
 - Remind to tag the location **Phone ElectriK, Torrance** when posting.
-- End with a question or share ask. Then the address block and the 5 hashtags.
+- End with a question or share ask, then the growth line ("👉 Follow, like, comment & share for more phone tips"; YouTube: "🔔 Subscribe for more"). Then the address block and the hashtags.
 - YouTube title: the hook + keyword ("Phone repair tech: …") + #shorts.
 
 ## Weekly plan
