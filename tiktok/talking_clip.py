@@ -5,7 +5,9 @@ the Torrance/walk-ins tag at the top, and the shop's end card at the end.
 Usage: python3 tiktok/talking_clip.py clip.json
 clip.json: {"id": "...", "source": "path/to/raw.mov", "start": 0.4, "end": 55.6,
             (or "segments": [[0.6, 7.8], [9.0, 16.9], ...] to keep only those pieces),
-            "captions": [[start_sec, end_sec, "text with *orange* words"], ...]}
+            "captions": [[start_sec, end_sec, "text with *orange* words"], ...],
+            "hook": "HEADLINE", "hook_seconds": "all" (house style: headline on screen the whole video),
+            "follow": [[8, 11], [24, 27]] (seconds of the finished video when the follow/subscribe pill shows)}
 """
 import json, os, subprocess, sys
 import numpy as np
@@ -50,6 +52,20 @@ def hook_layer(text):
     return layer
 
 
+def follow_layer(text="FOLLOW + SUBSCRIBE", sub="for more repair tips"):
+    """An orange pill asking people to follow, shown for a few seconds mid-video and before the end card.
+    Sits above the bottom area the apps cover with their own buttons and text."""
+    layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    f, fs = mv.font("Black", 64), mv.font("Bold", 40)
+    bw = max(f.getlength(text), fs.getlength(sub)) + 100
+    top = 1440
+    d.rounded_rectangle((W / 2 - bw / 2, top, W / 2 + bw / 2, top + 150), 40, fill=mv.ORANGE)
+    d.text((W / 2 - f.getlength(text) / 2, top + 16), text, font=f, fill=mv.WHITE)
+    d.text((W / 2 - fs.getlength(sub) / 2, top + 92), sub, font=fs, fill=mv.WHITE)
+    return layer
+
+
 def top_tag():
     layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(layer)
@@ -74,6 +90,11 @@ def main(cfg_path):
     pieces = []
     hook = hook_layer(cfg["hook"]) if cfg.get("hook") else None
     hook_secs = cfg.get("hook_seconds", 3.0)
+    if hook_secs == "all":  # house style: the headline stays at the top for the whole video
+        hook_secs = float("inf")
+    # "follow": [[start, end], ...] in output seconds: when the follow/subscribe pill shows
+    follow = follow_layer() if cfg.get("follow") else None
+    follow_at = cfg.get("follow") or []
     out_n = 0  # frames written so far across all pieces
     for k, (start, end) in enumerate(cfg.get("segments") or [[cfg["start"], cfg["end"]]]):
         talk = f"{out}.talk{k}.mp4"
@@ -107,6 +128,8 @@ def main(cfg_path):
             img.alpha_composite(tag)
             if hook is not None and out_n / FPS < hook_secs:
                 img.alpha_composite(hook)
+            if follow is not None and any(a <= out_n / FPS < b for a, b in follow_at):
+                img.alpha_composite(follow)
             out_n += 1
             for a, b, layer in caps:
                 if a <= t < b:
