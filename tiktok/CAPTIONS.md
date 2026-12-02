@@ -2079,3 +2079,85 @@ Description:
 
 #crackedscreen #iphonerepair #techtok #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #screenrepair #losangeles #shorts
 ```
+
+## 53-rain-instagram.mp4: Torrance rain: protect your phone from water damage
+
+**TikTok**
+```
+📍Torrance · This rain is no joke 🌧️📱 Your phone is water resistant, NOT waterproof. Keep it in your pocket or bag, and if it got wet, don't put it in rice. Water damage can show up days later, so bring it to us as soon as possible. Send this to someone out in the rain today 👇
+
+📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
+🛡️ 90-day warranty · 🚶 Walk-ins welcome
+
+#waterdamage #rain #torrance #southbay #phonerepair
+```
+**Instagram Reels**
+```
+📍Torrance · This rain is no joke 🌧️📱 Your phone is water resistant, NOT waterproof. Keep it in your pocket or bag, and if it got wet, don't put it in rice. Water damage can show up days later, so bring it to us as soon as possible. Send this to someone out in the rain today 👇
+
+📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
+📞 Call or text (323) 348-6756
+🕘 Mon–Sat 9AM–8PM · Sun 10AM–6PM
+🚶 No appointment needed · 🛡️ 90-day warranty on every repair
+
+#waterdamage #rain #torrance #southbay #phonerepair
+```
+**YouTube Shorts**
+
+Title:
+```
+Torrance rain: protect your phone from water damage #shorts
+```
+Description:
+```
+📍Torrance · This rain is no joke 🌧️📱 Your phone is water resistant, NOT waterproof. Keep it in your pocket or bag, and if it got wet, don't put it in rice. Water damage can show up days later, so bring it to us as soon as possible. Send this to someone out in the rain today 👇
+
+📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
+📞 Call or text (323) 348-6756
+🕘 Mon–Sat 9AM–8PM · Sun 10AM–6PM
+🚶 No appointment needed · 🛡️ 90-day warranty on every repair
+🌐 phoneelectrik.com
+
+#waterdamage #rain #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #iphonerepair #screenrepair #losangeles #shorts
+```
+
+## 54-rain-tiktok.mp4: Your phone is NOT waterproof: rain tips from a repair tech
+
+**TikTok**
+```
+📍Torrance · This rain is no joke 🌧️📱 Your phone is water resistant, NOT waterproof. Keep it in your pocket or bag, and if it got wet, don't put it in rice. Water damage can show up days later, so bring it to us as soon as possible. Send this to someone out in the rain today 👇
+
+📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
+🛡️ 90-day warranty · 🚶 Walk-ins welcome
+
+#waterdamage #rain #torrance #southbay #phonerepair
+```
+**Instagram Reels**
+```
+📍Torrance · This rain is no joke 🌧️📱 Your phone is water resistant, NOT waterproof. Keep it in your pocket or bag, and if it got wet, don't put it in rice. Water damage can show up days later, so bring it to us as soon as possible. Send this to someone out in the rain today 👇
+
+📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
+📞 Call or text (323) 348-6756
+🕘 Mon–Sat 9AM–8PM · Sun 10AM–6PM
+🚶 No appointment needed · 🛡️ 90-day warranty on every repair
+
+#waterdamage #rain #torrance #southbay #phonerepair
+```
+**YouTube Shorts**
+
+Title:
+```
+Your phone is NOT waterproof: rain tips from a repair tech #shorts
+```
+Description:
+```
+📍Torrance · This rain is no joke 🌧️📱 Your phone is water resistant, NOT waterproof. Keep it in your pocket or bag, and if it got wet, don't put it in rice. Water damage can show up days later, so bring it to us as soon as possible. Send this to someone out in the rain today 👇
+
+📍 Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504
+📞 Call or text (323) 348-6756
+🕘 Mon–Sat 9AM–8PM · Sun 10AM–6PM
+🚶 No appointment needed · 🛡️ 90-day warranty on every repair
+🌐 phoneelectrik.com
+
+#waterdamage #rain #phoneelectrik #torrance #southbay #redondobeach #gardena #lomita #carson #phonerepair #iphonerepair #screenrepair #losangeles #shorts
+```
