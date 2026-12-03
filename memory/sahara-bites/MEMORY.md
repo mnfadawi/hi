@@ -17,11 +17,18 @@ Own folder: only Sahara Bites. See `../HOW-TO-WORK-WITH-ME.md` for general rules
 - **Google:** Business Profile verified (service area, no address). Search Console verified with a file; sitemap submitted. Bing/Yahoo/DuckDuckGo notified via IndexNow.
 - **NFC keychain link:** https://sahara-bites.saharabites.workers.dev/links
 
-## Links page (for NFC chip & QR code)
+## Links page (for NFC chip & QR code), simplified Dec 3, 2026
 
-- https://sahara-bites.saharabites.workers.dev/links : the page people get when they tap the keychain or scan the QR code. Purpose: in seconds they know who we are, what we sell, prices, how to order, and can save us, share us and order.
-- Layout (same style as the Phone ElectriK links page, but Sahara Bites info only): header with best deal → Text Us (text only, no calls) · Order Now · Save Our Contact → "Tap / Swipe / Scroll" tip → 5 short cards (Why Sahara Bites, Our Flavors, Sizes & Prices, How to Order, Find Us at Events) with "Next: …" labels → Google review, Share → business card, Instagram / Cash App / Email tiles, website → "Before you go" (Save Contact · Share · Order Now) → QR code.
-- Business card: https://sahara-bites.saharabites.workers.dev/card (no address; text only; Cash App; Save to My Contacts).
+- https://sahara-bites.saharabites.workers.dev/links : the page people get when they tap the keychain or scan the QR code.
+- Owner said the old page was too much and confusing, so it was rebuilt short and calm after research (one main action, only a few choices, most important buttons first, fewer form fields):
+  1. **Order & Pay Online** (main gold button) → website shop → cart (first/last name, phone, email required) → Square (address + payment).
+  2. **Text Us to Order** (text only, no calls)
+  3. **Save Our Contact**
+  - "Our chocolate": flavors + 4 price lines + shipping line.
+  - "Other ways to pay" (closed box): Cash App / Zelle in 3 steps: text your order → we text back your total (shipping only if shipped) → pay with your name and order in the note (required). Tapping Cash App first asks "Did you text us your order?". Zelle shown as (424) 362-9312, Mohamad Fadawi (Zelle has no web link).
+  - Instagram, Share, Review, Website icons; QR; footer with Instagram, email, card.
+- Old long page (swipe cards, order picker, address form) is in git history if ever needed.
+- Business card: https://sahara-bites.saharabites.workers.dev/card ; its Cash App/Zelle lines open `/links/#pay` (the box opens by itself).
 - QR code image: `Sahara-Bites-QR.png` (this folder).
 
 ## Owner's phone setup
@@ -45,16 +52,8 @@ Own folder: only Sahara Bites. See `../HOW-TO-WORK-WITH-ME.md` for general rules
 | Sep–Oct 2026 | Table signs & booth setup |
 | Jul–Sep 2026 | Dubai luxury chocolate flyer; "How to Pay" table sign |
 
-## Payments (added Dec 3, 2026)
+## Payments & required info (Dec 3, 2026)
 
-- Links page has a **How to Pay** section (`/links/#pay`): Pay with Square (the website checkout, which lists the order automatically), Pay with Cash App ($HamoushiLushi), Pay with Zelle (Mohamad Fadawi, (424) 362-9312; tap copies the number).
-- Note box: people paying by Cash App or Zelle must write flavor, size, how many and price plus shipping ($6 for 1–3 items, $10 for 4+) in the payment note, then text their name and address. Example: "2 Pistachio 200g, $20 + $6 shipping = $26".
-- Business card has a Zelle row and the same note; contact file and home page FAQ mention Square, Cash App and Zelle. The owner asked for Zelle to be shown publicly.
-
-## Order & Pay rules (Dec 3, 2026, owner's rules: required, no exceptions)
-
-- **Website / Square:** first name, last name, phone and email are REQUIRED (website cart and links page). The secure checkout (`functions/api/checkout.js` + `shop/customer.mjs`) also refuses orders without them. Details go to Square as the payment note, order metadata and pre-filled checkout fields. Square asks for the shipping address. No text needed.
-- If Square refuses a pre-filled phone or email (it rejects fake-looking ones like 555 numbers or example.com), checkout retries without pre-filling; details are still on the order.
-- **Cash App / Zelle (links page `#pay`):** pick chocolate → details (required) → choose Cash App or Zelle → Shipping: "Ship it to me" (full address required) or "No shipping: buying at your event" (no shipping fee) → **Step A: text the order (required)**; the text is written for them (items, total, method, name, phone, email, address) → only then does Step B appear: the note to write ("Sahara Bites order - Name - items") plus Pay with Cash App (opens cash.app/$HamoushiLushi/<total>) or the Zelle steps. Changing anything hides Step B until they text again.
-- All other Cash App links (tile on links page, business card) go to `/links/#pay` so nobody skips the text.
-- Limits (told the owner): Cash App and Zelle themselves can't force a note; Zelle has no web link (it's inside bank apps; Zelle app closed 2025).
+- Website/Square: first name, last name, phone, email REQUIRED (cart form + the secure checkout refuses orders without them; `shop/customer.mjs`). Saved on the Square order (payment note + metadata). If Square refuses a pre-filled phone/email, checkout retries without pre-filling.
+- Cash App ($HamoushiLushi) / Zelle ((424) 362-9312, Mohamad Fadawi): customer must text the order first; owner replies with the total (add shipping only if shipping); customer pays with name + order in the note. Cash App and Zelle can't technically force a note.
+- At events: people pay at the table (cash, card, Zelle, Cash App).

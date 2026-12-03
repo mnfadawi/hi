@@ -56,7 +56,7 @@ function customerForm() {
     '<div class="cf-row">' + f("first", "First name", "text", "given-name") + f("last", "Last name", "text", "family-name") + "</div>" +
     f("phone", "Phone", "tel", "tel", ' inputmode="tel" placeholder="(310) 555-1234"') +
     f("email", "Email", "email", "email", ' placeholder="you@email.com"') +
-    '<p class="cf-why">So we can reach you about your order. Square asks for your shipping address next.</p></fieldset>';
+    '<p class="cf-why">So we can reach you about your order.</p></fieldset>';
 }
 function readCustomer() {
   const form = document.getElementById("cust-form"); if (!form) return cleanCustomer({});
@@ -143,8 +143,7 @@ function render() {
         (cart.discounts.length ? '<p class="sum-save">You save ' + money(cart.discountTotal) + " with deals.</p>" : '<p class="sum-hint">Tip: any 2 of the same size get the 2-for price.</p>') +
         customerForm() +
         '<button type="button" class="btn btn-dark btn-full" id="checkout-btn">Checkout securely</button>' +
-        '<p class="sum-note">You\'ll pay on Square\'s secure checkout page: any card, Apple Pay, Google Pay or Cash App Pay. Square asks for your shipping address. We ship with the carrier we choose; shipping is based on how many items you order.</p>' +
-        '<p class="sum-note"><strong>All sales are final.</strong> Our products are food and can\'t be returned. If something you paid for is sold out, we\'ll refund that item.</p>' +
+        '<p class="sum-note">Next, Square\'s secure page asks for your shipping address and payment (card, Apple Pay, Google Pay or Cash App Pay). <strong>All sales are final.</strong></p>' +
         '<p class="sum-status" id="checkout-status" role="alert" hidden></p>' +
       "</aside>" +
     "</div>";
