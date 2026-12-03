@@ -63,3 +63,13 @@ Own folder: only Sahara Bites. See `../HOW-TO-WORK-WITH-ME.md` for general rules
 - Customer texts the order (flavors, sizes, how many, name, and address if shipping) to 424-362-9312. Non-website orders must send the address by text to that number.
 - Owner checks it and texts back the correct total. If the customer got shipping wrong (e.g. 4 items = $10, not $6) or paid too little, the owner asks for the difference. If the note or order is unclear, the owner texts to ask what they wanted and where to ship.
 - The links page "Text Us" buttons start the text with "I'd like to order:", "My name:" and "Ship to (if shipping):".
+
+## Cash App, Zelle and safety fixes (Dec 3, 2026)
+
+- **Cash App now goes through Square's "Cash App Pay"** at checkout (tested: it appears on the real Square checkout, under Payment card). Square saves the order, name, phone, email and address automatically, so no note is needed and it can't be skipped. Links page "Pay with Cash App" → shop; card Cash App lines → shop. $HamoushiLushi is shown only for paying at events.
+- **Zelle:** text order first (name as on their bank + address if shipping) → owner replies with total → customer sends with Zelle and writes the order in the memo. Zelle always shows the sender's real bank name, so payments can be matched.
+- A Zelle tap-to-pay link can only come from the owner's bank app (Zelle → "My QR code" → Share/Copy link). Not added yet; waiting for that link from the owner.
+- **Old unused Cloudflare key (cfat_…, "bold-math-7a41") deleted Dec 3, 2026** (verified: Cloudflare says it's invalid now).
+- Square key: only replaceable by the owner in the Square Developer Console (no API). It is not in GitHub or anywhere public.
+- Found: Square business name is saved as "Sarah bites" (shows at the top of Square checkout). Fixing it was blocked pending the owner's OK.
+- Test environment now allows checkout.square.site and cdn3.editmysite.com to check the real Square checkout page.
