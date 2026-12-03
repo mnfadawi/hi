@@ -51,11 +51,10 @@ Own folder: only Sahara Bites. See `../HOW-TO-WORK-WITH-ME.md` for general rules
 - Note box: people paying by Cash App or Zelle must write flavor, size, how many and price plus shipping ($6 for 1–3 items, $10 for 4+) in the payment note, then text their name and address. Example: "2 Pistachio 200g, $20 + $6 shipping = $26".
 - Business card has a Zelle row and the same note; contact file and home page FAQ mention Square, Cash App and Zelle. The owner asked for Zelle to be shown publicly.
 
-## Order & Pay picker (Dec 3, 2026)
+## Order & Pay rules (Dec 3, 2026, owner's rules: required, no exceptions)
 
-- The links page `#pay` section now has a picker: customers tap + / − for each flavor and size, and the page shows the deals, shipping and total (same price rules as the shop).
-- **Pay with Square**: makes a real Square checkout for the exact order (tested: $31 order → Square payment page for $31). If nothing is picked, it opens the shop.
-- **Pay with Cash App**: opens cash.app/$HamoushiLushi/<total> and copies the note (what they bought) for them to paste.
-- **Pay with Zelle**: no website can open Zelle (it lives in bank apps; the Zelle app closed in 2025), so a pop-up gives the steps, the number, the amount and a copied note.
-- **Text My Order First**: opens a text with their order and total already written.
-- The business card's "Order & Pay" and Zelle rows go to this section.
+- **Website / Square:** first name, last name, phone and email are REQUIRED (website cart and links page). The secure checkout (`functions/api/checkout.js` + `shop/customer.mjs`) also refuses orders without them. Details go to Square as the payment note, order metadata and pre-filled checkout fields. Square asks for the shipping address. No text needed.
+- If Square refuses a pre-filled phone or email (it rejects fake-looking ones like 555 numbers or example.com), checkout retries without pre-filling; details are still on the order.
+- **Cash App / Zelle (links page `#pay`):** pick chocolate → details (required) → choose Cash App or Zelle → Shipping: "Ship it to me" (full address required) or "No shipping: buying at your event" (no shipping fee) → **Step A: text the order (required)**; the text is written for them (items, total, method, name, phone, email, address) → only then does Step B appear: the note to write ("Sahara Bites order - Name - items") plus Pay with Cash App (opens cash.app/$HamoushiLushi/<total>) or the Zelle steps. Changing anything hides Step B until they text again.
+- All other Cash App links (tile on links page, business card) go to `/links/#pay` so nobody skips the text.
+- Limits (told the owner): Cash App and Zelle themselves can't force a note; Zelle has no web link (it's inside bank apps; Zelle app closed 2025).

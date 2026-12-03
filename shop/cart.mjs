@@ -6,6 +6,7 @@
    ===================================================================== */
 import { CATALOG } from "./catalog.mjs";
 import { priceCart, money } from "./pricing.mjs";
+import { cleanCustomer } from "./customer.mjs";
 
 const ROOT = new URL("../", import.meta.url);
 const KEY = "sahara-bites-cart";
@@ -40,6 +41,31 @@ function setQty(id, qty) {
 function add(id, n = 1) {
   const cur = load().find((i) => i.id === id);
   setQty(id, (cur ? cur.qty : 0) + n);
+}
+
+/* ---------- customer details (required before checkout) ---------- */
+const CKEY = "sahara-bites-customer";
+function loadCustomer() { try { return JSON.parse(localStorage.getItem(CKEY) || "{}") || {}; } catch { return {}; } }
+function saveCustomer(c) { try { localStorage.setItem(CKEY, JSON.stringify(c)); } catch { /* storage blocked */ } }
+const esc = (v) => String(v || "").replace(/[&<>"]/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[ch]));
+function customerForm() {
+  const c = loadCustomer();
+  const f = (name, label, type, auto, extra = "") =>
+    '<label class="cf-field"><span>' + label + ' <b aria-hidden="true">*</b></span><input name="' + name + '" type="' + type + '" autocomplete="' + auto + '" required value="' + esc(c[name]) + '"' + extra + "></label>";
+  return '<fieldset class="cust-form" id="cust-form"><legend>Your details <small>(required)</small></legend>' +
+    '<div class="cf-row">' + f("first", "First name", "text", "given-name") + f("last", "Last name", "text", "family-name") + "</div>" +
+    f("phone", "Phone", "tel", "tel", ' inputmode="tel" placeholder="(310) 555-1234"') +
+    f("email", "Email", "email", "email", ' placeholder="you@email.com"') +
+    '<p class="cf-why">So we can reach you about your order. Square asks for your shipping address next.</p></fieldset>';
+}
+function readCustomer() {
+  const form = document.getElementById("cust-form"); if (!form) return cleanCustomer({});
+  const raw = {}; form.querySelectorAll("input").forEach((i) => { raw[i.name] = i.value; });
+  saveCustomer(raw);
+  const res = cleanCustomer(raw);
+  const bad = { first: "first name", last: "last name", phone: "phone number (10 digits)", email: "email" };
+  form.querySelectorAll("input").forEach((i) => i.classList.toggle("cf-bad", res.errors.includes(bad[i.name])));
+  return res;
 }
 
 /* ---------- header count ---------- */
@@ -115,6 +141,7 @@ function render() {
         '<div class="sum-row"><span>Shipping</span><span class="price">' + money(cart.shipping) + "</span></div>" +
         '<div class="sum-row sum-total"><span>Total</span><span class="price">' + money(cart.grandTotal) + "</span></div>" +
         (cart.discounts.length ? '<p class="sum-save">You save ' + money(cart.discountTotal) + " with deals.</p>" : '<p class="sum-hint">Tip: any 2 of the same size get the 2-for price.</p>') +
+        customerForm() +
         '<button type="button" class="btn btn-dark btn-full" id="checkout-btn">Checkout securely</button>' +
         '<p class="sum-note">You\'ll pay on Square\'s secure checkout page: any card, Apple Pay, Google Pay or Cash App Pay. Square asks for your shipping address. We ship with the carrier we choose; shipping is based on how many items you order.</p>' +
         '<p class="sum-note"><strong>All sales are final.</strong> Our products are food and can\'t be returned. If something you paid for is sold out, we\'ll refund that item.</p>' +
@@ -126,6 +153,7 @@ if (root) {
   render();
   root.addEventListener("click", (e) => {
     const line = e.target.closest(".cart-line");
+    if (line && document.getElementById("cust-form")) { const raw = {}; document.querySelectorAll("#cust-form input").forEach((i) => { raw[i.name] = i.value; }); saveCustomer(raw); }
     if (line) {
       const id = line.getAttribute("data-id");
       const cur = load().find((i) => i.id === id);
@@ -146,6 +174,13 @@ async function checkout(btn) {
     show("Online checkout is being connected to Square and will open soon. Questions? Text " + (SITE.phoneDisplay || "us") + ".");
     return;
   }
+  const person = readCustomer();
+  if (!person.ok) {
+    show("Please fill in your " + person.errors.join(", ") + ".");
+    const first = document.querySelector("#cust-form .cf-bad"); if (first) first.focus();
+    return;
+  }
+  status.hidden = true;
   btn.disabled = true;
   const label = btn.textContent;
   btn.textContent = "Opening secure checkout…";
@@ -153,7 +188,7 @@ async function checkout(btn) {
     const res = await fetch(new URL("api/checkout", ROOT), {
       method: "POST",
       headers: { "content-type": "application/json" },
-      body: JSON.stringify({ items: load() })
+      body: JSON.stringify({ items: load(), customer: person.value })
     });
     const data = await res.json().catch(() => ({}));
     if (res.ok && data.url) { location.href = data.url; return; }

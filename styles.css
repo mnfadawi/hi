@@ -508,3 +508,17 @@ button { font: inherit; }
 .family-in { max-width: var(--max); }
 .family-in > * { max-width: 760px; }
 .show-frame { aspect-ratio: 1 / 1; }
+
+/* Required customer details on the cart page */
+.cust-form { border: 1px solid var(--line); border-radius: 10px; padding: 14px 14px 6px; margin: 18px 0 14px; min-width: 0; }
+.cust-form legend { padding: 0 6px; font-weight: 600; font-size: .95rem; }
+.cust-form legend small { color: var(--muted); font-weight: 400; }
+.cf-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.cf-field { display: block; margin-bottom: 10px; min-width: 0; }
+.cf-field span { display: block; font-size: .82rem; color: var(--muted); margin-bottom: 4px; }
+.cf-field b { color: #b3261e; font-weight: 600; }
+.cf-field input { width: 100%; box-sizing: border-box; font: inherit; font-size: 16px; padding: 10px 12px; border: 1px solid #cfc9bf; border-radius: 8px; background: #fff; color: var(--ink); }
+.cf-field input:focus { outline: 2px solid var(--gold); outline-offset: 1px; }
+.cf-field input.cf-bad { border-color: #b3261e; background: #fff6f5; }
+.cf-why { font-size: .8rem; color: var(--muted); margin: 0 0 8px; }
+@media (max-width: 360px) { .cf-row { grid-template-columns: 1fr; gap: 0; } }

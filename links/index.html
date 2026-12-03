@@ -535,22 +535,10 @@
     .soc-cash { background: #00D64F; color: #fff; }
     .soc-tile small { font-size: .62rem; font-weight: 600; opacity: .9; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; padding: 0 4px; }
     .soc-tile { min-width: 0; }
-    .btn-square { background: #fff; color: #140c08; border: none; font-family: inherit; text-align: left; }
-    .btn-square:disabled { opacity: .7; }
-    .btn-square .btn-sub { color: #5a463a; }
-    .btn-cashapp { background: #00D64F; color: #fff; }
-    .btn-zelle { background: #6D1ED4; color: #fff; border: none; font-family: inherit; text-align: left; }
-    .btn-square .ico, .btn-cashapp .ico, .btn-zelle .ico { fill: currentColor; }
-    .pay-note { width: 100%; border: 1.5px dashed #D9AE55; border-radius: 16px; padding: 16px; margin: 2px 0 4px; background: rgba(217,174,85,.08); }
-    .pay-note h4 { color: #D9AE55; font-size: 1rem; font-weight: 800; margin-bottom: 6px; }
-    .pay-note p, .pay-note li { font-size: .88rem; line-height: 1.45; color: rgba(255,255,255,.85); }
-    .pay-note ol { padding-left: 20px; margin: 6px 0; }
-    .pay-note .example { display: block; margin-top: 8px; padding: 9px 11px; border-radius: 10px; background: rgba(0,0,0,.35); font-family: ui-monospace, Menlo, monospace; font-size: .82rem; color: #fff; }
-    .picker { width: 100%; border: 1.5px solid rgba(217,174,85,.45); border-radius: 18px; padding: 14px; background: rgba(255,255,255,.03); }
+    .step-box { width: 100%; border: 1.5px solid rgba(217,174,85,.45); border-radius: 18px; padding: 14px; background: rgba(255,255,255,.03); }
     .pk-head { width: 100%; display: flex; flex-direction: column; gap: 2px; margin-bottom: 10px; }
     .pk-head b { color: #fff; font-size: 1.02rem; }
     .pk-head span { color: rgba(255,255,255,.6); font-size: .8rem; }
-    .pk-head2 { margin: 6px 0 0; }
     .pk-row { display: flex; align-items: center; gap: 10px; padding: 9px 0; border-top: 1px solid rgba(255,255,255,.08); }
     .pk-row:first-child { border-top: 0; }
     .pk-name { flex: 1; min-width: 0; font-size: .92rem; color: #fff; font-weight: 700; line-height: 1.25; }
@@ -563,17 +551,42 @@
     .pk-total .grand { display: flex; justify-content: space-between; font-size: 1.15rem; font-weight: 800; color: #D9AE55; }
     .pk-total .ln { display: flex; justify-content: space-between; gap: 8px; }
     .pk-loading { color: rgba(255,255,255,.6); font-size: .85rem; }
-    .pk-status { width: 100%; text-align: center; font-size: .88rem; color: #E8C273; font-weight: 700; }
-    .zsheet { position: fixed; inset: 0; z-index: 100; background: rgba(0,0,0,.7); display: flex; align-items: flex-end; justify-content: center; padding: 12px; }
-    .zsheet[hidden] { display: none; }
-    .zbox { width: 100%; max-width: 440px; max-height: 92vh; overflow-y: auto; background: #1d130d; border: 1.5px solid #6D1ED4; border-radius: 20px; padding: 20px 18px; color: #fff; }
-    .zbox h3 { font-size: 1.25rem; font-weight: 800; margin-bottom: 4px; color: #c9a8ff; }
-    .zbox ol { padding-left: 20px; margin: 12px 0; line-height: 1.5; font-size: .95rem; }
-    .zbox li { margin-bottom: 6px; }
-    .zsmall { font-size: .8rem; color: rgba(255,255,255,.65); }
-    .zcopy { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 10px; }
-    .zcopy button, .zcopy a { padding: 12px 6px; border-radius: 12px; border: 1.5px solid #6D1ED4; background: transparent; color: #fff; font: 800 .9rem/1.2 system-ui, sans-serif; text-align: center; cursor: pointer; }
-    .zcopy button:first-child, .zcopy a { background: #6D1ED4; }
+    .pk-status { width: 100%; margin-top: 10px; text-align: center; font-size: .9rem; color: #ffb4a8; font-weight: 700; }
+    .fld { display: block; margin-bottom: 10px; min-width: 0; }
+    .fld > span { display: block; font-size: .8rem; font-weight: 700; color: rgba(255,255,255,.75); margin-bottom: 4px; }
+    .fld input:not([type=radio]) { width: 100%; box-sizing: border-box; font: 600 16px/1.2 system-ui, sans-serif; padding: 11px 12px; border-radius: 10px; border: 1.5px solid rgba(255,255,255,.2); background: #fff; color: #140c08; }
+    .fld input.bad { border-color: #ff6b57; background: #fff1ef; }
+    .f2 { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .f3 { display: grid; grid-template-columns: 1.6fr .8fr 1fr; gap: 8px; }
+    .methods { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+    .mth { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 12px 4px; border-radius: 14px; border: 2px solid rgba(255,255,255,.18); background: rgba(255,255,255,.05); color: #fff; font: 800 .9rem/1.2 system-ui, sans-serif; cursor: pointer; text-align: center; }
+    .mth small { font-size: .64rem; font-weight: 600; opacity: .75; }
+    .mth svg { width: 24px; height: 24px; fill: currentColor; }
+    .mth[data-m=square][aria-checked=true] { border-color: #fff; background: #fff; color: #140c08; }
+    .mth[data-m=cash][aria-checked=true] { border-color: #00D64F; background: #00D64F; }
+    .mth[data-m=zelle][aria-checked=true] { border-color: #6D1ED4; background: #6D1ED4; }
+    .mpanel { margin-top: 12px; display: flex; flex-direction: column; gap: 10px; }
+    .mpanel[hidden], #afterText[hidden], #addrBox[hidden] { display: none; }
+    #afterText { display: flex; flex-direction: column; gap: 10px; }
+    .mp-info { font-size: .86rem; line-height: 1.45; color: rgba(255,255,255,.85); }
+    .mp-small { font-size: .8rem; color: rgba(255,255,255,.65); }
+    .ship-opts { display: flex; flex-direction: column; gap: 6px; }
+    .opt { display: flex; align-items: center; gap: 8px; padding: 11px 12px; border-radius: 12px; border: 1.5px solid rgba(255,255,255,.18); color: #fff; font-size: .9rem; font-weight: 700; cursor: pointer; }
+    .opt small { color: #D9AE55; font-weight: 700; }
+    .opt input { width: 18px; height: 18px; accent-color: #D9AE55; flex-shrink: 0; }
+    .ship-opts.bad .opt { border-color: #ff6b57; }
+    .btn-square { background: #fff; color: #140c08; border: none; font-family: inherit; text-align: left; }
+    .btn-square .btn-sub { color: #5a463a; }
+    .btn-square:disabled { opacity: .7; }
+    .btn-cashapp { background: #00D64F; color: #fff; }
+    .btn-square .ico, .btn-cashapp .ico { fill: currentColor; }
+    .note-box { border: 2px dashed #D9AE55; border-radius: 14px; padding: 12px; background: rgba(217,174,85,.1); }
+    .note-box span { display: block; font-size: .8rem; font-weight: 800; color: #D9AE55; margin-bottom: 6px; }
+    .note-box strong { display: block; font-size: 1rem; color: #fff; line-height: 1.4; user-select: all; -webkit-user-select: all; }
+    .zelle-steps { border: 2px solid #6D1ED4; border-radius: 14px; padding: 12px 14px; color: #fff; }
+    .zelle-steps b:first-child { color: #c9a8ff; font-size: 1.02rem; }
+    .zelle-steps ol { padding-left: 20px; margin-top: 6px; line-height: 1.5; font-size: .9rem; }
+    @media (max-width: 350px) { .f3 { grid-template-columns: 1fr 1fr; } .f3 .fld:first-child { grid-column: 1 / -1; } }
   </style>
 
 <style id="cue-css">
@@ -685,7 +698,7 @@
           <li><b>Pay</b> with Square, Cash App or Zelle</li>
           <li><b>We ship it</b> to your door</li>
         </ul>
-        <p class="card-note">Rather pay with Cash App or Zelle? <a class="inline-link" href="#pay">Order &amp; Pay</a> below and we write the note for you. All sales are final.</p>
+        <p class="card-note">Rather pay with Cash App or Zelle? <a class="inline-link" href="#pay">Order &amp; Pay</a> below: text us your order, then pay. All sales are final.</p>
       </article>
       <article class="slide" aria-label="5 of 5">
         <div class="slide-count">5 / 5</div>
@@ -705,62 +718,81 @@
 
   <div class="section-label" id="pay">Order &amp; Pay</div>
   <div class="links">
-    <div class="picker" id="picker">
-      <div class="pk-head"><b>1. Pick your chocolate</b><span>Deals &amp; shipping added for you</span></div>
+    <div class="step-box" id="picker">
+      <div class="pk-head"><b>1. Pick your chocolate</b><span>Deals &amp; shipping are added for you</span></div>
       <div id="pkRows"><p class="pk-loading">Loading menu&hellip;</p></div>
       <div class="pk-total" id="pkTotal" hidden></div>
     </div>
-    <div class="pk-head pk-head2"><b>2. Choose how to pay</b><span id="pkHint">Pick your chocolate first, or tap a button anyway</span></div>
-    <button type="button" class="btn btn-square" id="paySquare">
-      <span class="btn-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zm1 3v12h12V6H6zm3 3h6v6H9V9z"/></svg></span>
-      <span class="btn-text"><span class="btn-label">Pay with Square</span><span class="btn-sub" id="sqSub">Card, Apple Pay, Google Pay or Cash App Pay &middot; secure</span></span>
-      <span class="btn-arrow">›</span>
-    </button>
-    <a href="https://cash.app/$HamoushiLushi" class="btn btn-cashapp" id="payCash">
-      <span class="btn-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.6 6.3c1.3.4 2.3 1.1 2.9 1.8l-1.6 1.6c-.6-.6-1.6-1.2-2.8-1.4-1.4-.2-2.6.2-2.6 1.1 0 .8.9 1.1 2.5 1.5 2.3.5 4.3 1.3 4.3 3.7 0 1.9-1.4 3.2-3.5 3.6l-.4 1.8h-2.6l.4-1.8c-1.5-.3-2.8-1-3.7-2l1.6-1.7c.9.9 2.2 1.5 3.5 1.5 1.4 0 2.3-.5 2.3-1.3s-.8-1.1-2.6-1.5c-2.1-.5-4.1-1.2-4.1-3.6 0-1.7 1.3-3 3.3-3.4l.4-1.7h2.6l-.4 1.7z"/></svg></span>
-      <span class="btn-text"><span class="btn-label">Pay with Cash App</span><span class="btn-sub" id="cashSub">$HamoushiLushi &middot; opens Cash App</span></span>
-      <span class="btn-arrow">›</span>
-    </a>
-    <button type="button" class="btn btn-zelle" id="payZelle">
-      <span class="btn-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v3.2L10.6 17H18v3H6v-3.2L13.4 7H6z"/></svg></span>
-      <span class="btn-text"><span class="btn-label">Pay with Zelle</span><span class="btn-sub">Mohamad Fadawi &middot; (424) 362-9312</span></span>
-      <span class="btn-arrow">›</span>
-    </button>
-    <a href="sms:+14243629312?&amp;body=Hi%20Sahara%20Bites!%20I%27d%20like%20to%20order%3A%20" class="btn btn-call" id="payText">
-      <span class="btn-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H8l-5 4V5a2 2 0 0 1 1-2z"/></svg></span>
-      <span class="btn-text"><span class="btn-label">Text My Order First</span><span class="btn-sub">We reply, then you pay any way you like</span></span>
-      <span class="btn-arrow">›</span>
-    </a>
-    <p class="pk-status" id="pkStatus" role="status" hidden></p>
-    <div class="pay-note">
-      <h4>Paying with Cash App or Zelle? Add a note.</h4>
-      <p>Write what you bought: <b>flavor, size, how many &amp; price</b> (plus shipping: $6 for 1&ndash;3 items, $10 for 4+). If you pick your chocolate above, we copy the note for you. Just paste it.</p>
-      <span class="example">Example: 2 Pistachio 200g = $20 + $6 ship = $26</span>
-      <p style="margin-top:10px">Then <a class="inline-link" href="sms:+14243629312?&amp;body=Hi%20Sahara%20Bites!%20I%20just%20paid.%20My%20name%3A%20%0AShip%20to%3A%20">text us</a> your name &amp; shipping address. With Square, no note or text needed. All sales are final.</p>
-    </div>
-  </div>
 
-  <div class="zsheet" id="zSheet" hidden>
-    <div class="zbox" role="dialog" aria-modal="true" aria-labelledby="zTitle">
-      <h3 id="zTitle">Pay with Zelle</h3>
-      <p class="zsmall">Zelle is inside your bank&rsquo;s app (Chase, Bank of America, Wells Fargo&hellip;).</p>
-      <ol>
-        <li>Open your <b>bank app</b> &rarr; <b>Zelle</b> &rarr; <b>Send</b></li>
-        <li>Send to <b>(424) 362-9312</b><br><span class="zsmall">Name shows as <b>Mohamad Fadawi</b></span></li>
-        <li>Amount: <b id="zAmt">your total</b></li>
-        <li>In the memo, <b>paste the note</b> (what you bought)</li>
-        <li><b>Text us</b> your name &amp; shipping address</li>
-      </ol>
-      <div class="zcopy">
-        <button type="button" data-copy="4243629312">Copy number</button>
-        <button type="button" id="zCopyNote">Copy note</button>
-      </div>
-      <p class="zsmall" id="zMsg" aria-live="polite"></p>
-      <div class="zcopy">
-        <a id="zText" href="sms:+14243629312">Text us</a>
-        <button type="button" id="zClose">Done</button>
-      </div>
+    <div class="step-box" id="infoBox">
+      <div class="pk-head"><b>2. Your details</b><span>Required, so we know who you are and can reach you</span></div>
+      <div class="f2"><label class="fld"><span>First name *</span><input id="cFirst" autocomplete="given-name" required></label>
+      <label class="fld"><span>Last name *</span><input id="cLast" autocomplete="family-name" required></label></div>
+      <label class="fld"><span>Phone *</span><input id="cPhone" type="tel" inputmode="tel" autocomplete="tel" placeholder="(310) 555-1234" required></label>
+      <label class="fld"><span>Email *</span><input id="cEmail" type="email" autocomplete="email" placeholder="you@email.com" required></label>
     </div>
+
+    <div class="step-box">
+      <div class="pk-head"><b>3. How do you want to pay?</b><span>Pick one</span></div>
+      <div class="methods" role="radiogroup" aria-label="Payment method">
+        <button type="button" class="mth" role="radio" aria-checked="false" data-m="square"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zm1 3v12h12V6H6zm3 3h6v6H9V9z"/></svg>Square<small>Card, Apple Pay, Google Pay &middot; easiest</small></button>
+        <button type="button" class="mth" role="radio" aria-checked="false" data-m="cash"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.6 6.3c1.3.4 2.3 1.1 2.9 1.8l-1.6 1.6c-.6-.6-1.6-1.2-2.8-1.4-1.4-.2-2.6.2-2.6 1.1 0 .8.9 1.1 2.5 1.5 2.3.5 4.3 1.3 4.3 3.7 0 1.9-1.4 3.2-3.5 3.6l-.4 1.8h-2.6l.4-1.8c-1.5-.3-2.8-1-3.7-2l1.6-1.7c.9.9 2.2 1.5 3.5 1.5 1.4 0 2.3-.5 2.3-1.3s-.8-1.1-2.6-1.5c-2.1-.5-4.1-1.2-4.1-3.6 0-1.7 1.3-3 3.3-3.4l.4-1.7h2.6l-.4 1.7z"/></svg>Cash App<small>$HamoushiLushi</small></button>
+        <button type="button" class="mth" role="radio" aria-checked="false" data-m="zelle"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v3.2L10.6 17H18v3H6v-3.2L13.4 7H6z"/></svg>Zelle<small>(424) 362-9312</small></button>
+      </div>
+
+      <div class="mpanel" id="panelSquare" hidden>
+        <p class="mp-info">You pay on Square&rsquo;s secure page. Square asks for your <b>shipping address</b>. No text needed; we get your order automatically.</p>
+        <button type="button" class="btn btn-square" id="paySquare">
+          <span class="btn-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zm1 3v12h12V6H6zm3 3h6v6H9V9z"/></svg></span>
+          <span class="btn-text"><span class="btn-label" id="sqLabel">Pay with Square</span><span class="btn-sub">Opens Square&rsquo;s secure payment page</span></span>
+          <span class="btn-arrow">›</span>
+        </button>
+      </div>
+
+      <div class="mpanel" id="panelDirect" hidden>
+        <p class="mp-info"><b>Cash App &amp; Zelle orders have 2 required steps:</b> text us your order first, then pay and write the note.</p>
+        <div class="fld"><span>Shipping *</span>
+          <div class="ship-opts" role="radiogroup" aria-label="Shipping">
+            <label class="opt"><input type="radio" name="ship" value="ship"> Ship it to me <small id="shipFee"></small></label>
+            <label class="opt"><input type="radio" name="ship" value="event"> No shipping: I&rsquo;m buying at your event</label>
+          </div>
+        </div>
+        <div id="addrBox" hidden>
+          <label class="fld"><span>Street address *</span><input id="aStreet" autocomplete="street-address"></label>
+          <div class="f3"><label class="fld"><span>City *</span><input id="aCity" autocomplete="address-level2"></label>
+          <label class="fld"><span>State *</span><input id="aState" autocomplete="address-level1" maxlength="2" placeholder="CA"></label>
+          <label class="fld"><span>ZIP *</span><input id="aZip" autocomplete="postal-code" inputmode="numeric" maxlength="10"></label></div>
+        </div>
+        <a href="#" class="btn btn-call" id="sendText">
+          <span class="btn-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H8l-5 4V5a2 2 0 0 1 1-2z"/></svg></span>
+          <span class="btn-text"><span class="btn-label">Step A: Text Us Your Order</span><span class="btn-sub">Required &middot; your order is written for you, just hit send</span></span>
+          <span class="btn-arrow">›</span>
+        </a>
+        <div id="afterText" hidden>
+          <div class="note-box">
+            <span>Step B: write this in the payment note (required)</span>
+            <strong id="noteText"></strong>
+          </div>
+          <a href="https://cash.app/$HamoushiLushi" class="btn btn-cashapp" id="payCash" hidden>
+            <span class="btn-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.6 6.3c1.3.4 2.3 1.1 2.9 1.8l-1.6 1.6c-.6-.6-1.6-1.2-2.8-1.4-1.4-.2-2.6.2-2.6 1.1 0 .8.9 1.1 2.5 1.5 2.3.5 4.3 1.3 4.3 3.7 0 1.9-1.4 3.2-3.5 3.6l-.4 1.8h-2.6l.4-1.8c-1.5-.3-2.8-1-3.7-2l1.6-1.7c.9.9 2.2 1.5 3.5 1.5 1.4 0 2.3-.5 2.3-1.3s-.8-1.1-2.6-1.5c-2.1-.5-4.1-1.2-4.1-3.6 0-1.7 1.3-3 3.3-3.4l.4-1.7h2.6l-.4 1.7z"/></svg></span>
+            <span class="btn-text"><span class="btn-label" id="cashLabel">Pay with Cash App</span><span class="btn-sub">Opens Cash App to $HamoushiLushi with your total</span></span>
+            <span class="btn-arrow">›</span>
+          </a>
+          <div class="zelle-steps" id="zelleSteps" hidden>
+            <b>Pay with Zelle</b>
+            <ol>
+              <li>Open your <b>bank&rsquo;s app</b> (Zelle is inside it) &rarr; <b>Zelle</b> &rarr; <b>Send</b></li>
+              <li>Send to <b>(424) 362-9312</b>. The name shows as <b>Mohamad Fadawi</b></li>
+              <li>Amount: <b id="zAmt"></b></li>
+              <li>In the memo, write the note above</li>
+            </ol>
+          </div>
+          <p class="mp-small">Didn&rsquo;t send the text? <a class="inline-link" href="#" id="resend">Send it again</a></p>
+        </div>
+      </div>
+      <p class="pk-status" id="pkStatus" role="alert" hidden></p>
+    </div>
+    <p class="mp-small" style="text-align:center">All sales are final. Questions? <a class="inline-link" href="sms:+14243629312">Text us</a> (text only).</p>
   </div>
 
   <div class="section-label">Support Us</div>
@@ -786,7 +818,7 @@
     </a>
     <div class="soc-row">
       <a href="https://www.instagram.com/premiumdubaichocolate/" target="_blank" rel="noopener" class="soc-tile soc-ig"><svg class="icon-svg" viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg><span>Instagram</span><small>@premiumdubaichocolate</small></a>
-      <a href="https://cash.app/$HamoushiLushi" target="_blank" rel="noopener" class="soc-tile soc-cash"><svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.6 6.3c1.3.4 2.3 1.1 2.9 1.8l-1.6 1.6c-.6-.6-1.6-1.2-2.8-1.4-1.4-.2-2.6.2-2.6 1.1 0 .8.9 1.1 2.5 1.5 2.3.5 4.3 1.3 4.3 3.7 0 1.9-1.4 3.2-3.5 3.6l-.4 1.8h-2.6l.4-1.8c-1.5-.3-2.8-1-3.7-2l1.6-1.7c.9.9 2.2 1.5 3.5 1.5 1.4 0 2.3-.5 2.3-1.3s-.8-1.1-2.6-1.5c-2.1-.5-4.1-1.2-4.1-3.6 0-1.7 1.3-3 3.3-3.4l.4-1.7h2.6l-.4 1.7z" fill="#fff"/></svg><span>Cash App</span><small>$HamoushiLushi</small></a>
+      <a href="#pay" class="soc-tile soc-cash"><svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.6 6.3c1.3.4 2.3 1.1 2.9 1.8l-1.6 1.6c-.6-.6-1.6-1.2-2.8-1.4-1.4-.2-2.6.2-2.6 1.1 0 .8.9 1.1 2.5 1.5 2.3.5 4.3 1.3 4.3 3.7 0 1.9-1.4 3.2-3.5 3.6l-.4 1.8h-2.6l.4-1.8c-1.5-.3-2.8-1-3.7-2l1.6-1.7c.9.9 2.2 1.5 3.5 1.5 1.4 0 2.3-.5 2.3-1.3s-.8-1.1-2.6-1.5c-2.1-.5-4.1-1.2-4.1-3.6 0-1.7 1.3-3 3.3-3.4l.4-1.7h2.6l-.4 1.7z" fill="#fff"/></svg><span>Cash App</span><small>$HamoushiLushi</small></a>
       <a href="mailto:info.dubaichoco@gmail.com" class="soc-tile soc-mail"><svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1 2.3V17h16V7.3l-8 5.2-8-5.2zM5.6 7l6.4 4.2L18.4 7H5.6z"/></svg><span>Email</span><small>info.dubaichoco</small></a>
     </div>
     <a href="../" class="btn btn-web">
@@ -934,79 +966,119 @@
 </script>
 <script type="module">
   import { CATALOG } from "../shop/catalog.mjs";
-  import { priceCart, money } from "../shop/pricing.mjs";
+  import { priceCart, money, shippingFor } from "../shop/pricing.mjs";
+  import { cleanCustomer } from "../shop/customer.mjs";
   const PHONE = "+14243629312", TAG = "$HamoushiLushi";
-  const qty = {};
+  const $ = id => document.getElementById(id);
+  const qty = {}; let method = "", texted = false;
   const products = CATALOG.products.filter(p => p.collection === "dubai-chocolate");
   const short = p => p.name.replace(" Dubai Chocolate", "") + " " + (p.size.match(/\d+g/) || [p.size])[0];
-  const $ = id => document.getElementById(id);
-  const rows = $("pkRows");
-  rows.innerHTML = products.map(p => `<div class="pk-row"><div class="pk-name">${short(p)}<small>${money(p.price)} each</small></div>
+  const CK = "sahara-bites-customer";
+  try { const c = JSON.parse(localStorage.getItem(CK) || "{}"); $("cFirst").value = c.first || ""; $("cLast").value = c.last || ""; $("cPhone").value = c.phone || ""; $("cEmail").value = c.email || ""; } catch {}
+  $("pkRows").innerHTML = products.map(p => `<div class="pk-row"><div class="pk-name">${short(p)}<small>${money(p.price)} each</small></div>
     <div class="pk-step"><button type="button" data-id="${p.id}" data-d="-1" aria-label="Remove one ${short(p)}">&minus;</button><output id="q-${p.id}">0</output><button type="button" class="plus" data-id="${p.id}" data-d="1" aria-label="Add one ${short(p)}">+</button></div></div>`).join("");
-  rows.addEventListener("click", e => {
+  $("pkRows").addEventListener("click", e => {
     const b = e.target.closest("button[data-id]"); if (!b) return;
     const id = b.dataset.id; qty[id] = Math.max(0, Math.min(50, (qty[id] || 0) + Number(b.dataset.d)));
-    $("q-" + id).textContent = qty[id]; render();
+    $("q-" + id).textContent = qty[id]; changed();
   });
   const items = () => Object.entries(qty).filter(([, q]) => q > 0).map(([id, q]) => ({ id, qty: q }));
-  const cart = () => priceCart(CATALOG, items());
-  function note(c) {
-    const list = c.lines.map(l => l.qty + " " + short(products.find(p => p.id === l.id))).join(", ");
-    return "Sahara Bites: " + list + " = " + money(c.total) + " + " + money(c.shipping) + " ship = " + money(c.grandTotal);
+  const shipChoice = () => (document.querySelector('input[name=ship]:checked') || {}).value || "";
+  // Cash App / Zelle at an event: no shipping. Everything else ships.
+  function totals() {
+    const c = priceCart(CATALOG, items());
+    const noShip = method !== "square" && shipChoice() === "event";
+    const shipping = noShip ? 0 : c.shipping;
+    return { ...c, shipping, grandTotal: c.total + shipping };
   }
+  const list = c => c.lines.map(l => l.qty + " " + short(products.find(p => p.id === l.id))).join(", ");
+  function customer() {
+    const raw = { first: $("cFirst").value, last: $("cLast").value, phone: $("cPhone").value, email: $("cEmail").value };
+    try { localStorage.setItem(CK, JSON.stringify(raw)); } catch {}
+    return cleanCustomer(raw);
+  }
+  function address() {
+    const v = { street: $("aStreet").value.trim(), city: $("aCity").value.trim(), state: $("aState").value.trim().toUpperCase(), zip: $("aZip").value.trim() };
+    const bad = []; if (!v.street) bad.push("aStreet"); if (!v.city) bad.push("aCity"); if (!/^[A-Z]{2}$/.test(v.state)) bad.push("aState"); if (!/^\d{5}(-\d{4})?$/.test(v.zip)) bad.push("aZip");
+    return { v, bad };
+  }
+  const status = m => { const s = $("pkStatus"); s.textContent = m || ""; s.hidden = !m; };
   function render() {
-    const c = cart(), t = $("pkTotal");
-    if (!c.count) { t.hidden = true; $("pkHint").textContent = "Pick your chocolate first, or tap a button anyway";
-      $("sqSub").innerHTML = "Card, Apple Pay, Google Pay or Cash App Pay &middot; secure"; $("cashSub").textContent = TAG + " · opens Cash App";
-      $("payCash").href = "https://cash.app/" + TAG; $("payText").href = "sms:" + PHONE + "?&body=" + encodeURIComponent("Hi Sahara Bites! I'd like to order: "); return; }
+    const c = totals(), t = $("pkTotal");
+    const full = priceCart(CATALOG, items());
+    $("shipFee").textContent = full.count ? "(+" + money(full.shipping) + ")" : "($6 for 1–3 items, $10 for 4+)";
+    if (!c.count) { t.hidden = true; $("sqLabel").textContent = "Pay with Square"; return; }
     t.hidden = false;
     t.innerHTML = `<div class="ln"><span>${c.count} item${c.count > 1 ? "s" : ""}</span><span>${money(c.subtotal)}</span></div>` +
       c.discounts.map(d => `<div class="ln"><span>${d.name}</span><span>&minus;${money(d.amount)}</span></div>`).join("") +
-      `<div class="ln"><span>Shipping</span><span>${money(c.shipping)}</span></div><div class="grand"><span>Total</span><span>${money(c.grandTotal)}</span></div>`;
+      `<div class="ln"><span>Shipping</span><span>${c.shipping ? money(c.shipping) : (method && method !== "square" && shipChoice() === "event" ? "None (event)" : money(c.shipping))}</span></div><div class="grand"><span>Total</span><span>${money(c.grandTotal)}</span></div>`;
+    $("sqLabel").textContent = "Pay " + money(c.grandTotal) + " with Square";
     const amt = money(c.grandTotal);
-    $("pkHint").textContent = "Your total is " + amt;
-    $("sqSub").textContent = "Pay " + amt + " now · card, Apple Pay, Google Pay or Cash App Pay";
-    $("cashSub").textContent = "Pay " + amt + " to " + TAG + " · note copied for you";
+    $("cashLabel").textContent = "Step B: Pay " + amt + " with Cash App";
     $("payCash").href = "https://cash.app/" + TAG + "/" + (c.grandTotal / 100).toFixed(2).replace(/\.00$/, "");
-    $("payText").href = "sms:" + PHONE + "?&body=" + encodeURIComponent("Hi Sahara Bites! I'd like to order: " + note(c).replace("Sahara Bites: ", "") + ". My name: \nShip to: ");
+    $("zAmt").textContent = amt;
+    const who = customer().value;
+    $("noteText").textContent = "Sahara Bites order - " + (who.first + " " + who.last).trim() + " - " + list(c);
   }
-  const status = m => { const s = $("pkStatus"); s.textContent = m; s.hidden = !m; };
-  async function copy(text) { try { await navigator.clipboard.writeText(text); return true; } catch { return false; } }
-
+  // Any change to the order or details means the text must be sent again.
+  function changed() { if (texted) { texted = false; $("afterText").hidden = true; } render(); }
+  ["cFirst","cLast","cPhone","cEmail","aStreet","aCity","aState","aZip"].forEach(id => $(id).addEventListener("input", () => { $(id).classList.remove("bad"); changed(); }));
+  document.querySelectorAll("input[name=ship]").forEach(r => r.addEventListener("change", () => {
+    document.querySelector(".ship-opts").classList.remove("bad");
+    $("addrBox").hidden = shipChoice() !== "ship"; changed();
+  }));
+  document.querySelectorAll(".mth").forEach(b => b.addEventListener("click", () => {
+    method = b.dataset.m;
+    document.querySelectorAll(".mth").forEach(x => x.setAttribute("aria-checked", String(x === b)));
+    $("panelSquare").hidden = method !== "square"; $("panelDirect").hidden = method === "square";
+    $("payCash").hidden = method !== "cash"; $("zelleSteps").hidden = method !== "zelle";
+    status(""); changed();
+  }));
+  // Checks the required things. Returns a message, or "" when all good.
+  function check(needShip) {
+    const miss = [];
+    if (!items().length) miss.push("pick at least 1 chocolate");
+    const p = customer(), map = { "first name": "cFirst", "last name": "cLast", "phone number (10 digits)": "cPhone", "email": "cEmail" };
+    p.errors.forEach(e => { $(map[e]).classList.add("bad"); miss.push(e); });
+    if (needShip) {
+      if (!shipChoice()) { document.querySelector(".ship-opts").classList.add("bad"); miss.push("shipping choice"); }
+      else if (shipChoice() === "ship") { const a = address(); a.bad.forEach(id => $(id).classList.add("bad")); if (a.bad.length) miss.push("full shipping address"); }
+    }
+    if (!miss.length) return "";
+    return "Please fill in: " + miss.join(", ") + ".";
+  }
   $("paySquare").addEventListener("click", async () => {
-    const it = items();
-    if (!it.length) { status("Opening our shop. Pick your chocolate and check out with Square."); location.href = "../dubai-chocolate/"; return; }
-    const btn = $("paySquare"), lab = btn.querySelector(".btn-label"); btn.disabled = true; lab.textContent = "Opening Square checkout…"; status("");
+    const m = check(false); if (m) { status(m); return; }
+    status(""); const btn = $("paySquare"); btn.disabled = true; $("sqLabel").textContent = "Opening Square…";
     try {
-      const r = await fetch("../api/checkout", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ items: it }) });
+      const r = await fetch("../api/checkout", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ items: items(), customer: customer().value }) });
       const d = await r.json().catch(() => ({}));
       if (r.ok && d.url) { location.href = d.url; return; }
-      status(d.error || "Square checkout is busy. Please try again, or text us.");
+      status(d.error || "Square is busy. Please try again, or text us.");
     } catch { status("We couldn't reach Square. Check your internet and try again."); }
-    btn.disabled = false; lab.textContent = "Pay with Square";
+    btn.disabled = false; render();
   });
-  $("payCash").addEventListener("click", async e => {
-    const c = cart(); if (!c.count) return;
-    e.preventDefault(); const href = $("payCash").href;
-    const ok = await copy(note(c));
-    status(ok ? "Note copied. In Cash App, paste it in the “For” box." : "In Cash App, write what you bought in the “For” box.");
-    setTimeout(() => { location.href = href; }, 600);
-  });
-  const sheet = $("zSheet");
-  $("payZelle").addEventListener("click", async () => {
-    const c = cart();
-    $("zAmt").textContent = c.count ? money(c.grandTotal) : "your total (price + shipping)";
-    $("zCopyNote").hidden = !c.count; $("zMsg").textContent = "";
-    $("zText").href = $("payText").href.replace("I'd%20like%20to%20order%3A%20", "I%20paid%20with%20Zelle%20for%3A%20");
-    if (c.count) { const ok = await copy(note(c)); $("zMsg").textContent = ok ? "The note is copied. Just paste it in the memo." : ""; }
-    sheet.hidden = false;
-  });
-  sheet.addEventListener("click", async e => {
-    if (e.target === sheet || e.target.id === "zClose") { sheet.hidden = true; return; }
-    if (e.target.dataset.copy) { $("zMsg").textContent = (await copy("4243629312")) ? "Number copied: (424) 362-9312" : "Number: (424) 362-9312"; }
-    if (e.target.id === "zCopyNote") { $("zMsg").textContent = (await copy(note(cart()))) ? "Note copied. Paste it in the Zelle memo." : note(cart()); }
-  });
-  document.addEventListener("keydown", e => { if (e.key === "Escape") sheet.hidden = true; });
+  function smsBody() {
+    const c = totals(), p = customer().value, a = address().v;
+    const lines = c.lines.map(l => "- " + l.qty + " x " + short(products.find(x => x.id === l.id)));
+    return ["Hi Sahara Bites! New order:", ...lines,
+      "Total: " + money(c.grandTotal) + (c.shipping ? " (includes " + money(c.shipping) + " shipping)" : " (no shipping, buying at your event)"),
+      "Paying with: " + (method === "cash" ? "Cash App" : "Zelle"),
+      "Name: " + p.first + " " + p.last, "Phone: " + p.phone, "Email: " + p.email,
+      shipChoice() === "ship" ? "Ship to: " + a.street + ", " + a.city + ", " + a.state + " " + a.zip : "Shipping: none, I'm at your event"].join("\n");
+  }
+  function sendText(e) {
+    e.preventDefault();
+    const m = check(true); if (m) { status(m); return; }
+    status("");
+    texted = true; render(); $("afterText").hidden = false;
+    location.href = "sms:" + PHONE + "?&body=" + encodeURIComponent(smsBody());
+  }
+  $("sendText").addEventListener("click", sendText);
+  $("resend").addEventListener("click", sendText);
+  $("payCash").addEventListener("click", e => { if (!texted) { e.preventDefault(); status("Please do Step A first: text us your order."); } });
+  window.__sbOrderText = smsBody; // for testing
+  render();
 </script>
 </body>
 </html>
