@@ -68,8 +68,10 @@ Own folder: only Sahara Bites. See `../HOW-TO-WORK-WITH-ME.md` for general rules
 
 - **Cash App now goes through Square's "Cash App Pay"** at checkout (tested: it appears on the real Square checkout, under Payment card). Square saves the order, name, phone, email and address automatically, so no note is needed and it can't be skipped. Links page "Pay with Cash App" → shop; card Cash App lines → shop. $HamoushiLushi is shown only for paying at events.
 - **Zelle:** text order first (name as on their bank + address if shipping) → owner replies with total → customer sends with Zelle and writes the order in the memo. Zelle always shows the sender's real bank name, so payments can be matched.
-- A Zelle tap-to-pay link can only come from the owner's bank app (Zelle → "My QR code" → Share/Copy link). Not added yet; waiting for that link from the owner.
+- **Zelle button added (Dec 3, 2026):** "Pay with Zelle" opens Zelle's official QR-code page (enroll.zellepay.com/qr-codes?data=… with name MOHAMAD FADAWI, phone 4243629312). Customer picks their bank and is sent to it with the payment details (tested: Chase → chase.com/personal/zelle/receive with the data). Number and name also shown as text.
 - **Old unused Cloudflare key (cfat_…, "bold-math-7a41") deleted Dec 3, 2026** (verified: Cloudflare says it's invalid now).
 - Square key: only replaceable by the owner in the Square Developer Console (no API). It is not in GitHub or anywhere public.
 - Found: Square business name is saved as "Sarah bites" (shows at the top of Square checkout). Fixing it was blocked pending the owner's OK.
 - Test environment now allows checkout.square.site and cdn3.editmysite.com to check the real Square checkout page.
+- **Full Square test (Dec 3, 2026):** links page → Order & Pay Online → shop → cart (name, phone, email required) → Square checkout loads fully (no blank page): 4 bars = $50 ($8 deal discount + $10 shipping), contact pre-filled, shipping address required (Pay button stays off without it), Payment card + Cash App Pay + Bank (ACH) shown. Apple/Google Pay appear only on phones set up for them.
+- Earlier "white page" in testing was only this workspace blocking Square's files; real customers were never affected.
