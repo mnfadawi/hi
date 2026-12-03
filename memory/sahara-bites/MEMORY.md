@@ -57,3 +57,9 @@ Own folder: only Sahara Bites. See `../HOW-TO-WORK-WITH-ME.md` for general rules
 - Website/Square: first name, last name, phone, email REQUIRED (cart form + the secure checkout refuses orders without them; `shop/customer.mjs`). Saved on the Square order (payment note + metadata). If Square refuses a pre-filled phone/email, checkout retries without pre-filling.
 - Cash App ($HamoushiLushi) / Zelle ((424) 362-9312, Mohamad Fadawi): customer must text the order first; owner replies with the total (add shipping only if shipping); customer pays with name + order in the note. Cash App and Zelle can't technically force a note.
 - At events: people pay at the table (cash, card, Zelle, Cash App).
+
+## Owner's process for text / Cash App / Zelle orders (Dec 3, 2026)
+
+- Customer texts the order (flavors, sizes, how many, name, and address if shipping) to 424-362-9312. Non-website orders must send the address by text to that number.
+- Owner checks it and texts back the correct total. If the customer got shipping wrong (e.g. 4 items = $10, not $6) or paid too little, the owner asks for the difference. If the note or order is unclear, the owner texts to ask what they wanted and where to ship.
+- The links page "Text Us" buttons start the text with "I'd like to order:", "My name:" and "Ship to (if shipping):".
