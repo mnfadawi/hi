@@ -120,6 +120,13 @@ Modeled on what works on @om.aarr1 (14–39K-view hits), made better with real r
 - Title: "<Device> <Repair> | Phone ElectriK Torrance".
 - Shorts get their own title and description; link the Short to the full video with "Related video".
 
+## YouTube cover (thumbnail) style: owner approved Dec 2026
+- Example: `out/46-iphone17pro-cover-new.jpg`.
+- Photo: the sharpest real repair moment, the phone opened mid-repair with hands and tool, filling the frame.
+- Left: dark panel, logo top-left, "<DEVICE>" white, orange line, "<REPAIR>" in big orange words, then "FULL REPAIR · TORRANCE, CA".
+- Few words, text shadow, bottom-right kept clear (YouTube's length stamp), blur any customer paper or info.
+- Owner did NOT like: before/after cards, the Apple-logo shot, light backgrounds, busy layouts.
+
 ## Every caption
 - First line starts with **📍Torrance** (added automatically if the hook doesn't name it), then the hook or a question.
 - Instagram/TikTok: exactly 5 hashtags: 2 about the topic + #torrance #southbay #phonerepair.
