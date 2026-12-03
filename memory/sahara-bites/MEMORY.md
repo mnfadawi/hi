@@ -50,3 +50,12 @@ Own folder: only Sahara Bites. See `../HOW-TO-WORK-WITH-ME.md` for general rules
 - Links page has a **How to Pay** section (`/links/#pay`): Pay with Square (the website checkout, which lists the order automatically), Pay with Cash App ($HamoushiLushi), Pay with Zelle (Mohamad Fadawi, (424) 362-9312; tap copies the number).
 - Note box: people paying by Cash App or Zelle must write flavor, size, how many and price plus shipping ($6 for 1–3 items, $10 for 4+) in the payment note, then text their name and address. Example: "2 Pistachio 200g, $20 + $6 shipping = $26".
 - Business card has a Zelle row and the same note; contact file and home page FAQ mention Square, Cash App and Zelle. The owner asked for Zelle to be shown publicly.
+
+## Order & Pay picker (Dec 3, 2026)
+
+- The links page `#pay` section now has a picker: customers tap + / − for each flavor and size, and the page shows the deals, shipping and total (same price rules as the shop).
+- **Pay with Square**: makes a real Square checkout for the exact order (tested: $31 order → Square payment page for $31). If nothing is picked, it opens the shop.
+- **Pay with Cash App**: opens cash.app/$HamoushiLushi/<total> and copies the note (what they bought) for them to paste.
+- **Pay with Zelle**: no website can open Zelle (it lives in bank apps; the Zelle app closed in 2025), so a pop-up gives the steps, the number, the amount and a copied note.
+- **Text My Order First**: opens a text with their order and total already written.
+- The business card's "Order & Pay" and Zelle rows go to this section.
