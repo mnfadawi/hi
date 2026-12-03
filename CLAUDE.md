@@ -16,7 +16,7 @@ Website: phoneelectrik.com (GitHub Pages, deployed from `main`).
 - **Never promise a repair time.** Laptops, Apple Watch, iPad and consoles vary from same day to a week or more: "Timing depends on the device and the part."
 - **Prices:** sometimes given by phone, sometimes the customer must come in. Say "it depends," never promise either.
 - **Comment replies:** short, generic, professional. Neutral emojis only (🙏👍🔧📱): no ❤️🥰😍🌹, no GIFs or stickers.
-- **Research decides, not the owner's guess.** When the owner says "make it short", "plain", "I think…", that is only his idea. Research it first and make it the way the research says, even if that's different. Then explain why, simply.
+- **Research decides, not the owner's guess.** When the owner says "make it short", "plain", "I think…", that is only their idea. Research it first and make it the way the research says, even if that's different. Then explain why, simply.
 - Never share the owner's email or personal details with outside services.
 
 ## Videos (details in tiktok/PLAYBOOK.md)
