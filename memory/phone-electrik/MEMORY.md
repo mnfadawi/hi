@@ -1,0 +1,36 @@
+# Phone ElectriK: memory
+
+Own folder: only Phone ElectriK. See `../HOW-TO-WORK-WITH-ME.md` for general rules.
+
+## Store & links page
+
+- Lives in the `mnfadawi/hi` repo, file `links.html`, deployed by GitHub Pages from `main`. Business card: `card.html`.
+- **Store:** 3025 Artesia Blvd STE 101, Torrance, CA 90504. Mon–Sat 9AM–8PM, Sun 10AM–6PM (open/closed line uses Pacific time and was tested at every changeover). Phone (call or text) (323) 348-6756. Email info@phoneelectrik.com.
+- **Top buttons:** Call Us, Get Directions, Text Us for a Free Quote, Save Our Contact.
+- **6 cards:** Why Choose Us · What We Fix · Devices We Fix · Warranty & Quotes · What We Sell · Hours & Contact.
+- **What We Sell:** accessories (phone cases, screen protectors, chargers & bricks, cables, power banks, Bluetooth speakers, headphones & earbuds, iPad cases, AirPod cases, car chargers & mounts) + refurbished iPhone, Samsung, iPad, MacBook, Apple Watch, Motorola, Nokia. "We sell much more than what's listed here. Text, call or stop by." Also buys devices.
+- **Warranty:** 90 days on parts we replace; 30 days on special-order parts; keep receipt; physical/liquid damage not covered.
+- **NFC keychain link:** https://phoneelectrik.com/links
+
+## Links page purpose & layout
+
+- For the NFC keychain and QR code: people tap/scan and instantly know what we fix, what we sell, warranty, hours, where we are, and can call, get directions, save our contact and share.
+- Layout: header (open/closed now) → Call Us · Get Directions · Text Us for a Free Quote · Save Our Contact → "Tap / Swipe / Scroll" tip → 6 short cards with "Next: …" labels → Google & Yelp reviews, Share → business card, Instagram / TikTok / YouTube, website → "Before you go" (Save Contact · Share · Directions) → QR code.
+- QR code image: `Phone-ElectriK-QR.png` (this folder). Owner saved the links page as a Home Screen app and the QR in a photo album. NFC keychain: write https://phoneelectrik.com/links.
+
+## Where things are
+
+- Website: GitHub `mnfadawi/hi`, branch `main` (GitHub Pages builds phoneelectrik.com on every push to main). Links page = `links.html`, card = `card.html`.
+
+## Phone ElectriK work history (all chats)
+
+| When | Work |
+|---|---|
+| Dec 2026 | Links page upgrade: 6 cards, What We Sell, warranty, Save Contact, quote button, cues (PR #39) |
+| Nov 2026 | Flyer; Switch wording (PR #37); open/closed updates every minute (PR #36) |
+| Sep–Dec 2026 | NFC review chips (Google chip left, Yelp chip right) |
+| Sep 2026 | YouTube outro video for CapCut |
+| Aug 2026 | First links page; review flyer; closure flyer; shop app plan (repair tracking, shop, staff dashboard, unfinished) |
+| Jun 2026 | Instagram & TikTok bios; QR code for location/ratings |
+| May 2026 | Cracked-screen display mockup; AI phone answering research |
+| May–Jul 2026 | Full website built and published (services, policies, contact, reviews, card, links, flyers, TV display) |
