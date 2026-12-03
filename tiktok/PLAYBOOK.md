@@ -75,6 +75,9 @@ Modeled on what works on @om.aarr1 (14–39K-view hits), made better with real r
 - Full address with zip in captions: 3025 Artesia Blvd STE 101, Torrance, CA 90504.
 - Never delete posted videos. Ask before editing; add to videos rather than removing parts.
 - When editing, captions must match every word actually said.
+- **Never promise a repair time.** Laptops, Apple Watch, iPad and consoles can take from the same day to a week or more. Say "timing depends on the device and the part."
+- **Prices:** never promise a price by phone. Say "it depends," and they can call or come in.
+- **Comment replies:** short, generic, professional. Neutral emojis only (🙏👍🔧📱): no ❤️🥰😍🌹, no GIFs or stickers.
 
 ## Every script
 1. **Second 0–2: the problem, no hello.** Hold the broken phone or say the pain ("Your phone dies by lunch?").
@@ -94,6 +97,16 @@ Modeled on what works on @om.aarr1 (14–39K-view hits), made better with real r
 - Tag at top: PHONE ELECTRIK · TORRANCE · WALK-INS WELCOME. Soft music under the voice.
 - Short ending (2 s on TikTok/Shorts). Make two versions: Instagram (longer) and TikTok/Shorts (15–30 s).
 - Whole shot visible, no ugly crops; vertical only.
+
+## Every repair video = 3 videos (Dec 2026)
+1. **TikTok + YouTube Shorts:** the same vertical video on both (15–30 s).
+2. **Instagram:** its own vertical version (~45–60 s).
+3. **YouTube full video:** the whole repair, horizontal 1920x1080 (`repair_edit.py`, plan in `clips/<repair>.json`).
+   - Order: hook (broken phone + quick "after") → **owner's neon intro, first 5 s with its own music**
+     (`assets/outro/ScreenRecording_08-28-2026 16-16-21_1.mov`, `"audio": true, "crop": "2098:1180"`)
+     → title card → steps → subscribe card → **outro `assets/outro/youtube-outro-fixed.mp4`** (shows @PhoneElectrik).
+   - The owner's uploaded `youtube-outro.mp4` is kept but shows the old handle @phoneelectrik8771, so don't use it.
+   - Each video gets a `.txt` in `out/` with the TikTok, Instagram and YouTube captions/titles/descriptions.
 
 ## Every caption
 - First line starts with **📍Torrance** (added automatically if the hook doesn't name it), then the hook or a question.
