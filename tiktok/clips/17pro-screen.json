@@ -20,6 +20,12 @@
      "voice": "Here's how it turned out."
     },
     {
+     "clip": "assets/outro/youtube-outro.mp4",
+     "from": 0.3,
+     "to": 2.6,
+     "note": "logo intro"
+    },
+    {
      "card": true,
      "seconds": 2.6,
      "lines": [
@@ -134,9 +140,16 @@
       ]
      ],
      "voice": "If you like watching phones come back to life, subscribe for more real repairs."
+    },
+    {
+     "clip": "assets/outro/youtube-outro.mp4",
+     "from": 0,
+     "to": 8,
+     "note": "animated outro (replaces the plain end card)"
     }
    ],
-   "music": 0.16
+   "music": 0.16,
+   "end_card": false
   },
   {
    "id": "47-iphone17pro-teaser",

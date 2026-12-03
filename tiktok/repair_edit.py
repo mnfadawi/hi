@@ -167,6 +167,19 @@ def card_piece(png, seconds, say, tmp, idx):
     return out
 
 
+def clip_piece(item, W, H, tmp, idx):
+    """A ready-made clip (e.g. the logo intro or the animated outro), scaled to the video and given a
+    silent audio track so it joins cleanly; the music bed plays under it."""
+    out = os.path.join(tmp, f"k{idx:02d}.mp4")
+    src = os.path.join(mv.HERE, item["clip"])
+    ff("-ss", str(item.get("from", 0)), "-to", str(item["to"]), "-i", src,
+       "-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo",
+       "-vf", f"scale={W}:{H}:force_original_aspect_ratio=decrease,pad={W}:{H}:(ow-iw)/2:(oh-ih)/2,fps={mv.FPS},format=yuv420p",
+       "-map", "0:v", "-map", "1:a", "-shortest", "-c:v", "libx264", "-preset", "medium", "-crf", "21",
+       "-c:a", "aac", "-b:a", "160k", "-ac", "2", out)
+    return out
+
+
 def join(parts, out, tmp, music_vol=0.16):
     import music
     lst = os.path.join(tmp, "list.txt")
@@ -188,7 +201,9 @@ def build(plan, video, src, wide):
         tag = os.path.join(tmp, "tag.png"); tag_png(tag, W, H, wide)
         parts = []
         for i, item in enumerate(video["parts"]):
-            if item.get("card"):
+            if item.get("clip"):
+                parts.append(clip_piece(item, W, H, tmp, i))
+            elif item.get("card"):
                 png = os.path.join(tmp, f"card{i}.png")
                 spec = [(t, wgt, sz, ORANGE if col == "orange" else (mv.MUTED if col == "muted" else WHITE))
                         for t, wgt, sz, col in item["lines"]]
