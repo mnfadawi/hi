@@ -108,6 +108,13 @@ Modeled on what works on @om.aarr1 (14–39K-view hits), made better with real r
    - The owner's uploaded `youtube-outro.mp4` is kept but shows the old handle @phoneelectrik8771, so don't use it.
    - Each video gets a `.txt` in `out/` with the TikTok, Instagram and YouTube captions/titles/descriptions.
 
+## YouTube descriptions (owner, Dec 2026)
+- Short and plain, written like a shop owner, not like AI. No chapters/timestamps, no long sentences.
+- Full video: 1 line saying what the repair is + "at Phone ElectriK in Torrance, CA", the growth line,
+  then name / address / phone / website, then 3 hashtags. Title: "<Device> <Repair> | Phone ElectriK Torrance".
+- Shorts and the full video get different titles and descriptions; link the Short to the full video with "Related video".
+- Research: description length barely affects views; the title and the first line matter most.
+
 ## Every caption
 - First line starts with **📍Torrance** (added automatically if the hook doesn't name it), then the hook or a question.
 - Instagram/TikTok: exactly 5 hashtags: 2 about the topic + #torrance #southbay #phonerepair.
