@@ -1,0 +1,33 @@
+# Phone ElectriK: memory for Claude
+
+This file is loaded at the start of every session. **Read `tiktok/PLAYBOOK.md` before any video, caption or social work.** It holds the full standard.
+
+## The business
+Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504 · (323) 348-6756
+Mon–Sat 9AM–8PM, Sun 10AM–6PM · walk-ins welcome · 90-day warranty · Google 4.8★ (396), Yelp 4.7★
+Socials: Instagram @phoneelectrik (strongest) · TikTok @phoneelectrik (display name locked to "Total Wireless" by TikTok Shop) · YouTube @PhoneElectrik
+Website: phoneelectrik.com (GitHub Pages, deployed from `main`).
+
+## Owner's rules (always)
+- **Ask the owner before editing or changing anything.** When editing, add rather than remove. Never delete posted videos.
+- Professional, never jokey. Say "we" / "the store", not "I".
+- No deals, sales, discounts, "free", or holiday hours. Holiday content is general, with no religious wording.
+- No DIY repair tips (the goal is to bring people into the shop). Never say "clean" for charging ports. No Facebook.
+- **Never promise a repair time.** Laptops, Apple Watch, iPad and consoles vary from same day to a week or more: "Timing depends on the device and the part."
+- **Prices:** sometimes given by phone, sometimes the customer must come in. Say "it depends," never promise either.
+- **Comment replies:** short, generic, professional. Neutral emojis only (🙏👍🔧📱): no ❤️🥰😍🌹, no GIFs or stickers.
+- **Research before recommending.** Don't just agree with the owner's idea if the research says otherwise; say so politely.
+- Never share the owner's email or personal details with outside services.
+
+## Videos (details in tiktok/PLAYBOOK.md)
+- Every new video follows **THE PHONE ELECTRIK VIDEO STANDARD**: problem in 0–2 s, all-caps headline for the whole video, "Phone ElectriK, Torrance" by second 5, picture change about every 3 s, follow ask said in the middle + orange pill, growth line at the end, short ending. Old videos are not redone.
+- **Every repair = 3 videos:** (1) TikTok + YouTube Shorts, the same vertical video, 15–30 s; (2) Instagram, its own vertical version, ~45–60 s; (3) the full horizontal YouTube video.
+- **Full YouTube video order:** hook → owner's neon intro, first 5 s with its own music (`tiktok/assets/outro/ScreenRecording_08-28-2026 16-16-21_1.mov`) → title card → steps → subscribe card → outro `tiktok/assets/outro/youtube-outro-fixed.mp4` (@PhoneElectrik). Don't use `youtube-outro.mp4`, which has the old handle.
+- Captions match every word said. Captions start with 📍Torrance, then the location-tag reminder, the growth line "Follow, like, comment, share, subscribe", and the full address with zip.
+- Hashtags: exactly 5 on Instagram/TikTok; up to 15 on YouTube.
+- Each video gets `tiktok/out/<id>.txt` with ready-to-paste TikTok, Instagram and YouTube captions, titles and descriptions.
+- Tools: `tiktok/repair_edit.py` (repair videos from `tiktok/clips/*.json`), `talking_clip.py` (talking videos), `make_videos.py`, `captions.py`, `music.py`.
+- Filming now: iPhone only (hook with the front camera, fixed-angle bench recording, end line). The W&O Q7 camera takes over the bench recording when it arrives.
+
+## Git
+- Work on branch `claude/charming-shannon-llblmc`. Website changes go live only when the owner says so (via a PR to `main`).
