@@ -447,7 +447,7 @@
     /* slim always-visible scroll bar */
     .scroll-rail { position: fixed; right: 0; top: 8vh; height: 84vh; width: 18px; z-index: 60; touch-action: none; cursor: pointer; }
     .scroll-rail::before { content: ''; position: absolute; top: 0; bottom: 0; right: 5px; width: 4px; border-radius: 4px; background: rgba(255,255,255,.14); }
-    .scroll-thumb { position: absolute; right: 3px; width: 8px; min-height: 48px; border-radius: 8px; background: #F26522; box-shadow: 0 0 10px rgba(242,101,34,.6); }
+    .scroll-thumb { position: absolute; top: 0; right: 3px; width: 8px; min-height: 48px; border-radius: 8px; background: #F26522; box-shadow: 0 0 10px rgba(242,101,34,.6); will-change: transform; }
     .scroll-rail.dragging .scroll-thumb { width: 10px; right: 2px; background: #ff7a3a; }
     .page { padding-bottom: 40px; padding-right: 26px; }
     /* info carousel */
@@ -863,36 +863,61 @@
     }
     document.querySelectorAll('[data-share]').forEach(function (b) { b.addEventListener('click', share); });
 
-    // Scroll line: thumb follows the page; drag it (or tap the line) to scroll
+    // Scroll line: thumb follows the page; drag it (or tap the line) to scroll.
+    // Smooth on phones: sizes are measured only when the page size changes (not on every scroll),
+    // the thumb moves with transform, and drag/scroll work is done at most once per screen refresh.
     var rail = document.getElementById('scrollRail'), thumb = document.getElementById('scrollThumb');
-    function maxScroll() { return Math.max(1, document.documentElement.scrollHeight - window.innerHeight); }
-    function layoutThumb() {
-      var railH = rail.clientHeight;
-      var th = Math.max(64, railH * window.innerHeight / document.documentElement.scrollHeight);
+    var railH = 0, railTop = 0, th = 64, maxS = 1, thumbY = 0;
+    function measure() {
+      var r = rail.getBoundingClientRect();
+      railH = r.height; railTop = r.top;
+      var docH = document.documentElement.scrollHeight;
+      maxS = Math.max(1, docH - window.innerHeight);
+      th = Math.max(64, railH * window.innerHeight / docH);
       thumb.style.height = th + 'px';
-      thumb.style.top = ((railH - th) * (window.scrollY / maxScroll())) + 'px';
+      placeThumb();
     }
-    function scrollToPointer(clientY, grabOffset) {
-      var r = rail.getBoundingClientRect(), th = thumb.offsetHeight;
-      var y = Math.min(Math.max(clientY - r.top - grabOffset, 0), r.height - th);
-      window.scrollTo(0, (y / Math.max(1, r.height - th)) * maxScroll());
+    function placeThumb() {
+      thumbY = (railH - th) * Math.min(1, Math.max(0, window.scrollY / maxS));
+      thumb.style.transform = 'translateY(' + thumbY + 'px)';
     }
-    var grab = null;
+    var grab = null, pendingY = null, ticking = false;
+    function frame() {
+      ticking = false;
+      if (grab !== null && pendingY !== null) {
+        var y = Math.min(Math.max(pendingY - railTop - grab, 0), railH - th);
+        thumbY = y;
+        thumb.style.transform = 'translateY(' + y + 'px)';
+        window.scrollTo(0, (y / Math.max(1, railH - th)) * maxS);
+        pendingY = null;
+      } else {
+        placeThumb();
+      }
+    }
+    function request() { if (!ticking) { ticking = true; window.requestAnimationFrame(frame); } }
     rail.addEventListener('pointerdown', function (e) {
       e.preventDefault();
-      var tr = thumb.getBoundingClientRect();
-      grab = (e.clientY >= tr.top && e.clientY <= tr.bottom) ? e.clientY - tr.top : thumb.offsetHeight / 2;
+      measure();
+      var top = railTop + thumbY;
+      grab = (e.clientY >= top && e.clientY <= top + th) ? e.clientY - top : th / 2;
       rail.classList.add('dragging');
       rail.setPointerCapture(e.pointerId);
-      scrollToPointer(e.clientY, grab);
+      pendingY = e.clientY; request();
     });
-    rail.addEventListener('pointermove', function (e) { if (grab !== null) scrollToPointer(e.clientY, grab); });
-    function endDrag() { grab = null; rail.classList.remove('dragging'); }
+    rail.addEventListener('pointermove', function (e) { if (grab !== null) { pendingY = e.clientY; request(); } });
+    function endDrag() { grab = null; pendingY = null; rail.classList.remove('dragging'); dirty = false; measure(); }
     rail.addEventListener('pointerup', endDrag);
     rail.addEventListener('pointercancel', endDrag);
-    window.addEventListener('scroll', layoutThumb, { passive: true });
-    window.addEventListener('resize', layoutThumb);
-    layoutThumb();
+    window.addEventListener('scroll', function () { if (grab === null) request(); }, { passive: true });
+    // On iPhone the Safari toolbar shrinks/grows while the page scrolls, which changes the screen size.
+    // Re-measuring in the middle of a drag made the page jump back and forth, so while the finger is
+    // down the sizes stay frozen and are measured again only when the finger lets go.
+    var dirty = false;
+    function maybeMeasure() { if (grab !== null) { dirty = true; } else { measure(); } }
+    window.addEventListener('resize', maybeMeasure);
+    window.addEventListener('load', maybeMeasure);
+    if (window.ResizeObserver) new ResizeObserver(maybeMeasure).observe(document.body);
+    measure();
 
     // Carousel: dots, arrows, counter
     var slider = document.getElementById('slider'), slides = slider.querySelectorAll('.slide');
