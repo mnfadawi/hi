@@ -124,21 +124,19 @@ def style_split(b, a, device, repair, out):
     f = fit(device, 520, 76)
     f2 = fit(repair, W - 120 - f.getlength(device) - 30, 76)
     f = f2 = F(min(f.size, f2.size))
+    lg = Image.open(LOGO).convert("RGBA")
+    lg.thumbnail((140, 100), Image.LANCZOS)
+    im.alpha_composite(lg, (36, int(band / 2 - lg.size[1] / 2)))
+    left = 36 + lg.size[0] + 30
+    f = f2 = F(min(f.size, fit(f"{device}  {repair}", W - left - 40, 76).size))
     tw = f.getlength(device) + 26 + f2.getlength(repair)
-    x = W / 2 - tw / 2
+    x = left + (W - left - 30 - tw) / 2
     y = band / 2 - f.size / 2 - 6
     d.text((x, y), device, font=f, fill=(255, 255, 255))
     d.text((x + f.getlength(device) + 26, y), repair, font=f2, fill=OR)
-    pill(d, 320, 610, "BEFORE", RED, 46)
-    pill(d, 960, 610, "AFTER", GREEN, 46)
+    pill(d, 320, 620, "BEFORE", RED, 46)
+    pill(d, 960, 620, "AFTER", GREEN, 46)
     arrow(d, 640, 435, 46, ring=OR)
-    lg = Image.open(LOGO).convert("RGBA")
-    lg.thumbnail((150, 90), Image.LANCZOS)
-    bx = Image.new("RGBA", (lg.size[0] + 28, lg.size[1] + 20), (255, 255, 255, 235))
-    m = Image.new("L", bx.size, 0)
-    ImageDraw.Draw(m).rounded_rectangle((0, 0, bx.size[0] - 1, bx.size[1] - 1), 14, fill=255)
-    im.paste(bx, (24, 596), m)
-    im.alpha_composite(lg, (38, 606))
     im.convert("RGB").save(out, quality=93)
 
 
