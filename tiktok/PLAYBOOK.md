@@ -108,12 +108,17 @@ Modeled on what works on @om.aarr1 (14–39K-view hits), made better with real r
    - The owner's uploaded `youtube-outro.mp4` is kept but shows the old handle @phoneelectrik8771, so don't use it.
    - Each video gets a `.txt` in `out/` with the TikTok, Instagram and YouTube captions/titles/descriptions.
 
-## YouTube descriptions (owner, Dec 2026)
-- Short and plain, written like a shop owner, not like AI. No chapters/timestamps, no long sentences.
-- Full video: 1 line saying what the repair is + "at Phone ElectriK in Torrance, CA", the growth line,
-  then name / address / phone / website, then 3 hashtags. Title: "<Device> <Repair> | Phone ElectriK Torrance".
-- Shorts and the full video get different titles and descriptions; link the Short to the full video with "Related video".
-- Research: description length barely affects views; the title and the first line matter most.
+## YouTube full-video descriptions (research, Dec 2026)
+- Length: about 150–250 words. Top-ranking videos average ~222 words; 200–350 is the studied sweet spot,
+  and very short descriptions give YouTube/Google little to rank on (Briggsby, Adilo via Search Engine Journal).
+- First sentence = device + repair + "at Phone ElectriK in Torrance, CA" (it shows before "more" and counts most).
+- Then: what came in and what we did (plain words, no DIY how-to), why the store (devices, walk-ins, 90-day warranty),
+  nearby cities (Redondo Beach, Gardena, Lomita, Carson), a comment question, the growth line,
+  name / address / phone / hours / website, and 3 hashtags (YouTube shows the first 3 above the title).
+- Sound like a shop owner, not AI: short sentences, no hype words, no em dashes.
+- No chapters on short repair videos (under ~8 min): untested for retention and they make it easy to skip the repair.
+- Title: "<Device> <Repair> | Phone ElectriK Torrance".
+- Shorts get their own title and description; link the Short to the full video with "Related video".
 
 ## Every caption
 - First line starts with **📍Torrance** (added automatically if the hook doesn't name it), then the hook or a question.
