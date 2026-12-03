@@ -11,6 +11,45 @@ and Instagram algorithms, from what works for repair shops, and from the shop's 
 - Instagram is ahead (local audience, shares). TikTok and YouTube Shorts are still testing the account:
   they need short videos, daily posting and time.
 
+## ★ THE PHONE ELECTRIK VIDEO STANDARD (every video, no exceptions)
+Built from the research (Dec 2026): repair-shop marketing guides, hook/retention studies, overhead-filming
+guides, and what the biggest repair shop accounts do (e.g. @moneytalkswireless, a local shop with ~8M
+TikTok followers: ASMR repairs, story headlines, badly damaged devices). Applies to videos Claude makes,
+videos Mohammed films, talking videos and repair videos.
+
+**The 8 rules**
+1. **0–2 s: show the problem.** The damage, the broken phone, or the pain, never a hello or a name first.
+   People decide in about 1.5–3 seconds.
+2. **A question or story the viewer must stay for.** "Can we save it?", "He thought rice would fix this."
+   Never give away the ending at the start.
+3. **Headline at the top the whole video:** all caps, number, money, question or story.
+4. **Who we are by second 5:** "Phone ElectriK, Torrance."
+5. **The picture changes about every 3 s** (cuts, zooms and speed-ups are done in editing; the camera stays still).
+6. **The payoff:** the phone turning on, the result, the answer. Hold it 3 s.
+7. **Follow ask:** said once mid-video plus the orange FOLLOW + SUBSCRIBE pill; growth line at the end.
+8. **Short ending** right after the payoff. Lengths: TikTok/Shorts 15–30 s · Instagram up to ~45–60 s · YouTube full.
+
+**Always:** professional, "we / the store", no deals or "free", no DIY steps, word-for-word captions,
+📍Torrance captions with 5 hashtags (YouTube up to 15), location tag, customer permission, no personal
+info on screens, clean bench, quiet shop while recording.
+
+**Repair videos: two styles, alternate them and compare after 2 weeks**
+- **Style A, talking:** face hook (damage close to the lens + question) → repair → face ending with the fixed phone.
+- **Style B, ASMR:** the repair with its natural sounds (no talking), text headline, quick follow ask at the end.
+  Sound-only videos tend to get more saves/shares; talking gets more comments. Our own numbers decide.
+
+**How to film a repair**
+- **Now (iPhone only):** 1) front camera, hold the broken phone close to the lens, say the hook (about 5 s).
+  2) Prop the iPhone on the bench pointing at the work area, record the whole repair from one fixed angle,
+  hold the phone 3 s when it turns on. 3) Front camera, fixed phone, one line + follow ask (about 4 s).
+- **When the Q7 arrives:** the Q7 takes step 2 (fixed on the bench, lens tilted down, as close as it can be
+  while still seeing the whole phone and hands); the iPhone does steps 1 and 3. Later: a clamp arm for a true top-down view.
+- Lamp to the side (no glare on screens), camera charged, quiet shop, film the most damaged devices,
+  and iPads, laptops and consoles too.
+
+**Headline bank:** CAN THIS PHONE BE SAVED? · HE THOUGHT RICE WOULD FIX THIS · WORST SCREEN WE'VE SEEN THIS WEEK ·
+$100 REPAIR VS $1,000 NEW PHONE · HOW OLD IS YOUR PHONE?? · DROPPED IN WATER: CAN WE BRING IT BACK?
+
 ## House style (from Dec 2026, every new video; old videos are not redone)
 Modeled on what works on @om.aarr1 (14–39K-view hits), made better with real repairs.
 - **Bold headline at the top for the WHOLE video**, all caps, with a number, money or a question
