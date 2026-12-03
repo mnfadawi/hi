@@ -445,7 +445,7 @@
     .soc-yt { background: #111; border: 2px solid #ff0000; color: #ff4444; }
     .page { padding-bottom: 110px; }
     /* slim always-visible scroll bar */
-    .scroll-rail { position: fixed; right: 0; top: 8vh; height: 84vh; width: 18px; z-index: 60; touch-action: none; cursor: pointer; }
+    .scroll-rail { position: fixed; right: 0; top: 8vh; height: 84vh; width: 26px; z-index: 60; touch-action: none; cursor: pointer; }
     .scroll-rail::before { content: ''; position: absolute; top: 0; bottom: 0; right: 5px; width: 4px; border-radius: 4px; background: rgba(255,255,255,.14); }
     .scroll-thumb { position: absolute; top: 0; right: 3px; width: 8px; min-height: 48px; border-radius: 8px; background: #F26522; box-shadow: 0 0 10px rgba(242,101,34,.6); will-change: transform; }
     .scroll-rail.dragging .scroll-thumb { width: 10px; right: 2px; background: #ff7a3a; }
@@ -524,6 +524,35 @@
     .sub-title { font-size: .95rem; font-weight: 800; color: #F26522; margin: 0 0 8px; text-align: left; }
     .divider-line { height: 1px; background: rgba(255,255,255,.1); margin: 14px 0; }
   </style>
+
+<style id="cue-css">
+  .swipe-hint { animation: nudge 1.4s ease-in-out infinite !important; color: #F26522 !important; font-weight: 800 !important; }
+  .swipe-hint.seen { animation: none !important; opacity: .8; }
+  .slide { display: flex; flex-direction: column; }
+  .next-peek { margin-top: auto; padding-top: 14px; width: 100%; background: none; border: 0; border-top: 1px solid rgba(255,255,255,.1);
+    color: #F26522; font-family: inherit; font-size: .85rem; font-weight: 800; line-height: 1.3; text-align: right; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+  .next-peek span { display: inline-block; animation: nudge 1.4s ease-in-out infinite; }
+  .slide-nav.next.pulse { animation: navpulse 1.6s ease-in-out infinite; }
+  @keyframes navpulse { 0%,100% { box-shadow: 0 0 0 0 #F26522aa; } 50% { box-shadow: 0 0 0 9px #F2652200; } }
+  .scroll-cue { position: fixed; left: 50%; bottom: calc(16px + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); z-index: 70;
+    background: #F26522; color: #ffffff; font-family: inherit; font-size: .9rem; font-weight: 800; line-height: 1; padding: 11px 18px; border-radius: 999px; border: 0;
+    box-shadow: 0 8px 24px rgba(0,0,0,.45); cursor: pointer; transition: opacity .3s, transform .3s; white-space: nowrap; }
+  .scroll-cue span { display: inline-block; animation: bob 1.2s ease-in-out infinite; }
+  .scroll-cue.gone { opacity: 0; transform: translateX(-50%) translateY(20px); pointer-events: none; }
+  @keyframes bob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(4px); } }
+  .tap-tip { width: 100%; text-align: center; font-size: .78rem; font-weight: 700; color: rgba(255,255,255,.6); margin: -12px 0 18px; }
+  .before-go { width: 100%; border: 1.5px solid #F26522; border-radius: 20px; padding: 20px 16px; margin-bottom: 22px; text-align: center;
+    background: linear-gradient(160deg, #F2652222, transparent 70%); }
+  .before-go h3 { font-size: 1.15rem; font-weight: 800; color: #fff; margin-bottom: 4px; }
+  .before-go p { font-size: .85rem; color: rgba(255,255,255,.7); margin-bottom: 14px; }
+  .bg-actions { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+  .bg-act { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 12px 4px; border-radius: 14px; background: rgba(255,255,255,.06);
+    border: 1px solid rgba(255,255,255,.14); color: #fff; font-family: inherit; font-size: .8rem; font-weight: 800; line-height: 1.2; cursor: pointer; text-decoration: none; }
+  .bg-act.main { background: #F26522; color: #ffffff; border-color: #F26522; }
+  .bg-act svg { width: 22px; height: 22px; fill: currentColor; }
+  .inline-link { color: #F26522; font-weight: 800; text-decoration: underline; text-underline-offset: 3px; }
+  @media (prefers-reduced-motion: reduce) { .swipe-hint, .next-peek span, .slide-nav.next.pulse, .scroll-cue span { animation: none !important; } }
+</style>
 </head>
 <body>
 
@@ -535,6 +564,7 @@
     <div class="brand-name">Phone ElectriK</div>
     <div class="brand-tag">Phone Repair &middot; Buy &amp; Sell &middot; Torrance, CA</div>
     <span class="connect-label">Most repairs done while you wait</span>
+    <div class="brand-tag" style="white-space:normal">90-day warranty &middot; No appointment needed</div>
     <div class="today" id="today">Mon&ndash;Sat 9AM&ndash;8PM &middot; Sun 10AM&ndash;6PM</div>
   </div>
 
@@ -562,7 +592,28 @@
       <span class="btn-arrow">›</span>
     </a>
 
+    <!-- Text for a quote -->
+    <a href="sms:+13233486756?&amp;body=Hi%20Phone%20ElectriK!%20I%20need%20a%20quote%20for%3A%20" class="btn btn-map">
+      <span class="btn-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 2H4a2 2 0 0 0-2 2v18l4-4h14a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2zM7 9h10v2H7V9zm6 5H7v-2h6v2zm4-6H7V6h10v2z"/></svg></span>
+      <span class="btn-text">
+        <span class="btn-label">Text Us for a Free Quote</span>
+        <span class="btn-sub">Tell us your device &amp; the problem</span>
+      </span>
+      <span class="btn-arrow">›</span>
+    </a>
+
+    <!-- Save contact in one tap -->
+    <a href="/phone-electrik.vcf" download="Phone-ElectriK.vcf" class="btn btn-card">
+      <span class="btn-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 12a4 4 0 1 0-4-4 4 4 0 0 0 4 4zm-9-2V7H4v3H1v2h3v3h2v-3h3v-2H6zm9 4c-2.7 0-8 1.3-8 4v2h16v-2c0-2.7-5.3-4-8-4z"/></svg></span>
+      <span class="btn-text">
+        <span class="btn-label">Save Our Contact</span>
+        <span class="btn-sub">One tap, so you always have us</span>
+      </span>
+      <span class="btn-arrow">›</span>
+    </a>
+
   </div>
+  <p class="tap-tip">Tap any button &middot; Swipe the cards below &rarr; &middot; Scroll for more &darr;</p>
 
   <!-- BUTTONS -->
   <!-- INFO CAROUSEL: swipe left/right like an Instagram post -->
@@ -571,52 +622,49 @@
     <div class="slider-wrap">
       <button type="button" class="slide-nav prev" aria-label="Previous">‹</button>
       <div class="slider" id="slider">
-      <article class="slide" aria-label="1 of 5">
-        <div class="slide-count">1 / 5</div>
+      <article class="slide" aria-label="1 of 6">
+        <div class="slide-count">1 / 6</div>
         <h3 class="slide-title">Why Choose Us</h3>
         <ul class="facts">
-          <li><b>Affordable</b> prices</li>
-          <li><b>Same-day repairs</b>, most while you wait</li>
+          <li><b>Most repairs while you wait</b></li>
           <li><b>90-day warranty</b> on parts we replace</li>
-          <li><b>Honest</b>: we explain the problem first</li>
-          <li><b>Walk-ins welcome</b>, no appointment</li>
+          <li><b>Affordable</b> &amp; <b>honest</b> pricing</li>
+          <li><b>No appointment</b> needed</li>
         </ul>
-        <p class="card-note">Rated 4.7 stars by our customers</p>
+        <p class="card-note">4.7&#9733; Yelp (268+ reviews) &middot; 4.6&#9733; Google</p>
         <div class="divider-line"></div>
-        <h4 class="sub-title">Our Story</h4>
         <p class="story-head">Repair it. Don&rsquo;t replace it.</p>
-        <p class="story">We opened our shop so people could fix their phone instead of paying for a new one.</p>
         <div class="stat-row">
           <div class="stat"><b>10+</b><span>years in business</span></div>
           <div class="stat"><b>1,000s</b><span>South Bay customers</span></div>
         </div>
-        <p class="story">We&rsquo;re a local Torrance shop. Every visit, review and share helps us grow.</p>
       </article>
-      <article class="slide" aria-label="2 of 5">
-        <div class="slide-count">2 / 5</div>
-        <h3 class="slide-title">Repairs We Do</h3>
+      <article class="slide" aria-label="2 of 6">
+        <div class="slide-count">2 / 6</div>
+        <h3 class="slide-title">What We Fix</h3>
         <div class="chips">
-          <span class="chip">Screen Repair</span>
-          <span class="chip">Battery Replacement</span>
+          <span class="chip chip-hot">Screens</span>
+          <span class="chip chip-hot">Batteries</span>
           <span class="chip">Charging Ports</span>
           <span class="chip">Back Glass</span>
           <span class="chip">Camera Lens</span>
           <span class="chip">Liquid Damage</span>
-          <span class="chip">Diagnostics</span>
+          <span class="chip">Won&rsquo;t Turn On</span>
           <span class="chip">Data Transfer</span>
           <span class="chip">Data Recovery</span>
           <span class="chip">Unlocking</span>
+          <span class="chip">Virus &amp; Slow Device</span>
           <span class="chip">Factory Reset</span>
-          <span class="chip">Virus &amp; Malware Removal</span>
           <span class="chip">Special Orders</span>
         </div>
+        <p class="card-note">Most phone &amp; tablet repairs are done while you wait. Don&rsquo;t see your problem? <a class="inline-link" href="sms:+13233486756?&amp;body=Hi%20Phone%20ElectriK!%20My%20device%20has%20this%20problem%3A%20">Text us</a>, we fix most issues.</p>
       </article>
-      <article class="slide" aria-label="3 of 5">
-        <div class="slide-count">3 / 5</div>
+      <article class="slide" aria-label="3 of 6">
+        <div class="slide-count">3 / 6</div>
         <h3 class="slide-title">Devices We Fix</h3>
         <div class="chips">
-          <span class="chip">iPhone</span>
-          <span class="chip">Samsung (S, A, Note, Z Fold, Z Flip)</span>
+          <span class="chip chip-hot">iPhone</span>
+          <span class="chip chip-hot">Samsung</span>
           <span class="chip">Google Pixel</span>
           <span class="chip">Motorola</span>
           <span class="chip">LG</span>
@@ -625,46 +673,72 @@
           <span class="chip">Nokia</span>
           <span class="chip">iPad &amp; Tablets</span>
           <span class="chip">MacBook</span>
-          <span class="chip">Windows Laptops &amp; PCs</span>
-          <span class="chip">PlayStation</span>
+          <span class="chip">Laptops &amp; PCs</span>
+          <span class="chip">PS4 &amp; PS5</span>
           <span class="chip">Xbox</span>
-          <span class="chip">Nintendo Switch (all models)</span>
+          <span class="chip">Nintendo Switch</span>
           <span class="chip">Apple Watch</span>
         </div>
-        <p class="card-note">Don&rsquo;t see yours? Bring it in, we fix any device.</p>
+        <p class="card-note">Don&rsquo;t see your device? <a class="inline-link" href="sms:+13233486756?&amp;body=Hi%20Phone%20ElectriK!%20Do%20you%20fix%20my%20device%3F%20It%27s%20a%3A%20">Text us a photo</a>, we fix most makes &amp; models.</p>
       </article>
-      <article class="slide" aria-label="4 of 5">
-        <div class="slide-count">4 / 5</div>
-        <h3 class="slide-title">Sell &amp; Buy</h3>
-        <h4 class="sub-title">What We Sell</h4>
+      <article class="slide" aria-label="4 of 6">
+        <div class="slide-count">4 / 6</div>
+        <h3 class="slide-title">Warranty &amp; Quotes</h3>
         <ul class="facts">
-          <li><b>Refurbished phones</b>: our main item</li>
-          <li><b>Sometimes</b> iPads, laptops &amp; Apple Watches</li>
-          <li><b>Accessories</b>: cases, chargers, screen protectors, earbuds &amp; more</li>
+          <li><b>90 days</b> on parts we replace</li>
+          <li><b>30 days</b> on special-order parts</li>
+          <li><b>Keep your receipt</b> to claim it</li>
         </ul>
-        <p class="card-note">The phones we have for sale change often. Call to ask what we have right now.</p>
         <div class="divider-line"></div>
-        <h4 class="sub-title">We Buy Devices</h4>
-        <ul class="facts">
-          <li><b>Want to sell</b> your phone, tablet or laptop?</li>
-          <li><b>Bring it to the store</b> so we can check it</li>
-          <li><b>We&rsquo;ll tell you</b> if we can buy it, and how much we&rsquo;ll pay</li>
-          <li>Depends on the device and its condition</li>
-        </ul>
+        <h4 class="sub-title">Not sure what&rsquo;s wrong?</h4>
+        <p class="story">We check it, tell you the problem and the price. <b>You decide.</b> No pressure.</p>
       </article>
-      <article class="slide" aria-label="5 of 5">
-        <div class="slide-count">5 / 5</div>
-        <h3 class="slide-title">Hours &amp; Location</h3>
+      <article class="slide" aria-label="5 of 6">
+        <div class="slide-count">5 / 6</div>
+        <h3 class="slide-title">What We Sell</h3>
+        <h4 class="sub-title">Accessories</h4>
+        <div class="chips">
+          <span class="chip chip-hot">Phone Cases</span>
+          <span class="chip chip-hot">Screen Protectors</span>
+          <span class="chip">Chargers &amp; Bricks</span>
+          <span class="chip">Charging Cables</span>
+          <span class="chip">Power Banks</span>
+          <span class="chip">Bluetooth Speakers</span>
+          <span class="chip">Headphones &amp; Earbuds</span>
+          <span class="chip">iPad Cases</span>
+          <span class="chip">AirPod Cases</span>
+          <span class="chip">Car Chargers &amp; Mounts</span>
+        </div>
+        <div class="divider-line"></div>
+        <h4 class="sub-title">Refurbished Devices</h4>
+        <div class="chips">
+          <span class="chip">iPhone</span>
+          <span class="chip">Samsung</span>
+          <span class="chip">iPad</span>
+          <span class="chip">MacBook</span>
+          <span class="chip">Apple Watch</span>
+          <span class="chip">Motorola</span>
+          <span class="chip">Nokia</span>
+        </div>
+        <p class="card-note"><b>We sell much more</b> than what&rsquo;s listed here. Don&rsquo;t see it? <a class="inline-link" href="sms:+13233486756?&amp;body=Hi%20Phone%20ElectriK!%20Do%20you%20have%3A%20">Text</a>, call or stop by to see what we have. Devices change weekly, and we also buy devices.</p>
+      </article>
+      <article class="slide" aria-label="6 of 6">
+        <div class="slide-count">6 / 6</div>
+        <h3 class="slide-title">Hours &amp; Contact</h3>
         <ul class="facts">
           <li><b>Mon&ndash;Sat</b> 9AM&ndash;8PM</li>
           <li><b>Sunday</b> 10AM&ndash;6PM</li>
-          <li>3025 Artesia Blvd STE 101, Torrance, CA 90504</li>
+          <li>3025 Artesia Blvd STE 101, Torrance</li>
+          <li>(323) 348-6756 &middot; info@phoneelectrik.com</li>
         </ul>
+        <div class="divider-line"></div>
+        <h4 class="sub-title">We Accept</h4>
+        <p class="story">Cash, debit, credit, Zelle, Apple Pay &amp; Google Pay</p>
       </article>
       </div>
       <button type="button" class="slide-nav next" aria-label="Next">›</button>
     </div>
-    <div class="dots" id="dots"><button type="button" aria-label="Go to 1"></button><button type="button" aria-label="Go to 2"></button><button type="button" aria-label="Go to 3"></button><button type="button" aria-label="Go to 4"></button><button type="button" aria-label="Go to 5"></button></div>
+    <div class="dots" id="dots"><button type="button" aria-label="Go to 1"></button><button type="button" aria-label="Go to 2"></button><button type="button" aria-label="Go to 3"></button><button type="button" aria-label="Go to 4"></button><button type="button" aria-label="Go to 5"></button><button type="button" aria-label="Go to 6"></button></div>
   </section>
 
   <div class="section-label">Support Us</div>
@@ -733,6 +807,16 @@
   </div>
 
   <!-- QR (show a friend in person; tap = share) -->
+  <div class="before-go">
+    <h3>Before you go</h3>
+    <p>Keep us in your phone and tell a friend. It takes 2 seconds.</p>
+    <div class="bg-actions">
+      <a class="bg-act main" href="/phone-electrik.vcf" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 12a4 4 0 1 0-4-4 4 4 0 0 0 4 4zm-9-2V7H4v3H1v2h3v3h2v-3h3v-2H6zm9 4c-2.7 0-8 1.3-8 4v2h16v-2c0-2.7-5.3-4-8-4z"/></svg>Save Contact</a>
+      <button type="button" class="bg-act" data-share><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 16a3 3 0 0 0-2.4 1.2l-6.7-3.4a3 3 0 0 0 0-1.6l6.7-3.4A3 3 0 1 0 15 7l-6.7 3.4a3 3 0 1 0 0 3.2L15 17a3 3 0 1 0 3-1z"/></svg>Share</button>
+      <a class="bg-act" href="https://www.google.com/maps/search/?api=1&amp;query=Phone+ElectriK+3025+Artesia+Blvd+Torrance+CA+90504" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l-1.4 1.4L16.2 11H4v2h12.2l-5.6 5.6L12 20l8-8z"/></svg>Directions</a>
+    </div>
+  </div>
+
   <div class="qr-section">
     <div class="qr-title">Let a Friend Scan This</div>
     <button type="button" class="qr-frame qr-tap" data-share aria-label="Share this page">
@@ -750,6 +834,8 @@
       3025 Artesia Blvd, Torrance, CA 90504
       <span class="dot">&bull;</span>
       (323) 348-6756
+      <span class="dot">&bull;</span>
+      <a href="mailto:info@phoneelectrik.com" style="font-size:inherit">info@phoneelectrik.com</a>
     </div>
     <div class="pg-footer-copy">&copy; 2026 Phone ElectriK</div>
   </div>
@@ -809,19 +895,30 @@
       }
     }
     function request() { if (!ticking) { ticking = true; window.requestAnimationFrame(frame); } }
-    rail.addEventListener('pointerdown', function (e) {
-      e.preventDefault();
+    function startDrag(y) {
       measure();
       var top = railTop + thumbY;
-      grab = (e.clientY >= top && e.clientY <= top + th) ? e.clientY - top : th / 2;
+      grab = (y >= top && y <= top + th) ? y - top : th / 2;
       rail.classList.add('dragging');
-      rail.setPointerCapture(e.pointerId);
-      pendingY = e.clientY; request();
+      pendingY = y; request();
+    }
+    function moveDrag(y) { if (grab !== null) { pendingY = y; request(); } }
+    function endDrag() { if (grab === null) return; grab = null; pendingY = null; rail.classList.remove('dragging'); dirty = false; measure(); }
+    // Finger (iPhone/Android): touch events with preventDefault, so the phone does NOT also scroll the
+    // page on its own under the finger. On iPhone that native scroll went the opposite way and fought
+    // the bar, which made the page jump back and forth.
+    rail.addEventListener('touchstart', function (e) { e.preventDefault(); startDrag(e.touches[0].clientY); }, { passive: false });
+    rail.addEventListener('touchmove', function (e) { e.preventDefault(); moveDrag(e.touches[0].clientY); }, { passive: false });
+    rail.addEventListener('touchend', endDrag);
+    rail.addEventListener('touchcancel', endDrag);
+    // Mouse / pen on computers
+    rail.addEventListener('pointerdown', function (e) {
+      if (e.pointerType === 'touch') return;
+      e.preventDefault(); rail.setPointerCapture(e.pointerId); startDrag(e.clientY);
     });
-    rail.addEventListener('pointermove', function (e) { if (grab !== null) { pendingY = e.clientY; request(); } });
-    function endDrag() { grab = null; pendingY = null; rail.classList.remove('dragging'); dirty = false; measure(); }
+    rail.addEventListener('pointermove', function (e) { if (e.pointerType !== 'touch') moveDrag(e.clientY); });
     rail.addEventListener('pointerup', endDrag);
-    rail.addEventListener('pointercancel', endDrag);
+    rail.addEventListener('pointercancel', function (e) { if (e.pointerType !== 'touch') endDrag(); });
     window.addEventListener('scroll', function () { if (grab === null) request(); }, { passive: true });
     // On iPhone the Safari toolbar shrinks/grows while the page scrolls, which changes the screen size.
     // Re-measuring in the middle of a drag made the page jump back and forth, so while the finger is
@@ -874,6 +971,46 @@
       update();
       setInterval(update, 60000);
     })();
+  })();
+</script>
+
+<button type="button" class="scroll-cue" id="scrollCue" aria-label="Scroll down for more">Scroll down for more <span>&darr;</span></button>
+<script>
+  (function () {
+    var slider = document.getElementById('slider'); if (!slider) return;
+    var slides = slider.querySelectorAll('.slide');
+    function goTo(i) { slider.scrollTo({ left: slides[i].offsetLeft - slides[0].offsetLeft, behavior: 'smooth' }); }
+    slides.forEach(function (sl, i) {
+      var b = document.createElement('button'); b.type = 'button'; b.className = 'next-peek';
+      if (i < slides.length - 1) {
+        var t = slides[i + 1].querySelector('.slide-title');
+        b.innerHTML = 'Next: ' + (t ? t.textContent : 'more') + ' <span>&rarr;</span>';
+        b.addEventListener('click', function () { goTo(i + 1); });
+      } else {
+        b.innerHTML = 'Back to the first card <span>&#8634;</span>';
+        b.addEventListener('click', function () { goTo(0); });
+      }
+      sl.appendChild(b);
+    });
+    var nextBtn = document.querySelector('.slide-nav.next');
+    if (nextBtn) nextBtn.classList.add('pulse');
+    function stopPulse() { if (nextBtn) nextBtn.classList.remove('pulse'); }
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var peeked = false;
+    function peek() {
+      if (peeked || reduce || slider.scrollLeft > 4) return; peeked = true;
+      slider.scrollTo({ left: 70, behavior: 'smooth' });
+      setTimeout(function () { if (slider.scrollLeft < 120) slider.scrollTo({ left: 0, behavior: 'smooth' }); }, 700);
+    }
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (e, o) { if (e[0].isIntersecting) { setTimeout(peek, 900); o.disconnect(); } }, { threshold: 0.6 }).observe(slider);
+    }
+    slider.addEventListener('scroll', function () { if (slider.scrollLeft > 150) stopPulse(); }, { passive: true });
+    var cue = document.getElementById('scrollCue');
+    function cueCheck() { if (window.scrollY > 120) cue.classList.add('gone'); }
+    window.addEventListener('scroll', cueCheck, { passive: true });
+    cue.addEventListener('click', function () { window.scrollBy({ top: Math.round(window.innerHeight * 0.7), behavior: 'smooth' }); });
+    cueCheck();
   })();
 </script>
 </body>
