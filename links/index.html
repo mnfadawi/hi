@@ -536,6 +536,35 @@
     .soc-tile small { font-size: .62rem; font-weight: 600; opacity: .9; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; padding: 0 4px; }
     .soc-tile { min-width: 0; }
   </style>
+
+<style id="cue-css">
+  .swipe-hint { animation: nudge 1.4s ease-in-out infinite !important; color: #D9AE55 !important; font-weight: 800 !important; }
+  .swipe-hint.seen { animation: none !important; opacity: .8; }
+  .slide { display: flex; flex-direction: column; }
+  .next-peek { margin-top: auto; padding-top: 14px; width: 100%; background: none; border: 0; border-top: 1px solid rgba(255,255,255,.1);
+    color: #D9AE55; font-family: inherit; font-size: .85rem; font-weight: 800; line-height: 1.3; text-align: right; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+  .next-peek span { display: inline-block; animation: nudge 1.4s ease-in-out infinite; }
+  .slide-nav.next.pulse { animation: navpulse 1.6s ease-in-out infinite; }
+  @keyframes navpulse { 0%,100% { box-shadow: 0 0 0 0 #D9AE55aa; } 50% { box-shadow: 0 0 0 9px #D9AE5500; } }
+  .scroll-cue { position: fixed; left: 50%; bottom: calc(16px + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); z-index: 70;
+    background: #D9AE55; color: #1a110c; font-family: inherit; font-size: .9rem; font-weight: 800; line-height: 1; padding: 11px 18px; border-radius: 999px; border: 0;
+    box-shadow: 0 8px 24px rgba(0,0,0,.45); cursor: pointer; transition: opacity .3s, transform .3s; white-space: nowrap; }
+  .scroll-cue span { display: inline-block; animation: bob 1.2s ease-in-out infinite; }
+  .scroll-cue.gone { opacity: 0; transform: translateX(-50%) translateY(20px); pointer-events: none; }
+  @keyframes bob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(4px); } }
+  .tap-tip { width: 100%; text-align: center; font-size: .78rem; font-weight: 700; color: rgba(255,255,255,.6); margin: -12px 0 18px; }
+  .before-go { width: 100%; border: 1.5px solid #D9AE55; border-radius: 20px; padding: 20px 16px; margin-bottom: 22px; text-align: center;
+    background: linear-gradient(160deg, #D9AE5522, transparent 70%); }
+  .before-go h3 { font-size: 1.15rem; font-weight: 800; color: #fff; margin-bottom: 4px; }
+  .before-go p { font-size: .85rem; color: rgba(255,255,255,.7); margin-bottom: 14px; }
+  .bg-actions { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+  .bg-act { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 12px 4px; border-radius: 14px; background: rgba(255,255,255,.06);
+    border: 1px solid rgba(255,255,255,.14); color: #fff; font-family: inherit; font-size: .8rem; font-weight: 800; line-height: 1.2; cursor: pointer; text-decoration: none; }
+  .bg-act.main { background: #D9AE55; color: #1a110c; border-color: #D9AE55; }
+  .bg-act svg { width: 22px; height: 22px; fill: currentColor; }
+  .inline-link { color: #D9AE55; font-weight: 800; text-decoration: underline; text-underline-offset: 3px; }
+  @media (prefers-reduced-motion: reduce) { .swipe-hint, .next-peek span, .slide-nav.next.pulse, .scroll-cue span { animation: none !important; } }
+</style>
 </head>
 <body>
 
@@ -567,6 +596,7 @@
       <span class="btn-arrow">›</span>
     </a>
   </div>
+  <p class="tap-tip">Tap any button &middot; Swipe the cards below &rarr; &middot; Scroll for more &darr;</p>
 
   <section class="info" aria-label="About Sahara Bites">
     <div class="info-head"><span class="swipe-hint">Swipe for more <span aria-hidden="true">→</span></span></div>
@@ -595,7 +625,7 @@
           <li><b>Dark</b>: the pistachio bar in dark chocolate</li>
           <li><b>Mango</b>: white chocolate, mango filling</li>
         </ul>
-        <p class="card-note">&#9733; Our best seller</p>
+        <p class="card-note">&#9733; Our best seller. Questions about a flavor? <a class="inline-link" href="sms:+14243629312?&amp;body=Hi%20Sahara%20Bites!%20">Text us</a>.</p>
       </article>
       <article class="slide" aria-label="3 of 5">
         <div class="slide-count">3 / 5</div>
@@ -665,6 +695,16 @@
       <span class="btn-text"><span class="btn-label">Visit Our Website</span><span class="btn-sub">Menu, prices, events &amp; our story</span></span>
       <span class="btn-arrow">›</span>
     </a>
+  </div>
+
+  <div class="before-go">
+    <h3>Before you go</h3>
+    <p>Keep us in your phone and tell a friend. It takes 2 seconds.</p>
+    <div class="bg-actions">
+      <a class="bg-act main" href="../sahara-bites.vcf" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 12a4 4 0 1 0-4-4 4 4 0 0 0 4 4zm-9-2V7H4v3H1v2h3v3h2v-3h3v-2H6zm9 4c-2.7 0-8 1.3-8 4v2h16v-2c0-2.7-5.3-4-8-4z"/></svg>Save Contact</a>
+      <button type="button" class="bg-act" data-share><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 16a3 3 0 0 0-2.4 1.2l-6.7-3.4a3 3 0 0 0 0-1.6l6.7-3.4A3 3 0 1 0 15 7l-6.7 3.4a3 3 0 1 0 0 3.2L15 17a3 3 0 1 0 3-1z"/></svg>Share</button>
+      <a class="bg-act" href="../dubai-chocolate/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l-1.4 1.4L16.2 11H4v2h12.2l-5.6 5.6L12 20l8-8z"/></svg>Order Now</a>
+    </div>
   </div>
 
   <div class="qr-section">
@@ -751,6 +791,46 @@
     document.querySelector('.slide-nav.prev').addEventListener('click', function () { go(current() - 1); });
     document.querySelector('.slide-nav.next').addEventListener('click', function () { go(current() + 1); });
     mark();
+  })();
+</script>
+
+<button type="button" class="scroll-cue" id="scrollCue" aria-label="Scroll down for more">Scroll down for more <span>&darr;</span></button>
+<script>
+  (function () {
+    var slider = document.getElementById('slider'); if (!slider) return;
+    var slides = slider.querySelectorAll('.slide');
+    function goTo(i) { slider.scrollTo({ left: slides[i].offsetLeft - slides[0].offsetLeft, behavior: 'smooth' }); }
+    slides.forEach(function (sl, i) {
+      var b = document.createElement('button'); b.type = 'button'; b.className = 'next-peek';
+      if (i < slides.length - 1) {
+        var t = slides[i + 1].querySelector('.slide-title');
+        b.innerHTML = 'Next: ' + (t ? t.textContent : 'more') + ' <span>&rarr;</span>';
+        b.addEventListener('click', function () { goTo(i + 1); });
+      } else {
+        b.innerHTML = 'Back to the first card <span>&#8634;</span>';
+        b.addEventListener('click', function () { goTo(0); });
+      }
+      sl.appendChild(b);
+    });
+    var nextBtn = document.querySelector('.slide-nav.next');
+    if (nextBtn) nextBtn.classList.add('pulse');
+    function stopPulse() { if (nextBtn) nextBtn.classList.remove('pulse'); }
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var peeked = false;
+    function peek() {
+      if (peeked || reduce || slider.scrollLeft > 4) return; peeked = true;
+      slider.scrollTo({ left: 70, behavior: 'smooth' });
+      setTimeout(function () { if (slider.scrollLeft < 120) slider.scrollTo({ left: 0, behavior: 'smooth' }); }, 700);
+    }
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (e, o) { if (e[0].isIntersecting) { setTimeout(peek, 900); o.disconnect(); } }, { threshold: 0.6 }).observe(slider);
+    }
+    slider.addEventListener('scroll', function () { if (slider.scrollLeft > 150) stopPulse(); }, { passive: true });
+    var cue = document.getElementById('scrollCue');
+    function cueCheck() { if (window.scrollY > 120) cue.classList.add('gone'); }
+    window.addEventListener('scroll', cueCheck, { passive: true });
+    cue.addEventListener('click', function () { window.scrollBy({ top: Math.round(window.innerHeight * 0.7), behavior: 'smooth' }); });
+    cueCheck();
   })();
 </script>
 </body>
