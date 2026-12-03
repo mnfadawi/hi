@@ -6,6 +6,8 @@ Usage: python3 tiktok/repair_edit.py tiktok/clips/<plan>.json [long|shorts|all]
 The plan lists pieces of the recording ("from"/"to" in seconds), how fast to play each one,
 an on-screen label, and an optional line for the AI voice. Long videos are 1920x1080;
 Shorts are 1080x1920 crops around the phone ("cx" = the phone's x position in the recording).
+Shorts options: "headline": "ALL CAPS *ORANGE* TEXT" (whole video, top), and "follow": true on a part
+to show the orange FOLLOW + SUBSCRIBE pill while the follow ask is said.
 """
 import json, os, subprocess, sys, tempfile
 import numpy as np
@@ -31,7 +33,7 @@ def atempo(speed):
 
 
 # ---------- overlay images ----------
-def label_png(path, W, H, label, text, sub=None, wide=True):
+def label_png(path, W, H, label, text, sub=None, wide=True, low=None):
     """A step label: orange pill with the step name and a dark box with the text, lower third."""
     img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
@@ -51,7 +53,7 @@ def label_png(path, W, H, label, text, sub=None, wide=True):
         x0, y0 = 70, H - box_h - 90
         cx = x0 + box_w / 2
     else:
-        x0, y0 = (W - box_w) / 2, 330  # near the top, clear of the phone (it sits low in the shot)
+        x0, y0 = (W - box_w) / 2, (low or 330)  # top by default; below the video when a headline is on top
         cx = W / 2
     if label:
         lf = mv.font("Black", int(40 * scale))
@@ -125,8 +127,18 @@ def piece(src, seg, W, H, wide, tmp, idx, tag):
     vwav = os.path.join(tmp, f"v{idx}.wav")
     sf.write(vwav, voice_track(seg.get("voice"), dur), SR)
     ovl = os.path.join(tmp, f"l{idx}.png")
-    if seg.get("text"):
-        label_png(ovl, W, H, seg.get("label"), seg["text"], seg.get("sub"), wide)
+    low = 1360 if seg.get("_headline") else None
+    if seg.get("follow") and not wide:          # the follow ask: orange pill instead of the caption box
+        import talking_clip
+        lay = talking_clip.follow_layer()
+        # move the pill to sit just under the video
+        moved = Image.new("RGBA", (W, H), (0, 0, 0, 0)); moved.paste(lay, (0, (low or 1440) - 1440), lay)
+        if seg.get("text"):                     # still show the words being said, above the pill
+            label_png(ovl, W, H, seg.get("label"), seg["text"], seg.get("sub"), wide, low=(low or 1440) + 190)
+            moved.alpha_composite(Image.open(ovl))
+        moved.save(ovl)
+    elif seg.get("text"):
+        label_png(ovl, W, H, seg.get("label"), seg["text"], seg.get("sub"), wide, low=low)
     else:
         Image.new("RGBA", (W, H), (0, 0, 0, 0)).save(ovl)
     if wide:
@@ -226,6 +238,9 @@ def build(plan, video, src, wide):
     end = json.load(open(os.path.join(mv.HERE, "videos.json")))["end"]
     with tempfile.TemporaryDirectory() as tmp:
         tag = os.path.join(tmp, "tag.png"); tag_png(tag, W, H, wide)
+        if video.get("headline") and not wide:   # big all-caps headline for the whole video
+            import talking_clip
+            t = Image.open(tag).convert("RGBA"); t.alpha_composite(talking_clip.hook_layer(video["headline"])); t.save(tag)
         parts = []
         for i, item in enumerate(video["parts"]):
             if item.get("clip"):
@@ -237,7 +252,7 @@ def build(plan, video, src, wide):
                 card_png(png, W, H, spec, logo=item.get("logo", True))
                 parts.append(card_piece(png, item.get("seconds", 2.5), item.get("voice"), tmp, i))
             else:
-                parts.append(piece(src, item, W, H, wide, tmp, i, tag))
+                parts.append(piece(src, dict(item, _headline=bool(video.get("headline"))), W, H, wide, tmp, i, tag))
         # the shop's end card
         png = os.path.join(tmp, "end.png")
         if wide:
