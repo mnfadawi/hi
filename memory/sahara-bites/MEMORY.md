@@ -44,3 +44,9 @@ Own folder: only Sahara Bites. See `../HOW-TO-WORK-WITH-ME.md` for general rules
 | Sep 2026 | Karak House Coffee pop-up flyer (Lomita, Sep 11–13); no longer sold there |
 | Sep–Oct 2026 | Table signs & booth setup |
 | Jul–Sep 2026 | Dubai luxury chocolate flyer; "How to Pay" table sign |
+
+## Payments (added Dec 3, 2026)
+
+- Links page has a **How to Pay** section (`/links/#pay`): Pay with Square (the website checkout, which lists the order automatically), Pay with Cash App ($HamoushiLushi), Pay with Zelle (Mohamad Fadawi, (424) 362-9312; tap copies the number).
+- Note box: people paying by Cash App or Zelle must write flavor, size, how many and price plus shipping ($6 for 1–3 items, $10 for 4+) in the payment note, then text their name and address. Example: "2 Pistachio 200g, $20 + $6 shipping = $26".
+- Business card has a Zelle row and the same note; contact file and home page FAQ mention Square, Cash App and Zelle. The owner asked for Zelle to be shown publicly.

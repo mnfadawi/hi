@@ -535,6 +535,16 @@
     .soc-cash { background: #00D64F; color: #fff; }
     .soc-tile small { font-size: .62rem; font-weight: 600; opacity: .9; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; padding: 0 4px; }
     .soc-tile { min-width: 0; }
+    .btn-square { background: #fff; color: #140c08; }
+    .btn-square .btn-sub { color: #5a463a; }
+    .btn-cashapp { background: #00D64F; color: #fff; }
+    .btn-zelle { background: #6D1ED4; color: #fff; border: none; font-family: inherit; text-align: left; }
+    .btn-square .ico, .btn-cashapp .ico, .btn-zelle .ico { fill: currentColor; }
+    .pay-note { width: 100%; border: 1.5px dashed #D9AE55; border-radius: 16px; padding: 16px; margin: 2px 0 4px; background: rgba(217,174,85,.08); }
+    .pay-note h4 { color: #D9AE55; font-size: 1rem; font-weight: 800; margin-bottom: 6px; }
+    .pay-note p, .pay-note li { font-size: .88rem; line-height: 1.45; color: rgba(255,255,255,.85); }
+    .pay-note ol { padding-left: 20px; margin: 6px 0; }
+    .pay-note .example { display: block; margin-top: 8px; padding: 9px 11px; border-radius: 10px; background: rgba(0,0,0,.35); font-family: ui-monospace, Menlo, monospace; font-size: .82rem; color: #fff; }
   </style>
 
 <style id="cue-css">
@@ -643,10 +653,10 @@
         <h3 class="slide-title">How to Order</h3>
         <ul class="facts">
           <li><b>Add to cart</b>: pick your flavors &amp; sizes</li>
-          <li><b>Pay securely</b> through Square</li>
+          <li><b>Pay</b> with Square, Cash App or Zelle</li>
           <li><b>We ship it</b> to your door</li>
         </ul>
-        <p class="card-note">Rather text? Send your order to 424-362-9312. All sales are final.</p>
+        <p class="card-note">Rather pay with Cash App or Zelle? <a class="inline-link" href="#pay">See How to Pay</a> and write what you bought in the note. All sales are final.</p>
       </article>
       <article class="slide" aria-label="5 of 5">
         <div class="slide-count">5 / 5</div>
@@ -663,6 +673,36 @@
     </div>
     <div class="dots" id="dots"><button type="button" aria-label="Go to 1"></button><button type="button" aria-label="Go to 2"></button><button type="button" aria-label="Go to 3"></button><button type="button" aria-label="Go to 4"></button><button type="button" aria-label="Go to 5"></button></div>
   </section>
+
+  <div class="section-label" id="pay">How to Pay</div>
+  <div class="links">
+    <a href="../dubai-chocolate/" class="btn btn-square">
+      <span class="btn-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zm1 3v12h12V6H6zm3 3h6v6H9V9z"/></svg></span>
+      <span class="btn-text"><span class="btn-label">Pay with Square</span><span class="btn-sub">Best way &middot; card, Apple Pay, Google Pay, Cash App Pay. Your order is listed for us automatically.</span></span>
+      <span class="btn-arrow">›</span>
+    </a>
+    <a href="https://cash.app/$HamoushiLushi" target="_blank" rel="noopener" class="btn btn-cashapp">
+      <span class="btn-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.6 6.3c1.3.4 2.3 1.1 2.9 1.8l-1.6 1.6c-.6-.6-1.6-1.2-2.8-1.4-1.4-.2-2.6.2-2.6 1.1 0 .8.9 1.1 2.5 1.5 2.3.5 4.3 1.3 4.3 3.7 0 1.9-1.4 3.2-3.5 3.6l-.4 1.8h-2.6l.4-1.8c-1.5-.3-2.8-1-3.7-2l1.6-1.7c.9.9 2.2 1.5 3.5 1.5 1.4 0 2.3-.5 2.3-1.3s-.8-1.1-2.6-1.5c-2.1-.5-4.1-1.2-4.1-3.6 0-1.7 1.3-3 3.3-3.4l.4-1.7h2.6l-.4 1.7z"/></svg></span>
+      <span class="btn-text"><span class="btn-label">Pay with Cash App</span><span class="btn-sub">$HamoushiLushi &middot; add a note (see below)</span></span>
+      <span class="btn-arrow">›</span>
+    </a>
+    <button type="button" class="btn btn-zelle" id="zelleBtn" data-copy="4243629312">
+      <span class="btn-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v3.2L10.6 17H18v3H6v-3.2L13.4 7H6z"/></svg></span>
+      <span class="btn-text"><span class="btn-label">Pay with Zelle</span><span class="btn-sub" id="zelleSub">Mohamad Fadawi &middot; (424) 362-9312 &middot; tap to copy</span></span>
+      <span class="btn-arrow">›</span>
+    </button>
+    <div class="pay-note">
+      <h4>Paying with Cash App or Zelle? Write a note.</h4>
+      <p>In the payment note, tell us exactly what you bought:</p>
+      <ol>
+        <li><b>Flavor</b> and <b>size</b></li>
+        <li><b>How many</b></li>
+        <li><b>Price</b>, plus shipping ($6 for 1&ndash;3 items, $10 for 4 or more)</li>
+      </ol>
+      <span class="example">Example: 2 Pistachio 200g, $20 + $6 shipping = $26</span>
+      <p style="margin-top:10px">Then <a class="inline-link" href="sms:+14243629312?&amp;body=Hi%20Sahara%20Bites!%20I%20just%20paid.%20My%20order%3A%20%0AMy%20name%3A%20%0AShip%20to%3A%20">text us</a> your name and shipping address. Paying with Square? No note needed. Your order is listed for us. All sales are final.</p>
+    </div>
+  </div>
 
   <div class="section-label">Support Us</div>
   <div class="links">
@@ -831,6 +871,17 @@
     window.addEventListener('scroll', cueCheck, { passive: true });
     cue.addEventListener('click', function () { window.scrollBy({ top: Math.round(window.innerHeight * 0.7), behavior: 'smooth' }); });
     cueCheck();
+  })();
+</script>
+<script>
+  (function () {
+    var z = document.getElementById('zelleBtn'), sub = document.getElementById('zelleSub'); if (!z) return;
+    var orig = sub.innerHTML;
+    z.addEventListener('click', function () {
+      var done = function () { sub.innerHTML = 'Number copied! Open your bank app &rarr; Zelle &rarr; paste. Add a note.'; setTimeout(function () { sub.innerHTML = orig; }, 5000); };
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText('4243629312').then(done, function () { sub.innerHTML = 'Zelle: (424) 362-9312 &middot; Mohamad Fadawi'; });
+      else sub.innerHTML = 'Zelle: (424) 362-9312 &middot; Mohamad Fadawi';
+    });
   })();
 </script>
 </body>
