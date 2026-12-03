@@ -172,23 +172,50 @@ def clip_piece(item, W, H, tmp, idx):
     silent audio track so it joins cleanly; the music bed plays under it."""
     out = os.path.join(tmp, f"k{idx:02d}.mp4")
     src = os.path.join(mv.HERE, item["clip"])
-    ff("-ss", str(item.get("from", 0)), "-to", str(item["to"]), "-i", src,
+    a, b = float(item.get("from", 0)), float(item["to"])
+    vf = f"scale={W}:{H}:force_original_aspect_ratio=decrease,pad={W}:{H}:(ow-iw)/2:(oh-ih)/2,fps={mv.FPS},format=yuv420p"
+    if item.get("crop"):                      # e.g. "2098:1180" to trim black side bars first
+        vf = f"crop={item['crop']}," + vf
+    if item.get("audio"):                     # keep the clip's own sound, faded out at the end
+        fade = float(item.get("fade", 0.8))
+        ff("-ss", str(a), "-to", str(b), "-i", src,
+           "-vf", vf + f",fade=t=out:st={b - a - fade / 2:.2f}:d={fade / 2:.2f}",
+           "-af", f"afade=t=out:st={b - a - fade:.2f}:d={fade:.2f},aresample=44100",
+           "-map", "0:v", "-map", "0:a", "-c:v", "libx264", "-preset", "medium", "-crf", "21",
+           "-c:a", "aac", "-b:a", "160k", "-ac", "2", out)
+        return out
+    ff("-ss", str(a), "-to", str(b), "-i", src,
        "-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo",
-       "-vf", f"scale={W}:{H}:force_original_aspect_ratio=decrease,pad={W}:{H}:(ow-iw)/2:(oh-ih)/2,fps={mv.FPS},format=yuv420p",
+       "-vf", vf,
        "-map", "0:v", "-map", "1:a", "-shortest", "-c:v", "libx264", "-preset", "medium", "-crf", "21",
        "-c:a", "aac", "-b:a", "160k", "-ac", "2", out)
     return out
 
 
-def join(parts, out, tmp, music_vol=0.16):
+def dur(p):
+    return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", p],
+                                capture_output=True, text=True).stdout)
+
+
+def join(parts, out, tmp, music_vol=0.16, quiet=()):
+    """quiet: indexes of parts that carry their own music, so the bed is muted under them."""
     import music
     lst = os.path.join(tmp, "list.txt")
     open(lst, "w").write("".join(f"file '{p}'\n" for p in parts))
     total = sum(float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", p],
                                      capture_output=True, text=True).stdout) for p in parts)
     bed = music.make(total, os.path.join(tmp, "music.wav"))
+    vol, t = str(music_vol), 0.0
+    spans = []
+    for i, p in enumerate(parts):
+        d = dur(p)
+        if i in quiet:
+            spans.append(f"between(t,{t - 0.3:.2f},{t + d + 0.3:.2f})")
+        t += d
+    if spans:
+        vol = f"'if({'+'.join(spans)},0,{music_vol})':eval=frame"
     ff("-f", "concat", "-safe", "0", "-i", lst, "-i", bed,
-       "-filter_complex", f"[1:a]volume={music_vol}[m];[0:a][m]amix=inputs=2:duration=first:normalize=0,"
+       "-filter_complex", f"[1:a]volume={vol}[m];[0:a][m]amix=inputs=2:duration=first:normalize=0,"
        "loudnorm=I=-14:TP=-1.5:LRA=11,aresample=44100[a]",
        "-map", "0:v", "-map", "[a]", "-c:v", "libx264", "-preset", "medium", "-crf", "23",
        "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", out)
@@ -223,7 +250,8 @@ def build(plan, video, src, wide):
         if video.get("end_card", True):
             parts.append(card_piece(png, 3.5, None, tmp, 99))
         out = os.path.join(mv.OUT, video["id"] + ".mp4")
-        join(parts, out, tmp, video.get("music", 0.16))
+        quiet = [i for i, it in enumerate(video["parts"]) if it.get("clip") and it.get("audio")]
+        join(parts, out, tmp, video.get("music", 0.16), quiet)
         print("made", os.path.relpath(out, mv.ROOT))
 
 
