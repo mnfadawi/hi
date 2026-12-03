@@ -819,13 +819,18 @@
       pendingY = e.clientY; request();
     });
     rail.addEventListener('pointermove', function (e) { if (grab !== null) { pendingY = e.clientY; request(); } });
-    function endDrag() { grab = null; pendingY = null; rail.classList.remove('dragging'); }
+    function endDrag() { grab = null; pendingY = null; rail.classList.remove('dragging'); dirty = false; measure(); }
     rail.addEventListener('pointerup', endDrag);
     rail.addEventListener('pointercancel', endDrag);
     window.addEventListener('scroll', function () { if (grab === null) request(); }, { passive: true });
-    window.addEventListener('resize', measure);
-    window.addEventListener('load', measure);
-    if (window.ResizeObserver) new ResizeObserver(measure).observe(document.body);
+    // On iPhone the Safari toolbar shrinks/grows while the page scrolls, which changes the screen size.
+    // Re-measuring in the middle of a drag made the page jump back and forth, so while the finger is
+    // down the sizes stay frozen and are measured again only when the finger lets go.
+    var dirty = false;
+    function maybeMeasure() { if (grab !== null) { dirty = true; } else { measure(); } }
+    window.addEventListener('resize', maybeMeasure);
+    window.addEventListener('load', maybeMeasure);
+    if (window.ResizeObserver) new ResizeObserver(maybeMeasure).observe(document.body);
     measure();
 
     // Carousel: dots, arrows, counter
