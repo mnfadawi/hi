@@ -37,8 +37,8 @@ def label_png(path, W, H, label, text, sub=None, wide=True, low=None):
     """A step label: orange pill with the step name and a dark box with the text, lower third."""
     img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
-    scale = 1.0 if wide else 1.25
-    max_w = (W * 0.62) if wide else (W - 160)
+    scale = 0.8 if wide else 1.25           # wide: smaller, so the repair stays visible
+    max_w = (W * 0.42) if wide else (W - 160)
     fnt, lines, size = mv.fit(mv.parse(text), "ExtraBold", int(64 * scale), max_w, 260 * scale)
     widths = [sum(fnt.getlength(w) for w, _ in ln) + fnt.getlength(" ") * (len(ln) - 1) for ln in lines]
     box_w = max(widths) + 70
@@ -50,7 +50,7 @@ def label_png(path, W, H, label, text, sub=None, wide=True, low=None):
         box_w = max(box_w, max(sum(sfnt.getlength(w) for w, _ in ln) + sfnt.getlength(" ") * (len(ln) - 1) for ln in slines) + 70)
     box_h = len(lines) * lh + sub_h + 50
     if wide:
-        x0, y0 = 70, H - box_h - 90
+        x0, y0 = 50, 50 + 76 * scale          # top-left corner, clear of the phone and hands at the bottom
         cx = x0 + box_w / 2
     else:
         x0, y0 = (W - box_w) / 2, (low or 330)  # top by default; below the video when a headline is on top
