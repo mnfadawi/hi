@@ -1,7 +1,6 @@
 # Sahara Bites & Phone ElectriK links pages: chat history
 
-Saved from the Claude Code session that built the Sahara Bites website and the links pages.
-Secret keys and private details are replaced with [REMOVED FOR PRIVACY]. Tool output is left out; only what you wrote and what Claude replied.
+Saved from the Claude Code session (Nov 25 – Dec 3, 2026). Secret keys and private details are replaced with [REMOVED FOR PRIVACY]. Tool output is left out.
 
 ## You
 
@@ -3903,3 +3902,177 @@ I don't want people to make fun of me because it's not professional, or because 
 ## Claude
 
 Those two notices only confirm the merge I already did. Now saving everything. First I'll check where it can safely go:
+
+## Claude
+
+Only the Cloudflare account number is left. It's not a password, but I'll black it out too. Now the **project notes file**: your saved "memory" of everything we built and every rule you gave me:
+
+## Claude
+
+I'll keep the notes off the public website, check the files for any secrets, then save everything to GitHub:
+
+## Claude
+
+Saved to GitHub. Now I'll republish Sahara Bites and confirm the notes and chat history are **not** visible on the public website:
+
+## Claude
+
+Everything is merged, published and saved. Both links pages are live, and your notes and chat history are on GitHub.
+
+**Live right now:**
+- Phone ElectriK links: https://phoneelectrik.com/links
+- Phone ElectriK card: https://phoneelectrik.com/card
+- Sahara Bites links: https://sahara-bites.saharabites.workers.dev/links
+- Sahara Bites card: https://sahara-bites.saharabites.workers.dev/card
+
+I merged the Phone ElectriK changes myself and checked the live page afterward. Sahara Bites was republished and checked too.
+
+**Saved on GitHub** (repo `mnfadawi/hi`, branch `claude/sahara-bites-website-uxgyt4`, folder `project-notes`):
+- **`MEMORY.md`:** your rules and every fact and decision about both businesses, so any future session can read it first.
+- **`chat-history.md`:** this whole conversation, everything you wrote and everything I replied.
+- **The full Sahara Bites website files.**
+
+Your rules are written at the top of the memory file:
+- Do things **for both** pages, but **never mix** the two businesses.
+- The pages are for **NFC chips and QR codes**, so people instantly understand who you are and what you do, and can save, share and order.
+- Keep them **professional, not "AI-looking,"** accurate, and tested.
+
+**Kept separate:**
+- **Phone ElectriK** lives on the `main` branch, which runs phoneelectrik.com.
+- **Sahara Bites** lives only on its own branch, with **0 Phone ElectriK files** in it.
+
+I didn't open a pull request for the Sahara Bites branch, because merging it would put Sahara Bites files into Phone ElectriK's site.
+
+**Privacy:**
+- **The repo is public:** anyone on the internet can read it.
+- **Blacked out in the saved chat:** the secret keys you pasted (Square and Cloudflare), your personal Gmail, your full name and your Cloudflare account number.
+- **The notes aren't on your website:** they only exist on GitHub.
+
+**Not done, and why:**
+- **Your private memory repo (`mnfadawi/claude-memory`):** this session still can't reach it, so `MEMORY.md` on GitHub is your memory instead.
+- **Rewriting the branch's history:** that was blocked as unsafe, so I used a normal merge that erases nothing.
+
+**Two safety steps only you can do:**
+1. In **Cloudflare → API Tokens**, delete the unused token that starts with **cfat_**.
+2. Your Square key was pasted in this chat, so consider making a new one later. If you do, tell me, and I'll put the new key in.
+
+## You
+
+give me the links so I can look at them. I'm not going to do anything. I don't have time and I don't feel like doing it. So you can go ahead and do what you can and use your tools. The 2 safe tips only you can do. I'm not doing those, and you can do them for me if you can. If you can't, oh well. And they're not really going to help or do anything.
+
+## Claude
+
+I'll try the first safety step myself, deleting the unused Cloudflare key:
+
+## Claude
+
+Here are your links:
+
+**Phone ElectriK**
+- Links page (for the NFC keychain): https://phoneelectrik.com/links
+- Business card: https://phoneelectrik.com/card
+- Website: https://phoneelectrik.com
+
+**Sahara Bites**
+- Links page (for the NFC keychain): https://sahara-bites.saharabites.workers.dev/links
+- Business card: https://sahara-bites.saharabites.workers.dev/card
+- Website and shop: https://sahara-bites.saharabites.workers.dev
+
+**Saved notes and chat history:** https://github.com/mnfadawi/hi/tree/claude/sahara-bites-website-uxgyt4/project-notes
+
+**The two safety steps:** I tried, but I can't do either one.
+- **Deleting the old Cloudflare key:** the key this session uses isn't allowed to manage other keys, and Cloudflare refused.
+- **Making a new Square key:** Square only allows that from your account, not from my tools.
+
+Everything works as it is. Those steps only add extra protection, so skipping them doesn't break anything.
+
+## You
+
+Okay, thank you. I got everything. When I have the NFC chips, so I'll do that later, but once I get the actual NFC chip keychain holder, I'm gonna put the links into the NFC chips, and then I'm gonna put them into the keychain and then put the keychain on me. So from now on, anybody asks me, I just tell them to hover their phone over it. But I'm just waiting for the thing to arrive from AliExpress.
+
+## Claude
+
+That's a good plan. When the keychains arrive:
+
+1. **Install a free app** like **NFC Tools** on your phone.
+2. **Write the links:** go to **Write**, then **Add a record**, then **URL**, and paste one link per chip:
+   - Phone ElectriK: `https://phoneelectrik.com/links`
+   - Sahara Bites: `https://sahara-bites.saharabites.workers.dev/links`
+3. **Test each chip:** tap your phone on it and make sure the right page opens.
+4. **Tell them apart:** use two colors, or a small sticker, so you hand over the right one.
+5. **Optional:** after testing, use **Lock tag** in the app so nobody can change it.
+
+**A tip for people with older phones:** if a phone doesn't react to the chip, have them scan the **QR code** on the page from your phone instead.
+
+If anything doesn't work when you set them up, send me a screenshot and I'll help.
+
+## You
+
+Okay, but how do I save it, or where do I save these? So I can always have the QR code and I can find them fast and easy.
+
+## Claude
+
+I'll make you a QR code image for each links page, ready to save to your phone's Photos:
+
+## Claude
+
+I sent you two QR code images above, one for Phone ElectriK and one for Sahara Bites. I scanned both, and each opens the right links page.
+
+**Save them to your phone:**
+1. Tap each image, then the **Share** button, then **Save Image**. They go into your **Photos**.
+2. In Photos, tap the **♡** on each one so they're in your **Favorites** album, easy to find.
+
+**When someone asks:** open Photos, go to **Favorites**, show them the QR code, and they point their camera at it.
+
+**Fastest option:** put the Sahara Bites QR code as your **lock screen photo** at bazaars. Then you just show your phone, no unlocking needed.
+
+These QR codes and the NFC chips open the same links pages. Use whichever one is quicker for the customer.
+
+## You
+
+If I save it to my photos, I take a lot of photos, so the photo is at the beginning now, I find it. But after a week or a month, it might go somewhere and I might lose it, the photo.
+
+## Claude
+
+Use something that doesn't get buried. Here are the best options, from easiest to use:
+
+**1. Put each links page on your Home Screen (best)**
+Each links page already has its own QR code at the bottom, so the page itself is your QR code.
+1. Open the link in **Safari**:
+   - `https://phoneelectrik.com/links`
+   - `https://sahara-bites.saharabites.workers.dev/links`
+2. Tap the **Share** button (square with an arrow), then **Add to Home Screen**, then **Add**.
+3. You'll get an app-like icon for each business. Tap it, scroll to **"Let a Friend Scan This,"** and show the QR code.
+
+It never gets lost, it's always up to date, and the customer sees the whole page too.
+
+**2. Make a photo album just for these**
+In Photos, go to **Albums**, tap **+**, choose **New Album**, and name it **"My QR Codes."** Put both images in it. New photos you take won't push them away, because albums don't fill up with your camera photos.
+
+**3. Favorites**
+Tapping **♡** on a photo keeps it in the **Favorites** album permanently. It only moves if you favorite a lot of other photos.
+
+I'd do **option 1**: two icons on your Home Screen, one tap, and you're ready.
+
+## You
+
+I put it as an app from Safari because you can click share and put it as an app. I put the both links page as an app, and I put the 2 QR codes links page QR codes. I saved them as an album on my phone in my photos.
+
+## Claude
+
+You're all set, and that's the best setup:
+
+- **Home Screen apps:** one tap opens either links page, always up to date, with the QR code at the bottom.
+- **Photo album:** a backup if you're ever offline or the page is slow to load. The QR codes still scan from the photo.
+
+When your NFC keychains arrive, write the same two links on them. Then you'll have three ways to share: the keychain, the Home Screen app, or the photo.
+
+If you ever want to change anything on either page, like prices, products or hours, just tell me. The Home Screen apps, QR codes and NFC chips all update automatically, because they open the same links.
+
+## You
+
+Save everything to the memory into GitHub. The summary, everything that we do, not just in this chat, in any chat.
+
+## Claude
+
+I'll pull the list of all your past chats so the memory covers your other projects too:

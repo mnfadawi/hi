@@ -42,6 +42,16 @@ Everything decided in the Claude Code session (Nov 25 – Dec 3, 2026). Read thi
 
 Header → main buttons (incl. one-tap Save Our Contact) → "Tap / Swipe / Scroll" tip → swipe cards with "Next: …" labels, pulsing arrow and a first-time peek → Support Us (Google review, Share) → Save & Follow (business card, social tiles, website) → "Before you go" (Save Contact · Share · Directions or Order Now) → QR code → footer. A floating "Scroll down for more ↓" shows until the visitor scrolls.
 
+## Owner's phone setup (Dec 3, 2026)
+
+- Both links pages are saved as **Home Screen apps** (Safari → Share → Add to Home Screen). The QR code is at the bottom of each page ("Let a Friend Scan This").
+- Both QR code images (`Phone-ElectriK-QR.png`, `Sahara-Bites-QR.png`, in this folder) are saved in a **photo album** on the owner's phone as a backup.
+- **NFC keychains ordered from AliExpress.** When they arrive, write one link per chip with the NFC Tools app (Write → Add a record → URL), test, label, optionally lock:
+  - Phone ElectriK: https://phoneelectrik.com/links
+  - Sahara Bites: https://sahara-bites.saharabites.workers.dev/links
+- If a link ever changes (e.g. buying saharabites.com), the chips and QR codes must be redone.
+- Summary of all other chats/projects: see `ALL-PROJECTS.md`.
+
 ## Where things are saved
 
 - **Sahara Bites website source + these notes + chat history:** GitHub `mnfadawi/hi`, branch `claude/sahara-bites-website-uxgyt4` (its own history, never merged into Phone ElectriK's `main`).
@@ -50,7 +60,7 @@ Header → main buttons (incl. one-tap Save Our Contact) → "Tap / Swipe / Scro
 
 ## Open items / owner to-dos
 
-- Keys were pasted in chat earlier: delete the unused Cloudflare token that starts with "cfat_". Consider making a new Square access token (then it must be updated in Cloudflare).
+- Keys were pasted in chat earlier. Optional cleanup (owner declined, Claude's tools can't do it): delete the unused Cloudflare token starting with "cfat_"; make a new Square access token and update it in Cloudflare.
 - Optional: buy saharabites.com later (the NFC chip would need rewriting if the link changes).
 - Optional: Google review link for Sahara Bites (from Business Profile → "Ask for reviews").
 - The private repo `mnfadawi/claude-memory` was never reachable from this session; these notes are the memory instead.
