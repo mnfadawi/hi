@@ -445,7 +445,7 @@
     .soc-yt { background: #111; border: 2px solid #ff0000; color: #ff4444; }
     .page { padding-bottom: 110px; }
     /* slim always-visible scroll bar */
-    .scroll-rail { position: fixed; right: 0; top: 8vh; height: 84vh; width: 18px; z-index: 60; touch-action: none; cursor: pointer; }
+    .scroll-rail { position: fixed; right: 0; top: 8vh; height: 84vh; width: 26px; z-index: 60; touch-action: none; cursor: pointer; }
     .scroll-rail::before { content: ''; position: absolute; top: 0; bottom: 0; right: 5px; width: 4px; border-radius: 4px; background: rgba(255,255,255,.14); }
     .scroll-thumb { position: absolute; top: 0; right: 3px; width: 8px; min-height: 48px; border-radius: 8px; background: #F26522; box-shadow: 0 0 10px rgba(242,101,34,.6); will-change: transform; }
     .scroll-rail.dragging .scroll-thumb { width: 10px; right: 2px; background: #ff7a3a; }
@@ -895,19 +895,30 @@
       }
     }
     function request() { if (!ticking) { ticking = true; window.requestAnimationFrame(frame); } }
-    rail.addEventListener('pointerdown', function (e) {
-      e.preventDefault();
+    function startDrag(y) {
       measure();
       var top = railTop + thumbY;
-      grab = (e.clientY >= top && e.clientY <= top + th) ? e.clientY - top : th / 2;
+      grab = (y >= top && y <= top + th) ? y - top : th / 2;
       rail.classList.add('dragging');
-      rail.setPointerCapture(e.pointerId);
-      pendingY = e.clientY; request();
+      pendingY = y; request();
+    }
+    function moveDrag(y) { if (grab !== null) { pendingY = y; request(); } }
+    function endDrag() { if (grab === null) return; grab = null; pendingY = null; rail.classList.remove('dragging'); dirty = false; measure(); }
+    // Finger (iPhone/Android): touch events with preventDefault, so the phone does NOT also scroll the
+    // page on its own under the finger. On iPhone that native scroll went the opposite way and fought
+    // the bar, which made the page jump back and forth.
+    rail.addEventListener('touchstart', function (e) { e.preventDefault(); startDrag(e.touches[0].clientY); }, { passive: false });
+    rail.addEventListener('touchmove', function (e) { e.preventDefault(); moveDrag(e.touches[0].clientY); }, { passive: false });
+    rail.addEventListener('touchend', endDrag);
+    rail.addEventListener('touchcancel', endDrag);
+    // Mouse / pen on computers
+    rail.addEventListener('pointerdown', function (e) {
+      if (e.pointerType === 'touch') return;
+      e.preventDefault(); rail.setPointerCapture(e.pointerId); startDrag(e.clientY);
     });
-    rail.addEventListener('pointermove', function (e) { if (grab !== null) { pendingY = e.clientY; request(); } });
-    function endDrag() { grab = null; pendingY = null; rail.classList.remove('dragging'); dirty = false; measure(); }
+    rail.addEventListener('pointermove', function (e) { if (e.pointerType !== 'touch') moveDrag(e.clientY); });
     rail.addEventListener('pointerup', endDrag);
-    rail.addEventListener('pointercancel', endDrag);
+    rail.addEventListener('pointercancel', function (e) { if (e.pointerType !== 'touch') endDrag(); });
     window.addEventListener('scroll', function () { if (grab === null) request(); }, { passive: true });
     // On iPhone the Safari toolbar shrinks/grows while the page scrolls, which changes the screen size.
     // Re-measuring in the middle of a drag made the page jump back and forth, so while the finger is
