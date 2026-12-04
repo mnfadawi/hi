@@ -8,6 +8,11 @@ and Instagram algorithms, from what works for repair shops, and from the shop's 
   The same message as a text/AI-voice video: about 400 views. **Real face and real repairs win.**
 - Half the viewers left in the first 3 seconds; average watch time was 9 seconds of 37.
   **The first 2–3 seconds decide everything.**
+- iPhone 17 Pro Reel (57, AI voice, 53 s): 558 views (275 IG + 283 FB), above the account's typical reel,
+  10 likes, 2 reposts, but **skip rate 71.6%**, avg watch 6 s, 0 comments/shares/saves/follows.
+  Causes: wide shot (phone small in a strip), long AI-voice first sentence, no comment/share ask said in the video.
+  Fixes: **owner's real voice/face for the hook**, close-up of the damage filling the screen in second 0,
+  shorter first line, say the comment question and share ask in the video, keep Reels near 30 s until retention improves.
 - Instagram is ahead (local audience, shares). TikTok and YouTube Shorts are still testing the account:
   they need short videos, daily posting and time.
 
