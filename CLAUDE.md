@@ -21,6 +21,10 @@ Website: phoneelectrik.com (GitHub Pages, deployed from `main`).
   apply what works on the brother's TikTok @om.aarr1 (bold all-caps headline the whole video, question/money/number hook,
   problem in 0–2 s, fast cuts, posting often; hits of 14–39K views) AND what research says, to maximize views, followers
   and going viral. Say briefly which parts come from each. If they conflict, follow research and explain.
+- **The goal of everything:** max followers, views, likes, comments, shares, going viral, AND walk-ins, so people
+  come in saying "I saw you on TikTok/Instagram". For recognition: the same faces and storefront often, the same opening
+  line ("Phone ElectriK in Torrance"), the same orange/black look and covers, the shop sign or counter in videos,
+  and an "As seen on TikTok & Instagram" sign in the store. Ask every customer "How did you hear about us?" to measure it.
 - Never share the owner's email or personal details with outside services.
 
 ## Videos (details in tiktok/PLAYBOOK.md)
