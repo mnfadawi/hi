@@ -12,10 +12,10 @@ Website: phoneelectrik.com (GitHub Pages, deployed from `main`).
 - **Ask the owner before editing or changing anything.** When editing, add rather than remove. Never delete posted videos.
 - Professional, never jokey. Say "we" / "the store", not "I".
 - No deals, sales, discounts, "free", or holiday hours. Holiday content is general, with no religious wording.
-- No DIY repair tips (the goal is to bring people into the shop). Never say "clean" for charging ports. No Facebook.
+- No DIY repair tips (the goal is to bring people into the shop). Never say "clean" for charging ports. No Facebook: Instagram already auto-posts to Facebook, so nothing separate is made for it.
 - **Never promise a repair time.** Laptops, Apple Watch, iPad and consoles vary from same day to a week or more: "Timing depends on the device and the part."
 - **Prices:** sometimes given by phone, sometimes the customer must come in. Say "it depends," never promise either.
-- **Comment replies:** short, generic, professional. Neutral emojis only (🙏👍🔧📱): no ❤️🥰😍🌹, no GIFs or stickers.
+- **Comment screenshots:** for each comment, say reply by text, reply with a video (Reel/TikTok video reply for good questions, doubters, requests), or no reply. Text replies are short, generic, professional. Neutral emojis only (🙏👍🔧📱): no ❤️🥰😍🌹, no GIFs or stickers.
 - **Research decides, not the owner's guess.** When the owner says "make it short", "plain", "I think…", that is only their idea. Research it first and make it the way the research says, even if that's different. Then explain why, simply.
 - **Every task = brother's style + research.** For anything made (video, caption, cover, title, description, post plan),
   apply what works on the brother's TikTok @om.aarr1 (bold all-caps headline the whole video, question/money/number hook,
