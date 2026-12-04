@@ -34,3 +34,9 @@ Own folder: only Phone ElectriK. See `../HOW-TO-WORK-WITH-ME.md` for general rul
 | Jun 2026 | Instagram & TikTok bios; QR code for location/ratings |
 | May 2026 | Cracked-screen display mockup; AI phone answering research |
 | May–Jul 2026 | Full website built and published (services, policies, contact, reviews, card, links, flyers, TV display) |
+
+## Warranty & diagnosis wording (Dec 4, 2026, PR #43, live)
+
+- Links page Warranty & Quotes card: only "90-day warranty on parts we replace" + "Keep your receipt to claim it". The 30-day special-order line was removed at the owner's request.
+- Diagnosis (owner's process): for a black screen, won't turn on, got wet, or unknown problems, the device is taken in for diagnosis; it takes 2–3 hours to find the problem; the shop says whether it's repairable or not and the price; the customer decides to fix it or not, no pressure; a diagnosis fee applies (amount not set on the site).
+- Still saying "30-day warranty on special/custom order parts": policies.html and services.html (not changed; owner only asked about the links page).
