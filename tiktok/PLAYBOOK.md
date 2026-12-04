@@ -129,6 +129,15 @@ Modeled on what works on @om.aarr1 (14–39K-view hits), made better with real r
   repair photo in the bottom half. Example: `out/57-iphone17pro-instagram-cover.jpg`.
 - Owner did NOT like: before/after cards, the Apple-logo shot, light backgrounds, busy layouts.
 
+## Comment-reply videos (owner idea, research supports it)
+- On some comments (not all), hold the comment → "Reply with video" (TikTok) / "Reply with Reel" (Instagram).
+  The comment shows as a sticker, so it doubles as the headline.
+- Pick comments that are questions or doubts many people have ("Can this be fixed?", "Is it worth fixing?",
+  "Do you fix Samsung?"), or a funny or skeptical comment answered with proof (show the repair).
+- 15–30 s, answer in the first 2 s, show the phone or repair, say "Phone ElectriK in Torrance", and end with a question.
+- Same rules: no prices, no time promises, no DIY tips, professional. Never show personal info from the commenter.
+- Research: TikTok's own feature and guides; Buffer found replying to comments goes with ~21% more engagement (correlational).
+
 ## Every caption
 - First line starts with **📍Torrance** (added automatically if the hook doesn't name it), then the hook or a question.
 - Instagram/TikTok: exactly 5 hashtags: 2 about the topic + #torrance #southbay #phonerepair.
