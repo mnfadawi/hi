@@ -43,6 +43,6 @@ Own folder: only Phone ElectriK. See `../HOW-TO-WORK-WITH-ME.md` for general rul
 
 ## 2026-12-04 — Warranty + diagnosis (links page and website)
 - Warranty: only **90 days** on parts we replace. The 30-day special-order line was removed everywhere (links, services, policies).
-- Diagnosis: phone got wet, black screen, won't turn on, or a problem nobody can find. We take 2–3 hours, say if it's repairable or not and the price. Customer decides, no pressure. A diagnosis fee applies (amount not on the site yet; owner can give it).
+- Diagnosis: phone got wet, black screen, won't turn on, or a problem nobody can find. We take 2–3 hours, say if it's repairable or not and the price. Customer decides, no pressure. A diagnosis fee applies. Owner wants NO prices anywhere (no fee amount, no repair prices) on the site or links page.
 - Free quotes still apply when the problem is clear just by looking.
 - Live via PRs #43, #44 (links) and #45 (website).
