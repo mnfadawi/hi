@@ -17,6 +17,10 @@ Website: phoneelectrik.com (GitHub Pages, deployed from `main`).
 - **Prices:** sometimes given by phone, sometimes the customer must come in. Say "it depends," never promise either.
 - **Comment replies:** short, generic, professional. Neutral emojis only (🙏👍🔧📱): no ❤️🥰😍🌹, no GIFs or stickers.
 - **Research decides, not the owner's guess.** When the owner says "make it short", "plain", "I think…", that is only their idea. Research it first and make it the way the research says, even if that's different. Then explain why, simply.
+- **Every task = brother's style + research.** For anything made (video, caption, cover, title, description, post plan),
+  apply what works on the brother's TikTok @om.aarr1 (bold all-caps headline the whole video, question/money/number hook,
+  problem in 0–2 s, fast cuts, posting often; hits of 14–39K views) AND what research says, to maximize views, followers
+  and going viral. Say briefly which parts come from each. If they conflict, follow research and explain.
 - Never share the owner's email or personal details with outside services.
 
 ## Videos (details in tiktok/PLAYBOOK.md)
