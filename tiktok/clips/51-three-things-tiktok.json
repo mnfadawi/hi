@@ -1,0 +1,109 @@
+{
+ "id": "51-three-things-tiktok",
+ "source": "raw/50-three-things.mov",
+ "music": 0.14,
+ "segments": [
+  [
+   7.2,
+   12.0
+  ],
+  [
+   13.5,
+   15.0
+  ],
+  [
+   17.7,
+   24.9
+  ],
+  [
+   25.2,
+   31.5
+  ],
+  [
+   35.7,
+   36.6
+  ],
+  [
+   38.1,
+   45.8
+  ],
+  [
+   83.4,
+   85.6
+  ]
+ ],
+ "captions": [
+  [
+   7.2,
+   8.6,
+   "Here are *3 things*"
+  ],
+  [
+   8.6,
+   12.0,
+   "I would *never do* with a phone or a device."
+  ],
+  [
+   13.5,
+   15.0,
+   "*First* thing:",
+   "1"
+  ],
+  [
+   17.7,
+   21.0,
+   "I would never take my phone into the *shower*",
+   "1"
+  ],
+  [
+   21.0,
+   24.9,
+   "or near any liquid: *water, milk,* or anything else.",
+   "1"
+  ],
+  [
+   25.2,
+   26.0,
+   "*Two:*",
+   "2"
+  ],
+  [
+   26.0,
+   29.4,
+   "I would never use a *cheap charger* from a gas station or *7-Eleven,*",
+   "2"
+  ],
+  [
+   29.4,
+   31.5,
+   "or any cheap charger from any place.",
+   "2"
+  ],
+  [
+   35.7,
+   36.6,
+   "*Third:*",
+   "3"
+  ],
+  [
+   38.1,
+   40.5,
+   "I would never keep using my phone,",
+   "3"
+  ],
+  [
+   40.5,
+   45.8,
+   "or keep holding it while it's *hot or overheating,*",
+   "3"
+  ],
+  [
+   83.4,
+   85.6,
+   "Come by *Phone ElectriK* in Torrance."
+  ]
+ ],
+ "hook": "3 things a phone repair tech would *NEVER* do",
+ "hook_seconds": 3.5,
+ "end_seconds": 2.0
+}

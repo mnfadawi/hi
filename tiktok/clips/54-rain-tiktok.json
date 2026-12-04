@@ -1,0 +1,175 @@
+{
+ "id": "54-rain-tiktok",
+ "source": "raw/rainwater.mov",
+ "smooth_cuts": true,
+ "punch_in": 1.12,
+ "music": 0.1,
+ "segments": [
+  [
+   0.4,
+   3.3
+  ],
+  [
+   4.18,
+   6.48
+  ],
+  [
+   17.22,
+   20.9
+  ],
+  [
+   21.52,
+   26.22
+  ],
+  [
+   26.68,
+   30.88
+  ],
+  [
+   59.36,
+   66.0
+  ],
+  [
+   83.9,
+   90.26
+  ],
+  [
+   92.14,
+   93.16
+  ],
+  [
+   97.02,
+   97.72
+  ],
+  [
+   99.12,
+   104.12
+  ],
+  [
+   105.38,
+   109.46
+  ],
+  [
+   110.9,
+   118.24
+  ],
+  [
+   144.52,
+   150.4
+  ],
+  [
+   151.28,
+   154.34
+  ]
+ ],
+ "captions": [
+  [
+   0.4,
+   3.3,
+   "*Torrance,* this rain is crazy right now."
+  ],
+  [
+   4.18,
+   6.48,
+   "I'm *Mohammed Fadawi* with *Phone ElectriK.*"
+  ],
+  [
+   17.22,
+   20.9,
+   "Your phone is water *resistant,* not *waterproof.*"
+  ],
+  [
+   21.52,
+   23.9,
+   "What that means is water resistant means"
+  ],
+  [
+   23.9,
+   26.22,
+   "it could handle *splashes* of water, a little water,"
+  ],
+  [
+   26.68,
+   30.88,
+   "but *don't drop it in water* or sink it in water."
+  ],
+  [
+   59.36,
+   62.2,
+   "So keep it *in your pocket* or in a bag in the rain."
+  ],
+  [
+   62.2,
+   66.0,
+   "Do not let it get *near the water*, and do not use it in the water."
+  ],
+  [
+   83.9,
+   86.0,
+   "And if it *already got wet,*"
+  ],
+  [
+   86.0,
+   88.3,
+   "or the rain already hit it, or you *dropped it in water,*"
+  ],
+  [
+   88.3,
+   90.26,
+   "whether it's rain or something else,"
+  ],
+  [
+   92.14,
+   93.16,
+   "*don't put it in rice.*"
+  ],
+  [
+   97.02,
+   97.72,
+   "*Water damage*"
+  ],
+  [
+   99.12,
+   104.12,
+   "can show up *days later,* even if your phone *seems fine.*"
+  ],
+  [
+   105.38,
+   109.46,
+   "So bring your phone *as soon as possible* to *Phone ElectriK* in Torrance."
+  ],
+  [
+   110.9,
+   112.2,
+   "The sooner we check the phone,"
+  ],
+  [
+   112.2,
+   115.9,
+   "the sooner your phone gets the *chance of working,*"
+  ],
+  [
+   115.9,
+   118.24,
+   "and the sooner we're able to *salvage it.*"
+  ],
+  [
+   144.52,
+   146.9,
+   "Stay safe and *send this video* to someone"
+  ],
+  [
+   146.9,
+   150.4,
+   "so they can tell their *loved ones* or their friends or people"
+  ],
+  [
+   151.28,
+   154.34,
+   "to *keep their phone dry* and to bring it to us if anything happens."
+  ]
+ ],
+ "hook": "Torrance: your phone is *NOT* waterproof",
+ "hook_seconds": 3.0,
+ "end_seconds": 2.0
+}

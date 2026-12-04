@@ -1,0 +1,372 @@
+{
+  "source": "raw/17pro-screen.mov",
+  "videos": [
+    {
+      "id": "46-iphone17pro-full-youtube",
+      "kind": "long",
+      "parts": [
+        {
+          "from": 0.5,
+          "to": 4.5,
+          "label": "BEFORE",
+          "text": "iPhone 17 Pro with a *broken screen*",
+          "voice": "This iPhone 17 Pro came in with a broken screen. Let's fix it."
+        },
+        {
+          "from": 579,
+          "to": 584,
+          "label": "AFTER",
+          "text": "*Good as new*",
+          "voice": "Here's how it turned out."
+        },
+        {
+          "clip": "assets/outro/ScreenRecording_08-28-2026 16-16-21_1.mov",
+          "from": 0,
+          "to": 5,
+          "audio": true,
+          "fade": 0.8,
+          "crop": "2098:1180",
+          "note": "owner's neon logo intro, first 5s with its music"
+        },
+        {
+          "card": true,
+          "seconds": 2.6,
+          "lines": [
+            [
+              "iPhone 17 Pro *Screen Replacement*",
+              "Black",
+              96,
+              "white"
+            ],
+            [
+              "Phone ElectriK · Torrance, CA",
+              "SemiBold",
+              48,
+              "muted"
+            ]
+          ],
+          "voice": "iPhone 17 Pro screen replacement, at Phone ElectriK in Torrance."
+        },
+        {
+          "from": 0,
+          "to": 28,
+          "speed": 2,
+          "label": "STEP 1",
+          "text": "Remove the *bottom screws* & loosen the screen",
+          "voice": "Step one. Remove the bottom screws, and loosen the screen."
+        },
+        {
+          "from": 28,
+          "to": 62,
+          "speed": 2,
+          "label": "STEP 2",
+          "text": "Carefully *open the phone*",
+          "voice": "Step two. Carefully open the phone."
+        },
+        {
+          "from": 62,
+          "to": 160,
+          "speed": 3,
+          "label": "STEP 3",
+          "text": "Disconnect & remove the *broken screen*",
+          "voice": "Step three. Disconnect, and remove the broken screen."
+        },
+        {
+          "from": 160,
+          "to": 186,
+          "speed": 4,
+          "ambient": 0,
+          "label": "STEP 4",
+          "text": "Install the *new screen*",
+          "voice": "Step four. Install the new screen."
+        },
+        {
+          "from": 186,
+          "to": 470,
+          "speed": 4,
+          "label": "STEP 4",
+          "text": "Install the *new screen*"
+        },
+        {
+          "from": 470,
+          "to": 520,
+          "speed": 2,
+          "label": "STEP 5",
+          "text": "Close it up & *power on*",
+          "voice": "Step five. Close it up, and power it on."
+        },
+        {
+          "from": 520,
+          "to": 530,
+          "label": "IT'S ALIVE",
+          "text": "There's the *Apple logo!*",
+          "voice": "And there's the Apple logo."
+        },
+        {
+          "from": 530,
+          "to": 548,
+          "speed": 3,
+          "label": "STEP 6",
+          "text": "Final *check* inside"
+        },
+        {
+          "from": 563,
+          "to": 588,
+          "label": "TESTING",
+          "text": "Display & touch *working perfectly*",
+          "voice": "Testing the display and touch. Working perfectly."
+        },
+        {
+          "from": 588,
+          "to": 615,
+          "speed": 3,
+          "label": "STEP 7",
+          "text": "Screws back in. *Done!*",
+          "voice": "Screws back in, and done."
+        },
+        {
+          "card": true,
+          "seconds": 3.2,
+          "logo": false,
+          "lines": [
+            [
+              "*Subscribe* for more real repairs",
+              "Black",
+              96,
+              "white"
+            ],
+            [
+              "New repairs from our shop in Torrance, CA",
+              "SemiBold",
+              48,
+              "muted"
+            ]
+          ],
+          "voice": "If you like watching phones come back to life, subscribe for more real repairs."
+        },
+        {
+          "clip": "assets/outro/youtube-outro-fixed.mp4",
+          "from": 0,
+          "to": 8,
+          "note": "animated outro with @PhoneElectrik handle"
+        }
+      ],
+      "music": 0.16,
+      "end_card": false
+    },
+    {
+      "id": "47-iphone17pro-teaser",
+      "kind": "short",
+      "music": 0.18,
+      "end_card": false,
+      "parts": [
+        {
+          "from": 0.5,
+          "to": 4.5,
+          "text": "This iPhone 17 Pro came in *broken*",
+          "voice": "This iPhone 17 Pro came in with a broken screen."
+        },
+        {
+          "from": 4,
+          "to": 62,
+          "speed": 8,
+          "text": "So we *opened it up*…",
+          "voice": "So we opened it up,"
+        },
+        {
+          "from": 62,
+          "to": 160,
+          "speed": 12,
+          "text": "Took out the *broken screen*…",
+          "voice": "took out the broken screen,"
+        },
+        {
+          "from": 186,
+          "to": 470,
+          "speed": 25,
+          "ambient": 0,
+          "text": "Put in a *brand-new screen*…",
+          "voice": "and put in a brand new screen."
+        },
+        {
+          "from": 470,
+          "to": 519,
+          "speed": 4,
+          "text": "Now the *moment of truth*…",
+          "voice": "Now, the moment of truth."
+        },
+        {
+          "card": true,
+          "seconds": 3.6,
+          "lines": [
+            [
+              "Will it *turn back on?*",
+              "Black",
+              104,
+              "white"
+            ],
+            [
+              "Watch the full repair on *YouTube*",
+              "ExtraBold",
+              66,
+              "white"
+            ],
+            [
+              "*Phone ElectriK* · link in bio",
+              "SemiBold",
+              50,
+              "muted"
+            ]
+          ],
+          "voice": "Will it turn back on? Watch the full repair on our YouTube channel. Link in bio."
+        }
+      ]
+    },
+    {
+      "id": "56-iphone17pro-tiktok-shorts",
+      "kind": "short",
+      "music": 0.18,
+      "end_card": false,
+      "headline": "CAN THIS *IPHONE 17 PRO* BE SAVED?",
+      "note": "TikTok + YouTube Shorts (same video), new standard",
+      "parts": [
+        {
+          "from": 0.5,
+          "to": 4.5,
+          "text": "This iPhone 17 Pro came in with a *broken screen*, here at *Phone ElectriK* in Torrance.",
+          "voice": "This iPhone 17 Pro came in with a broken screen, here at Phone ElectriK in Torrance."
+        },
+        {
+          "from": 4,
+          "to": 62,
+          "speed": 16,
+          "ambient": 0.05,
+          "text": "Let's *fix it*.",
+          "voice": "Let's fix it."
+        },
+        {
+          "from": 62,
+          "to": 160,
+          "speed": 25,
+          "ambient": 0,
+          "text": "First, the *broken screen* comes out.",
+          "voice": "First, the broken screen comes out."
+        },
+        {
+          "from": 186,
+          "to": 470,
+          "speed": 60,
+          "ambient": 0,
+          "follow": true,
+          "text": "Follow and subscribe so you don't miss the next one.",
+          "voice": "Follow and subscribe so you don't miss the next one."
+        },
+        {
+          "from": 470,
+          "to": 519,
+          "speed": 10,
+          "ambient": 0,
+          "text": "New screen in. Now, the *moment of truth*.",
+          "voice": "New screen in. Now, the moment of truth."
+        },
+        {
+          "from": 520,
+          "to": 524,
+          "text": "And there's the *Apple logo*!",
+          "voice": "And there's the Apple logo."
+        },
+        {
+          "from": 563,
+          "to": 570,
+          "speed": 1.5,
+          "text": "*Working perfectly.* Follow, like, comment, share, and subscribe.",
+          "voice": "Working perfectly. Follow, like, comment, share, and subscribe."
+        }
+      ]
+    },
+    {
+      "id": "57-iphone17pro-instagram",
+      "kind": "short",
+      "music": 0.18,
+      "end_card": false,
+      "headline": "CAN THIS *IPHONE 17 PRO* BE SAVED?",
+      "note": "Instagram Reels version, new standard",
+      "parts": [
+        {
+          "from": 0.5,
+          "to": 4.5,
+          "text": "This iPhone 17 Pro came in with a *broken screen*, here at *Phone ElectriK* in Torrance.",
+          "voice": "This iPhone 17 Pro came in with a broken screen, here at Phone ElectriK in Torrance."
+        },
+        {
+          "from": 579,
+          "to": 583,
+          "text": "Here's how it *turned out*.",
+          "voice": "Here's how it turned out."
+        },
+        {
+          "from": 0,
+          "to": 62,
+          "speed": 12,
+          "ambient": 0.05,
+          "text": "First, we remove the screws and *open the phone*.",
+          "voice": "First, we remove the screws and open the phone."
+        },
+        {
+          "from": 62,
+          "to": 160,
+          "speed": 16,
+          "ambient": 0.05,
+          "text": "Then we disconnect and remove the *broken screen*.",
+          "voice": "Then we disconnect and remove the broken screen."
+        },
+        {
+          "from": 160,
+          "to": 186,
+          "speed": 5,
+          "ambient": 0.05,
+          "follow": true,
+          "text": "Follow and subscribe so you don't miss the next one.",
+          "voice": "Follow and subscribe so you don't miss the next one."
+        },
+        {
+          "from": 186,
+          "to": 470,
+          "speed": 50,
+          "ambient": 0,
+          "text": "Next, the *new screen* goes in.",
+          "voice": "Next, the new screen goes in."
+        },
+        {
+          "from": 470,
+          "to": 519,
+          "speed": 8,
+          "ambient": 0.05,
+          "text": "We close it up, and *power it on*.",
+          "voice": "We close it up, and power it on."
+        },
+        {
+          "from": 520,
+          "to": 524,
+          "text": "And there's the *Apple logo*!",
+          "voice": "And there's the Apple logo."
+        },
+        {
+          "from": 563,
+          "to": 573,
+          "speed": 1.5,
+          "text": "Testing the display and touch. *Working perfectly.*",
+          "voice": "Testing the display and touch. Working perfectly."
+        },
+        {
+          "from": 588,
+          "to": 615,
+          "speed": 6,
+          "ambient": 0.05,
+          "text": "Follow, like, comment, share, and *subscribe* for more repairs.",
+          "voice": "Follow, like, comment, share, and subscribe for more repairs."
+        }
+      ]
+    }
+  ]
+}

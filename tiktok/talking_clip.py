@@ -1,0 +1,182 @@
+#!/usr/bin/env python3
+"""Turn a real phone-recorded clip into a branded post: on-screen captions timed to the speech,
+the Torrance/walk-ins tag at the top, and the shop's end card at the end.
+
+Usage: python3 tiktok/talking_clip.py clip.json
+clip.json: {"id": "...", "source": "path/to/raw.mov", "start": 0.4, "end": 55.6,
+            (or "segments": [[0.6, 7.8], [9.0, 16.9], ...] to keep only those pieces),
+            "captions": [[start_sec, end_sec, "text with *orange* words"], ...],
+            "hook": "HEADLINE", "hook_seconds": "all" (house style: headline on screen the whole video),
+            "follow": [[8, 11], [24, 27]] (seconds of the finished video when the follow/subscribe pill shows)}
+"""
+import json, os, subprocess, sys
+import numpy as np
+from PIL import Image, ImageDraw
+import make_videos as mv
+
+W, H, FPS = mv.W, mv.H, mv.FPS
+
+
+def caption_layer(text, label=None):
+    """A dark rounded box with big white text, orange for *starred* words, sitting at chest height."""
+    layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    words = mv.parse(text)
+    fnt, lines, size = mv.fit(words, "ExtraBold", 84, W - 220, 360)
+    line_h = size * 1.15
+    box_h = len(lines) * line_h + 60
+    top = 1180
+    d = ImageDraw.Draw(layer)
+    widths = [sum(fnt.getlength(w) for w, _ in ln) + fnt.getlength(" ") * (len(ln) - 1) for ln in lines]
+    bw = max(widths) + 80
+    d.rounded_rectangle((W / 2 - bw / 2, top, W / 2 + bw / 2, top + box_h), 28, fill=(17, 17, 17, 200))
+    mv.draw_lines(layer, lines, fnt, size, W / 2, top + 26, 10, line_gap=1.15)
+    if label:  # big orange number/label above the caption, e.g. "1"
+        lf = mv.font("Black", 110)
+        lw = lf.getlength(label)
+        d.rounded_rectangle((W / 2 - lw / 2 - 40, top - 170, W / 2 + lw / 2 + 40, top - 24), 30, fill=mv.ORANGE)
+        d.text((W / 2 - lw / 2, top - 168), label, font=lf, fill=mv.WHITE)
+    return layer
+
+
+def hook_layer(text):
+    """A big headline across the upper part of the screen for the first seconds (the scroll-stopper)."""
+    layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    fnt, lines, size = mv.fit(mv.parse(text), "Black", 96, W - 140, 420)
+    lh = size * 1.12
+    widths = [sum(fnt.getlength(w) for w, _ in ln) + fnt.getlength(" ") * (len(ln) - 1) for ln in lines]
+    bw, bh = max(widths) + 80, len(lines) * lh + 56
+    top = 250
+    d = ImageDraw.Draw(layer)
+    d.rounded_rectangle((W / 2 - bw / 2, top, W / 2 + bw / 2, top + bh), 30, fill=(255, 255, 255, 240))
+    mv.draw_lines(layer, lines, fnt, size, W / 2, top + 26, 10, color=(17, 17, 17), line_gap=1.12)
+    return layer
+
+
+def follow_layer(text="FOLLOW + SUBSCRIBE", sub="for more repair tips"):
+    """An orange pill asking people to follow, shown for a few seconds mid-video and before the end card.
+    Sits above the bottom area the apps cover with their own buttons and text."""
+    layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    f, fs = mv.font("Black", 64), mv.font("Bold", 40)
+    bw = max(f.getlength(text), fs.getlength(sub)) + 100
+    top = 1440
+    d.rounded_rectangle((W / 2 - bw / 2, top, W / 2 + bw / 2, top + 150), 40, fill=mv.ORANGE)
+    d.text((W / 2 - f.getlength(text) / 2, top + 16), text, font=f, fill=mv.WHITE)
+    d.text((W / 2 - fs.getlength(sub) / 2, top + 92), sub, font=fs, fill=mv.WHITE)
+    return layer
+
+
+def top_tag():
+    layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    tf = mv.font("Bold", 34)
+    tag = "PHONE ELECTRIK  ·  TORRANCE  ·  WALK-INS WELCOME"
+    tw = tf.getlength(tag)
+    d.rounded_rectangle((W / 2 - tw / 2 - 26, 120, W / 2 + tw / 2 + 26, 186), 33, fill=(17, 17, 17, 190))
+    d.text((W / 2 - tw / 2, 132), tag, font=tf, fill=mv.WHITE)
+    return layer
+
+
+def main(cfg_path):
+    cfg = json.load(open(cfg_path))
+    os.makedirs(mv.OUT, exist_ok=True)
+    out = os.path.join(mv.OUT, cfg["id"] + ".mp4")
+    tag = top_tag()
+    caps = [(c[0], c[1], caption_layer(c[2], c[3] if len(c) > 3 else None)) for c in cfg["captions"]]
+
+    # 1) the talking part(s): each kept piece of the recording, with overlays and cleaned-up audio.
+    #    "segments" lists the [start, end] pieces to keep (repeats and stumbles left out); captions use
+    #    the recording's own times, so they stay on the words they belong to.
+    pieces = []
+    hook = hook_layer(cfg["hook"]) if cfg.get("hook") else None
+    hook_secs = cfg.get("hook_seconds", 3.0)
+    if hook_secs == "all":  # house style: the headline stays at the top for the whole video
+        hook_secs = float("inf")
+    # "follow": [[start, end], ...] in output seconds: when the follow/subscribe pill shows
+    follow = follow_layer() if cfg.get("follow") else None
+    follow_at = cfg.get("follow") or []
+    out_n = 0  # frames written so far across all pieces
+    for k, (start, end) in enumerate(cfg.get("segments") or [[cfg["start"], cfg["end"]]]):
+        talk = f"{out}.talk{k}.mp4"
+        smooth = cfg.get("smooth_cuts")
+        # Smooth cuts: every other piece is framed slightly closer ("punch-in"), so a cut reads as a camera
+        # change instead of a jump, and each piece's audio fades in/out over a few ms so cuts don't click.
+        z = cfg.get("punch_in", 1.12) if smooth and k % 2 == 1 else 1.0
+        zoom = (f",scale={int(W * z) // 2 * 2}:{int(H * z) // 2 * 2},crop={W}:{H}:{(int(W * z) // 2 * 2 - W) // 2}:"
+                f"{int((int(H * z) // 2 * 2 - H) * 0.38)}") if z > 1 else ""
+        dur = end - start
+        afx = ("highpass=f=80,afftdn=nf=-25," + f"afade=t=in:d=0.03,afade=t=out:st={max(dur - 0.05, 0):.3f}:d=0.05,aresample=44100"
+               if smooth else "highpass=f=80,afftdn=nf=-25,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=44100")
+        reader = subprocess.Popen(
+            ["ffmpeg", "-loglevel", "error", "-ss", str(start), "-to", str(end), "-i", cfg["source"],
+             "-vf", f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H}{zoom},fps={FPS}",
+             "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
+        writer = subprocess.Popen(
+            ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
+             "-r", str(FPS), "-i", "-", "-ss", str(start), "-to", str(end), "-i", cfg["source"],
+             "-map", "0:v", "-map", "1:a", "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p",
+             "-af", afx, "-ac", "2",
+             "-c:a", "aac", "-b:a", "160k", "-shortest", talk], stdin=subprocess.PIPE)
+        n = 0
+        frame_bytes = W * H * 3
+        while True:
+            buf = reader.stdout.read(frame_bytes)
+            if len(buf) < frame_bytes:
+                break
+            t = start + n / FPS  # time in the original recording
+            img = Image.frombuffer("RGB", (W, H), buf).convert("RGBA")
+            img.alpha_composite(tag)
+            if hook is not None and out_n / FPS < hook_secs:
+                img.alpha_composite(hook)
+            if follow is not None and any(a <= out_n / FPS < b for a, b in follow_at):
+                img.alpha_composite(follow)
+            out_n += 1
+            for a, b, layer in caps:
+                if a <= t < b:
+                    img.alpha_composite(layer)
+            writer.stdin.write(img.convert("RGB").tobytes())
+            n += 1
+        writer.stdin.close(); writer.wait(); reader.wait()
+        pieces.append(talk)
+
+    # 2) the shop's end card (no voice)
+    end_card = out + ".end.mp4"
+    data = json.load(open(os.path.join(mv.HERE, "videos.json")))
+    end_secs = cfg.get("end_seconds", 3.0)
+    slide = dict(data["end"], seconds=end_secs)
+    w2 = subprocess.Popen(
+        ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
+         "-r", str(FPS), "-i", "-", "-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo", "-shortest",
+         "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p", "-c:a", "aac", end_card],
+        stdin=subprocess.PIPE)
+    for i in range(int(end_secs * FPS)):
+        img = mv.background(i)
+        mv.render_slide(img, slide, i / FPS, 0, 1, "")
+        w2.stdin.write(img.convert("RGB").tobytes())
+    w2.stdin.close(); w2.wait()
+
+    # 3) join them
+    lst = out + ".txt"
+    open(lst, "w").write("".join(f"file '{os.path.abspath(p)}'\n" for p in pieces + [end_card]))
+    if cfg.get("music"):  # soft background music under the whole clip
+        import music
+        total = sum(float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", p],
+                                         capture_output=True, text=True).stdout) for p in pieces + [end_card])
+        bed = music.make(total, out + ".music.wav")
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst, "-i", bed,
+                        "-filter_complex", f"[1:a]volume={cfg['music']}[m];[0:a][m]amix=inputs=2:duration=first:normalize=0,"
+                        "loudnorm=I=-14:TP=-1.5:LRA=11,aresample=44100[a]", "-map", "0:v", "-map", "[a]",
+                        "-c:v", "libx264", "-preset", "medium", "-crf", "23", "-pix_fmt", "yuv420p",
+                        "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", out], check=True)
+        os.remove(bed)
+    else:
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst,
+                        "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p",
+                        "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", out], check=True)
+    for f in pieces + [end_card, lst]:
+        os.remove(f)
+    print("made", os.path.relpath(out, mv.ROOT))
+
+
+if __name__ == "__main__":
+    main(sys.argv[1])
