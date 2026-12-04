@@ -25,6 +25,9 @@ Website: phoneelectrik.com (GitHub Pages, deployed from `main`).
   come in saying "I saw you on TikTok/Instagram". For recognition: the same faces and storefront often, the same opening
   line ("Phone ElectriK in Torrance"), the same orange/black look and covers, the shop sign or counter in videos,
   and an "As seen on TikTok & Instagram" sign in the store. Ask every customer "How did you hear about us?" to measure it.
+- **Mindset: always improve, never remove.** Nothing is deleted; posted videos stay as they are. Every new video aims
+  to beat the last one (more views, comments, shares, followers). Reviews are written as "what worked / what to improve
+  next", never as failures or talking bad about past work. It's always a learning process.
 - Never share the owner's email or personal details with outside services.
 
 ## Videos (details in tiktok/PLAYBOOK.md)

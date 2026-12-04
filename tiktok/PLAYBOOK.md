@@ -3,7 +3,7 @@
 The rules every new script, edit and caption follows. Built from research on the TikTok, YouTube Shorts
 and Instagram algorithms, from what works for repair shops, and from the shop's own numbers.
 
-## What the numbers taught us
+## What the numbers taught us (always improve, never remove: each video aims to beat the last)
 - Mohammed on camera (video 44): **3,928 Instagram views, 388 shares, 281 profile visits**.
   The same message as a text/AI-voice video: about 400 views. **Real face and real repairs win.**
 - Half the viewers left in the first 3 seconds; average watch time was 9 seconds of 37.
