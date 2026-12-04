@@ -125,6 +125,8 @@ Modeled on what works on @om.aarr1 (14–39K-view hits), made better with real r
 - Photo: the sharpest real repair moment, the phone opened mid-repair with hands and tool, filling the frame.
 - Left: dark panel, logo top-left, "<DEVICE>" white, orange line, "<REPAIR>" in big orange words, then "FULL REPAIR · TORRANCE, CA".
 - Few words, text shadow, bottom-right kept clear (YouTube's length stamp), blur any customer paper or info.
+- Instagram Reel cover: same look, 1080x1920, text in the top half inside the middle 3:4 (grid crop),
+  repair photo in the bottom half. Example: `out/57-iphone17pro-instagram-cover.jpg`.
 - Owner did NOT like: before/after cards, the Apple-logo shot, light backgrounds, busy layouts.
 
 ## Every caption
