@@ -40,3 +40,9 @@ Own folder: only Phone ElectriK. See `../HOW-TO-WORK-WITH-ME.md` for general rul
 - Links page Warranty & Quotes card: only "90-day warranty on parts we replace" + "Keep your receipt to claim it". The 30-day special-order line was removed at the owner's request.
 - Diagnosis (owner's process): phone got wet, black screen, won't turn on, or a problem nobody can find (wording live via the follow-up PR), the device is taken in for diagnosis; it takes 2–3 hours to find the problem; the shop says whether it's repairable or not and the price; the customer decides to fix it or not, no pressure; a diagnosis fee applies (amount not set on the site).
 - Still saying "30-day warranty on special/custom order parts": policies.html and services.html (not changed; owner only asked about the links page).
+
+## 2026-12-04 — Warranty + diagnosis (links page and website)
+- Warranty: only **90 days** on parts we replace. The 30-day special-order line was removed everywhere (links, services, policies).
+- Diagnosis: phone got wet, black screen, won't turn on, or a problem nobody can find. We take 2–3 hours, say if it's repairable or not and the price. Customer decides, no pressure. A diagnosis fee applies (amount not on the site yet; owner can give it).
+- Free quotes still apply when the problem is clear just by looking.
+- Live via PRs #43, #44 (links) and #45 (website).
