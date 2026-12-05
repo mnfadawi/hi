@@ -3,7 +3,22 @@ TOPIC: WOULD YOU BUY THE $2,000 FOLDING iPHONE??
 📍 When posting: tap Add location → Phone ElectriK, Torrance
 
 ----------------------------------------
-SCRIPT v3 (FINAL, film this one): owner's opinion added, about 30 s
+SCRIPT v4 (FINAL, film this one): owner's full opinion, no "Apple", about 35 s
+----------------------------------------
+Would you pay two thousand dollars for a phone that folds?
+Mohammed here, Phone ElectriK in Torrance.
+The new iPhone Duo is a good phone. If you work on your phone, it's smart. It's your phone, iPad and laptop in one.
+But a lot of apps aren't made for the big screen yet. It still needs time and updates.
+It's thin, and we feel it could slip and break easily.
+And because it's so new, there are no replacement parts yet. If it breaks, it could cost you a lot.
+So what we think: it's a good phone, just give it time. And honestly, two thousand dollars is a lot for any phone.
+We're not telling you what to do. That's just our opinion.
+Would you buy it? Comment yes or no.
+Follow, like, comment, share, and subscribe. See you at the shop.
+Facts: apps not optimized (Tom's Guide, 9to5Mac); repair shops can't get parts yet, iFixit says parts are still pending (Oct 2026).
+
+----------------------------------------
+SCRIPT v3 (replaced by v4): owner's opinion added, about 30 s
 ----------------------------------------
 Would you pay two thousand dollars for a phone that folds?
 Mohammed here, Phone ElectriK in Torrance.
