@@ -84,6 +84,13 @@ Modeled on what works on @om.aarr1 (14–39K-view hits), made better with real r
 - **Prices:** never promise a price by phone. Say "it depends," and they can call or come in.
 - **Comment replies:** short, generic, professional. Neutral emojis only (🙏👍🔧📱): no ❤️🥰😍🌹, no GIFs or stickers.
 
+## Signature opening and sign-off (every talking video, Dec 2026)
+- Hook FIRST (0–2 s), then the signature line at 2–4 s: **"Mohammed here, Phone ElectriK in Torrance."** Same words every time.
+- Not first: 71% of viewers decide in the first 3 s, so the name goes right after the hook (Hootsuite, Marketing Brew).
+  Saying the same intro every video gives people a name and face to remember (brand recall).
+- No "again" ("…with Phone ElectriK again"): new viewers don't know you yet.
+- Sign-off every time: "Follow, like, comment, share, and subscribe. See you at the shop."
+
 ## Every script
 1. **Second 0–2: the problem, no hello.** Hold the broken phone or say the pain ("Your phone dies by lunch?").
 2. **By second 5: who we are.** "I'm Mohammed from Phone ElectriK in Torrance."

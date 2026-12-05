@@ -3,13 +3,13 @@ TOPIC: WOULD YOU BUY THE $2,000 FOLDING iPHONE??
 📍 When posting: tap Add location → Phone ElectriK, Torrance
 
 ----------------------------------------
-SCRIPT (about 14 s, front camera, at the counter, store behind you)
+SCRIPT v2 (owner asked for a catchy opening with name, Phone ElectriK and Torrance), about 16 s
 ----------------------------------------
-0–2 s   "Would you buy the new folding iPhone?"
-2–5 s   "Here at Phone ElectriK in Torrance, everyone's asking us about the iPhone Duo."
-5–8 s   "It's about two thousand dollars, and it's selling out."
-8–12 s  "What do you guys think? Would you buy it? Leave a comment down below and tell us."
-12–14 s "Follow, like, comment, share, and subscribe."
+0–2 s   HOOK:      "Would you pay two thousand dollars for a phone that folds?"
+2–4 s   SIGNATURE: "Mohammed here, Phone ElectriK in Torrance."
+4–9 s   BODY:      "Apple's new folding iPhone, the iPhone Duo, is selling out, and people keep asking us about it."
+9–13 s  QUESTION:  "So be honest. Would you buy it, or keep your regular iPhone? Comment yes or no."
+13–16 s SIGN-OFF:  "Follow, like, comment, share, and subscribe. See you at the shop."
 Headline on screen the whole video: WOULD YOU BUY THE $2,000 FOLDING iPHONE??
 Facts: Apple price $1,999 (Reuters/KSL); selling out past Christmas (MacDailyNews, Dec 4 2026).
 
