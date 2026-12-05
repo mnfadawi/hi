@@ -7,7 +7,8 @@ clip.json: {"id": "...", "source": "path/to/raw.mov", "start": 0.4, "end": 55.6,
             (or "segments": [[0.6, 7.8], [9.0, 16.9], ...] to keep only those pieces),
             "captions": [[start_sec, end_sec, "text with *orange* words"], ...],
             "hook": "HEADLINE", "hook_seconds": "all" (house style: headline on screen the whole video),
-            "follow": [[8, 11], [24, 27]] (seconds of the finished video when the follow/subscribe pill shows)}
+            "follow": [[8, 11], [24, 27]] (seconds of the finished video when the follow/subscribe pill shows),
+            "speed": 1.1 (optional: whole video slightly faster, voice pitch kept)}
 """
 import json, os, subprocess, sys
 import numpy as np
@@ -173,6 +174,14 @@ def main(cfg_path):
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst,
                         "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p",
                         "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", out], check=True)
+    if cfg.get("speed", 1.0) != 1.0:  # slightly faster delivery, same voice pitch (atempo)
+        sp = cfg["speed"]
+        fast = out + ".fast.mp4"
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", out, "-filter_complex",
+                        f"[0:v]setpts=PTS/{sp}[v];[0:a]atempo={sp}[a]", "-map", "[v]", "-map", "[a]", "-r", str(FPS),
+                        "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p",
+                        "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", fast], check=True)
+        os.replace(fast, out)
     for f in pieces + [end_card, lst]:
         os.remove(f)
     print("made", os.path.relpath(out, mv.ROOT))
