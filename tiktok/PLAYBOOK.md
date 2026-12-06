@@ -106,7 +106,7 @@ Modeled on what works on @om.aarr1 (14–39K-view hits), made better with real r
 - Big all-caps headline at the top for the whole video (all versions, from now on).
 - Follow/subscribe pill on screen when the follow line is said and just before the end card.
 - Cut pauses, repeats and confusing lines; keep everything else as said.
-- Tag at top: PHONE ELECTRIK · TORRANCE · WALK-INS WELCOME. Soft music under the voice.
+- Tag at top: PHONE ELECTRIK · TORRANCE · WALK-INS WELCOME. NO music under talking videos: voice only, loud and clear (viewers said the music drowned out the voice, Dec 2026).
 - Short ending (2 s on TikTok/Shorts). Make two versions: Instagram (longer) and TikTok/Shorts (15–30 s).
 - Whole shot visible, no ugly crops; vertical only.
 

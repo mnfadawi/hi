@@ -192,6 +192,7 @@ def main(cfg_path):
         os.remove(bed)
     else:
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst,
+                        "-af", "loudnorm=I=-14:TP=-1.5:LRA=11,aresample=44100",  # voice only, at full app loudness
                         "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p",
                         "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", out], check=True)
     if cfg.get("speed", 1.0) != 1.0:  # slightly faster delivery, same voice pitch (atempo)
