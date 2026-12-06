@@ -140,6 +140,7 @@ Modeled on what works on @om.aarr1 (14–39K-view hits), made better with real r
 - Instagram Reel cover: same look, 1080x1920, text in the top half inside the middle 3:4 (grid crop),
   repair photo in the bottom half. Example: `out/57-iphone17pro-instagram-cover.jpg`.
 - Owner did NOT like: before/after cards, the Apple-logo shot, light backgrounds, busy layouts.
+- Owner did NOT like (Dec 2026, video 58): covers made from a selfie of the owner, whether cut out on an orange background, Portrait-style blur, or a video frame. Owner said they look edited/AI and unprofessional. Do not make face-photo covers unless the owner asks.
 
 ## Comment-reply videos (owner idea, research supports it)
 - On some comments (not all), hold the comment → "Reply with video" (TikTok) / "Reply with Reel" (Instagram).
