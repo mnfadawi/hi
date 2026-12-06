@@ -363,7 +363,7 @@ function toggleHam(){
   document.getElementById('navLinks').classList.toggle('open');
   document.getElementById('hamBtn').classList.toggle('open');
 }
-function fixPadding(){document.body.style.paddingTop=document.querySelector('header').offsetHeight+'px'}
+function fixPadding(){var h=document.querySelector('header').offsetHeight;document.body.style.paddingTop=h+'px';document.documentElement.style.scrollPaddingTop=h+'px'}
 fixPadding();
 window.addEventListener('resize',fixPadding);
 document.addEventListener('click',function(e){
@@ -371,6 +371,13 @@ document.addEventListener('click',function(e){
     document.getElementById('navLinks').classList.remove('open');
     document.getElementById('hamBtn').classList.remove('open');
   }
+});
+// Close the menu when one of its links is tapped (same-page links don't reload the page)
+document.querySelectorAll('#navLinks a').forEach(function(a){
+  a.addEventListener('click',function(){
+    document.getElementById('navLinks').classList.remove('open');
+    document.getElementById('hamBtn').classList.remove('open');
+  });
 });
 </script>
 
