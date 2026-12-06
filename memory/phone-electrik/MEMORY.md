@@ -46,3 +46,12 @@ Own folder: only Phone ElectriK. See `../HOW-TO-WORK-WITH-ME.md` for general rul
 - Diagnosis: phone got wet, black screen, won't turn on, or a problem nobody can find. We take 2–3 hours, say if it's repairable or not and the price. Customer decides, no pressure. A diagnosis fee applies. Owner wants NO prices anywhere (no fee amount, no repair prices) on the site or links page.
 - Free quotes still apply when the problem is clear just by looking.
 - Live via PRs #43, #44 (links) and #45 (website).
+
+## 2026-12-06 — Prepaid phone lines (live, PR #47)
+- Store sells prepaid lines: **Simple Mobile and Lyca Mobile ONLY** (owner removed Verizon Prepaid; don't add Verizon or Total Wireless).
+- Don't name a network (Simple Mobile flyer is © Verizon; "powered by T-Mobile" was removed).
+- NO prices anywhere. Wording ends with "Plans can change, so come in to see all plans and prices."
+- Simple Mobile: 15 GB · 20 GB · 30 GB · Unlimited · Unlimited 5G Ultra Wideband; unlimited US talk & text; hotspot every plan (up to 30 GB on unlimited); unlimited global texting; intl calling 100–200+ countries; roaming + worldwide calling credit; multi-line deals; 5G.
+- Lyca Mobile: 1 · 5 · 8 · 15 · 18 · 25 GB · 2 Unlimited plans; unlimited US talk & text (owner confirmed); 1/3/6/12 months; hotspot every plan (1–25 GB); unlimited intl talk & text 100+ countries; Wi-Fi calling, call forwarding; unlimited roaming Canada & Mexico; SIM or eSIM; 5G/4G LTE.
+- Where: home page (after What We Fix + trust bar line), services page (after Accessories, #prepaid), links page What We Sell card.
+- Owner wants a preview picture before anything is published.
