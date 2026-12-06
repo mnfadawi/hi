@@ -9,7 +9,7 @@ Socials: Instagram @phoneelectrik (strongest) · TikTok @phoneelectrik (display 
 Website: phoneelectrik.com (GitHub Pages, deployed from `main`).
 
 ## Owner's rules (always)
-- **Ask the owner before editing or changing anything.** When editing, add rather than remove. Never delete posted videos.
+- **Ask the owner before editing or changing anything.** When editing, add rather than remove. Delete and re-post a video ONLY when something is wrong with it (a mistake, or viewers complain, e.g. music too loud). Never delete a video just because it got few views.
 - Professional, never jokey. Say "we" / "the store", not "I".
 - No deals, sales, discounts, "free", or holiday hours. Holiday content is general, with no religious wording.
 - No DIY repair tips (the goal is to bring people into the shop). Never say "clean" for charging ports. No Facebook: Instagram already auto-posts to Facebook, so nothing separate is made for it.
@@ -25,7 +25,7 @@ Website: phoneelectrik.com (GitHub Pages, deployed from `main`).
   come in saying "I saw you on TikTok/Instagram". For recognition: the same faces and storefront often, the same opening
   line ("Phone ElectriK in Torrance"), the same orange/black look and covers, the shop sign or counter in videos,
   and an "As seen on TikTok & Instagram" sign in the store. Ask every customer "How did you hear about us?" to measure it.
-- **Mindset: always improve, never remove.** Nothing is deleted; posted videos stay as they are. Every new video aims
+- **Mindset: always improve, never remove.** Posted videos with nothing wrong stay as they are (low views is not a reason to delete). Every new video aims
   to beat the last one (more views, comments, shares, followers). Reviews are written as "what worked / what to improve
   next", never as failures or talking bad about past work. It's always a learning process.
 - Never share the owner's email or personal details with outside services.

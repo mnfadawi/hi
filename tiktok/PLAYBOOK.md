@@ -78,7 +78,7 @@ Modeled on what works on @om.aarr1 (14–39K-view hits), made better with real r
 - No DIY repair tips: the goal is to bring people **into the shop**. Never say "clean" for charging ports.
 - No Facebook in captions. Platforms: TikTok, Instagram, YouTube.
 - Full address with zip in captions: 3025 Artesia Blvd STE 101, Torrance, CA 90504.
-- Never delete posted videos. Ask before editing; add to videos rather than removing parts.
+- Delete and re-post a video ONLY when something is wrong with it (a mistake, or viewers complain, e.g. music too loud). Never delete a video just because it got few views. Ask before editing; add to videos rather than removing parts.
 - When editing, captions must match every word actually said.
 - **Never promise a repair time.** Laptops, Apple Watch, iPad and consoles can take from the same day to a week or more. Say "timing depends on the device and the part."
 - **Prices:** never promise a price by phone. Say "it depends," and they can call or come in.
@@ -106,7 +106,7 @@ Modeled on what works on @om.aarr1 (14–39K-view hits), made better with real r
 - Big all-caps headline at the top for the whole video (all versions, from now on).
 - Follow/subscribe pill on screen when the follow line is said and just before the end card.
 - Cut pauses, repeats and confusing lines; keep everything else as said.
-- Tag at top: PHONE ELECTRIK · TORRANCE · WALK-INS WELCOME. NO music under talking videos: voice only, loud and clear (viewers said the music drowned out the voice, Dec 2026).
+- Tag at top: PHONE ELECTRIK · TORRANCE · WALK-INS WELCOME. Talking videos: soft music kept far under the voice (about 25 dB lower, dips further while he talks). The voice must always be clearly heard (viewers said the music drowned it out, Dec 2026).
 - Short ending (2 s on TikTok/Shorts). Make two versions: Instagram (longer) and TikTok/Shorts (15–30 s).
 - Whole shot visible, no ugly crops; vertical only.
 

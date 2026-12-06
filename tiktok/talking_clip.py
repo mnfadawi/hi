@@ -185,8 +185,12 @@ def main(cfg_path):
                                          capture_output=True, text=True).stdout) for p in pieces + [end_card])
         bed = music.make(total, out + ".music.wav")
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst, "-i", bed,
-                        "-filter_complex", f"[1:a]volume={cfg['music']}[m];[0:a][m]amix=inputs=2:duration=first:normalize=0,"
-                        "loudnorm=I=-14:TP=-1.5:LRA=11,aresample=44100[a]", "-map", "0:v", "-map", "[a]",
+                        "-filter_complex",
+                        # voice is levelled first, then the music sits far under it and dips further while he talks
+                        "[0:a]loudnorm=I=-14:TP=-1.5:LRA=11,aresample=44100,asplit=2[v][key];"
+                        f"[1:a]aresample=44100,volume={cfg['music']}[m0];"
+                        "[m0][key]sidechaincompress=threshold=0.02:ratio=8:attack=20:release=400[m];"
+                        "[v][m]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.89,aresample=44100[a]", "-map", "0:v", "-map", "[a]",
                         "-c:v", "libx264", "-preset", "medium", "-crf", "23", "-pix_fmt", "yuv420p",
                         "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", out], check=True)
         os.remove(bed)
