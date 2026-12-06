@@ -156,7 +156,27 @@ def main(cfg_path):
         w2.stdin.write(img.convert("RGB").tobytes())
     w2.stdin.close(); w2.wait()
 
-    # 3) join them
+    # 3) join them. "crossfade": 0.2 blends each cut into the next (video dissolve + audio crossfade)
+    #    so jump cuts don't look or sound like jumps.
+    xf = cfg.get("crossfade")
+    if xf and len(pieces) > 1:
+        durs = [float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", p],
+                                     capture_output=True, text=True).stdout) for p in pieces]
+        inputs, fc, v, a, t = [], [], "0:v", "0:a", durs[0]
+        for p in pieces:
+            inputs += ["-i", p]
+        for i in range(1, len(pieces)):
+            off = t - xf
+            fc.append(f"[{v}][{i}:v]xfade=transition=fade:duration={xf}:offset={off:.3f}[v{i}]")
+            fc.append(f"[{a}][{i}:a]acrossfade=d={xf}[a{i}]")
+            v, a, t = f"v{i}", f"a{i}", off + durs[i]
+        joined = out + ".joined.mp4"
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *inputs, "-filter_complex", ";".join(fc),
+                        "-map", f"[{v}]", "-map", f"[{a}]", "-c:v", "libx264", "-preset", "medium", "-crf", "18",
+                        "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", joined], check=True)
+        for p in pieces:
+            os.remove(p)
+        pieces = [joined]
     lst = out + ".txt"
     open(lst, "w").write("".join(f"file '{os.path.abspath(p)}'\n" for p in pieces + [end_card]))
     if cfg.get("music"):  # soft background music under the whole clip
