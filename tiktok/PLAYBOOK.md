@@ -165,3 +165,11 @@ Modeled on what works on @om.aarr1 (14–39K-view hits), made better with real r
 - YouTube: check "Viewed vs. swiped away" weekly. Instagram: keep going; try Trial Reels.
 - Reply to every comment, professionally, within the first hour or two.
 - Review numbers on all 3 platforms every few days, then decide the next videos.
+
+## Talking videos: keep the face clear (Dec 2026, viewers asked "don't cover your face")
+- Use `"layout": "face"` in the clip JSON (talking_clip.py): captions smaller and low (box ends at y=1540, under the chin,
+  above the apps' bottom text); the FOLLOW + SUBSCRIBE pill shows at the very top in place of the store tag.
+- Nothing may overlap: no pill on captions, no text over the mouth or eyes.
+- Voice: gently compressed and levelled to about -12 LUFS so it sounds full and loud; music far under it and ducked.
+- Filming: the owner records with the free **Edits** app (by Instagram) teleprompter, text dragged right under the camera,
+  for TikTok, Instagram and YouTube. Save the raw recording (no edits in the app) and upload to Drive.

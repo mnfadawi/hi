@@ -18,14 +18,19 @@ import make_videos as mv
 W, H, FPS = mv.W, mv.H, mv.FPS
 
 
-def caption_layer(text, label=None):
-    """A dark rounded box with big white text, orange for *starred* words, sitting at chest height."""
+def caption_layer(text, label=None, low=False):
+    """A dark rounded box with big white text, orange for *starred* words, sitting at chest height.
+    low=True (talking videos, from Dec 2026): a bit smaller and anchored low, ending at y=1540 (above the apps'
+    bottom text), so it sits under the chin and never covers the face."""
     layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     words = mv.parse(text)
-    fnt, lines, size = mv.fit(words, "ExtraBold", 84, W - 220, 360)
+    if low:
+        fnt, lines, size = mv.fit(words, "ExtraBold", 66, W - 150, 260)
+    else:
+        fnt, lines, size = mv.fit(words, "ExtraBold", 84, W - 220, 360)
     line_h = size * 1.15
     box_h = len(lines) * line_h + 60
-    top = 1180
+    top = 1540 - box_h if low else 1180
     d = ImageDraw.Draw(layer)
     widths = [sum(fnt.getlength(w) for w, _ in ln) + fnt.getlength(" ") * (len(ln) - 1) for ln in lines]
     bw = max(widths) + 80
@@ -53,17 +58,27 @@ def hook_layer(text):
     return layer
 
 
-def follow_layer(text="FOLLOW + SUBSCRIBE", sub="for more repair tips"):
+def follow_layer(text="FOLLOW + SUBSCRIBE", sub="for more repair tips", top=1440):
     """An orange pill asking people to follow, shown for a few seconds mid-video and before the end card.
     Sits above the bottom area the apps cover with their own buttons and text."""
     layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(layer)
     f, fs = mv.font("Black", 64), mv.font("Bold", 40)
     bw = max(f.getlength(text), fs.getlength(sub)) + 100
-    top = 1440
     d.rounded_rectangle((W / 2 - bw / 2, top, W / 2 + bw / 2, top + 150), 40, fill=mv.ORANGE)
     d.text((W / 2 - f.getlength(text) / 2, top + 16), text, font=f, fill=mv.WHITE)
     d.text((W / 2 - fs.getlength(sub) / 2, top + 92), sub, font=fs, fill=mv.WHITE)
+    return layer
+
+
+def top_follow_layer(text="FOLLOW + SUBSCRIBE"):
+    """Compact orange follow pill in the store-tag spot at the very top, so it covers nothing."""
+    layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    f = mv.font("Black", 52)
+    tw = f.getlength(text)
+    d.rounded_rectangle((W / 2 - tw / 2 - 40, 100, W / 2 + tw / 2 + 40, 196), 48, fill=mv.ORANGE)
+    d.text((W / 2 - tw / 2, 112), text, font=f, fill=mv.WHITE)
     return layer
 
 
@@ -83,7 +98,8 @@ def main(cfg_path):
     os.makedirs(mv.OUT, exist_ok=True)
     out = os.path.join(mv.OUT, cfg["id"] + ".mp4")
     tag = top_tag()
-    caps = [(c[0], c[1], caption_layer(c[2], c[3] if len(c) > 3 else None)) for c in cfg["captions"]]
+    face = cfg.get("layout") == "face"   # keep the face clear: captions low, follow pill at the very top
+    caps = [(c[0], c[1], caption_layer(c[2], c[3] if len(c) > 3 else None, low=face)) for c in cfg["captions"]]
 
     # 1) the talking part(s): each kept piece of the recording, with overlays and cleaned-up audio.
     #    "segments" lists the [start, end] pieces to keep (repeats and stumbles left out); captions use
@@ -94,7 +110,16 @@ def main(cfg_path):
     if hook_secs == "all":  # house style: the headline stays at the top for the whole video
         hook_secs = float("inf")
     # "follow": [[start, end], ...] in output seconds: when the follow/subscribe pill shows
-    follow = follow_layer() if cfg.get("follow") else None
+    # the pill always sits just under whatever caption is showing, so they never overlap
+    follow_sub = cfg.get("follow_sub", "for more repair tips")
+    _pills = {}
+    def follow_at_top(top):
+        top = int(max(1440, top))
+        if top not in _pills:
+            _pills[top] = follow_layer(sub=follow_sub, top=top)
+        return _pills[top]
+    follow = True if cfg.get("follow") else None
+    top_follow = top_follow_layer()
     follow_at = cfg.get("follow") or []
     out_n = 0  # frames written so far across all pieces
     for k, (start, end) in enumerate(cfg.get("segments") or [[cfg["start"], cfg["end"]]]):
@@ -126,15 +151,19 @@ def main(cfg_path):
                 break
             t = start + n / FPS  # time in the original recording
             img = Image.frombuffer("RGB", (W, H), buf).convert("RGBA")
-            img.alpha_composite(tag)
+            showing_follow = follow is not None and any(a <= out_n / FPS < b for a, b in follow_at)
+            if not (face and showing_follow):
+                img.alpha_composite(tag)
             if hook is not None and out_n / FPS < hook_secs:
                 img.alpha_composite(hook)
-            if follow is not None and any(a <= out_n / FPS < b for a, b in follow_at):
-                img.alpha_composite(follow)
-            out_n += 1
+            cap_bottom = 0
             for a, b, layer in caps:
                 if a <= t < b:
                     img.alpha_composite(layer)
+                    cap_bottom = max(cap_bottom, layer.getbbox()[3] if layer.getbbox() else 0)
+            if follow is not None and any(a <= out_n / FPS < b for a, b in follow_at):
+                img.alpha_composite(top_follow if face else follow_at_top(cap_bottom + 24))
+            out_n += 1
             writer.stdin.write(img.convert("RGB").tobytes())
             n += 1
         writer.stdin.close(); writer.wait(); reader.wait()
@@ -187,7 +216,7 @@ def main(cfg_path):
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst, "-i", bed,
                         "-filter_complex",
                         # voice is levelled first, then the music sits far under it and dips further while he talks
-                        "[0:a]loudnorm=I=-14:TP=-1.5:LRA=11,aresample=44100,asplit=2[v][key];"
+                        "[0:a]acompressor=threshold=0.08:ratio=3:attack=8:release=180:makeup=2,loudnorm=I=-12:TP=-1:LRA=7,aresample=44100,asplit=2[v][key];"
                         f"[1:a]aresample=44100,volume={cfg['music']}[m0];"
                         "[m0][key]sidechaincompress=threshold=0.02:ratio=8:attack=20:release=400[m];"
                         "[v][m]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.89,aresample=44100[a]", "-map", "0:v", "-map", "[a]",
