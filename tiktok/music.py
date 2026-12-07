@@ -34,7 +34,7 @@ def _lowpass(x, a):
     return y
 
 
-def make(seconds, path, bpm=82, seed=7):
+def make(seconds, path, bpm=82, seed=7, melody=True):
     rng = np.random.default_rng(seed)
     beat = 60 / bpm
     bar = beat * 4
@@ -58,8 +58,9 @@ def make(seconds, path, bpm=82, seed=7):
             bnote = _note(ch[0] / 2, beat * 1.6, 0.22)
             e = min(len(bnote), n - s)
             if e > 0: mix[s:s + e] += bnote[:e]
-        # light melody notes from the chord, every other beat
-        for off in (1, 3):
+        # light melody notes from the chord, every other beat (melody=False leaves them out,
+        # e.g. when bell-like notes could be mistaken for a phone ringing)
+        for off in ((1, 3) if melody else ()):
             s = start + int((off + 0.5) * beat * SR)
             m = _note(ch[rng.integers(1, 4)] * 2, beat * 1.2, 0.05)
             e = min(len(m), n - s)

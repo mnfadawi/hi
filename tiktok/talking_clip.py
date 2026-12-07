@@ -213,7 +213,7 @@ def main(cfg_path):
         import music
         total = sum(float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", p],
                                          capture_output=True, text=True).stdout) for p in pieces + [end_card])
-        bed = music.make(total, out + ".music.wav")
+        bed = music.make(total, out + ".music.wav", melody=cfg.get("music_melody", True))
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst, "-i", bed,
                         "-filter_complex",
                         # voice is levelled first, then the music sits far under it and dips further while he talks
