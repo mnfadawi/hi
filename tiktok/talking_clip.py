@@ -131,7 +131,8 @@ def main(cfg_path):
         zoom = (f",scale={int(W * z) // 2 * 2}:{int(H * z) // 2 * 2},crop={W}:{H}:{(int(W * z) // 2 * 2 - W) // 2}:"
                 f"{int((int(H * z) // 2 * 2 - H) * 0.38)}") if z > 1 else ""
         dur = end - start
-        afx = ("highpass=f=80,afftdn=nf=-25," + f"afade=t=in:d=0.03,afade=t=out:st={max(dur - 0.05, 0):.3f}:d=0.05,aresample=44100"
+        nr = cfg.get("denoise", 12)  # dB of background-noise reduction (owner's standard: low background, e.g. 18)
+        afx = (f"highpass=f=80,afftdn=nr={nr}:nf=-30:tn=1," + f"afade=t=in:d=0.03,afade=t=out:st={max(dur - 0.05, 0):.3f}:d=0.05,aresample=44100"
                if smooth else "highpass=f=80,afftdn=nf=-25,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=44100")
         reader = subprocess.Popen(
             ["ffmpeg", "-loglevel", "error", "-ss", str(start), "-to", str(end), "-i", cfg["source"],
