@@ -37,6 +37,7 @@ Website: phoneelectrik.com (GitHub Pages, deployed from `main`).
 - Captions match every word said. Captions start with 📍Torrance, then the location-tag reminder, the growth line "Follow, like, comment, share, subscribe", and the full address with zip.
 - Hashtags: exactly 5 on Instagram/TikTok; up to 15 on YouTube.
 - Each video gets `tiktok/out/<id>.txt` with ready-to-paste TikTok, Instagram and YouTube captions, titles and descriptions.
+- **Talking videos, owner's standard (Dec 2026):** face always fully visible (nothing over the face, nothing overlapping: `"layout": "face"`); voice clear, loud and full; background noise and music very low; no distracting sounds (filter them, e.g. `dering.py` for a ringing phone); smooth: cut stutters, restarts and long pauses with soft crossfades so no cut is noticeable, and speed up slightly (1.05–1.1×) if the delivery is slow. Check every render (frames, loudness, a speech-to-text pass) before sending.
 - Tools: `tiktok/repair_edit.py` (repair videos from `tiktok/clips/*.json`), `talking_clip.py` (talking videos), `make_videos.py`, `captions.py`, `music.py`.
 - Filming now: iPhone only (hook with the front camera, fixed-angle bench recording, end line). The W&O Q7 camera takes over the bench recording when it arrives.
 
