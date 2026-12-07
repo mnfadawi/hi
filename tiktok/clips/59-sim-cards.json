@@ -10,37 +10,37 @@
  "end_seconds": 2.0,
  "pieces": [
   [
-   "raw/59-sim-b-clean.mov",
+   "raw/59-sim-b-rnn.mov",
    0.1,
    4.4
   ],
   [
-   "raw/59-sim-a.mov",
+   "raw/59-sim-a-rnn.mov",
    9.6,
    11.25
   ],
   [
-   "raw/59-sim-b-clean.mov",
+   "raw/59-sim-b-rnn.mov",
    6.0,
    9.3
   ],
   [
-   "raw/59-sim-b-clean.mov",
+   "raw/59-sim-b-rnn.mov",
    12.0,
    18.3
   ],
   [
-   "raw/59-sim-b-clean.mov",
+   "raw/59-sim-b-rnn.mov",
    18.4,
    21.1
   ],
   [
-   "raw/59-sim-b-clean.mov",
+   "raw/59-sim-b-rnn.mov",
    21.3,
    25.5
   ],
   [
-   "raw/59-sim-b-clean.mov",
+   "raw/59-sim-b-rnn.mov",
    25.6,
    29.02
   ]
@@ -189,7 +189,7 @@
    "*Follow,* like, share and comment. See you at *Phone ElectriK.*"
   ]
  ],
- "_note": "source is built from 'pieces' of the owner's two takes. Take 2 (IMG_2605) had a phone ringing 14-25 s; raw/59-sim-b-clean.mov = take 2 with narrow notch filters on the ringtone pitches (1568 2095 2349 2616 3135 3448 3920 4705 4887 5232 5487 5751 6272 7031 7055 7318 Hz, -32 dB, 45 Hz wide). Then tiktok/dering.py (args: in out 13.8 26.5 9 9 30) removed the remaining ringtone melody notes (steady narrow tones >=96 ms above 1.2 kHz), and equalizer f=2000 w=1.6 oct +5 dB between 13.8-26.5 s restored the voice's natural brightness.",
+ "_note": "source is built from 'pieces' of the owner's two takes. Take 2 (IMG_2605) had a phone ringing from 14 s to the end. Fix (v2, after the owner said the ringing was still loud): both takes' audio run through RNNoise (pyrnnoise, a speech-only neural noise remover) -> raw/59-sim-*-rnn.mov; take 2 also gets narrow notches (30 Hz wide, -30 dB) on the ringtone pitches from 14 s (1568 2095 2349 2616 3135 3448 3920 4705 4887 5232 5487 5751 6272 7031 7055 7318 Hz). Measured: voice brightness in the ringing part matches the clean part (1-3.5k/0-1k ratio -11.8 dB both). dering.py not used: it dulled the voice by 5-8 dB.",
  "layout": "face",
  "denoise": 18,
  "speed": 1.05
