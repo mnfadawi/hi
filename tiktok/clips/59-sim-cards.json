@@ -1,0 +1,193 @@
+{
+ "id": "59-sim-cards",
+ "source": "raw/59-sim-joined.mp4",
+ "smooth_cuts": true,
+ "punch_in": 1.0,
+ "crossfade": 0.2,
+ "music": 0.1,
+ "hook": "NEED A *SIM CARD* IN TORRANCE?",
+ "hook_seconds": "all",
+ "end_seconds": 2.0,
+ "pieces": [
+  [
+   "raw/59-sim-b.mov",
+   0.1,
+   4.4
+  ],
+  [
+   "raw/59-sim-a.mov",
+   9.6,
+   11.25
+  ],
+  [
+   "raw/59-sim-b.mov",
+   6.0,
+   9.3
+  ],
+  [
+   "raw/59-sim-b.mov",
+   12.0,
+   18.3
+  ],
+  [
+   "raw/59-sim-b.mov",
+   18.4,
+   21.1
+  ],
+  [
+   "raw/59-sim-b.mov",
+   21.3,
+   25.5
+  ],
+  [
+   "raw/59-sim-b.mov",
+   25.6,
+   29.02
+  ]
+ ],
+ "follow": [
+  [
+   13,
+   16.5
+  ]
+ ],
+ "captions_by_piece": [
+  [
+   [
+    0.0,
+    2.5,
+    "Need a *SIM card* with *no contract?*"
+   ],
+   [
+    2.5,
+    4.3,
+    "Mohammed Fadawi here,"
+   ]
+  ],
+  [
+   [
+    0.0,
+    1.65,
+    "*Phone ElectriK* in *Torrance.*"
+   ]
+  ],
+  [
+   [
+    0.0,
+    3.3,
+    "We sell SIM cards for *Lyca Mobile* and *Simple Mobile.*"
+   ]
+  ],
+  [
+   [
+    0.0,
+    1.85,
+    "It comes with *text,*"
+   ],
+   [
+    1.85,
+    6.3,
+    "*talk and data.* Prepaid, *no contract.*"
+   ]
+  ],
+  [
+   [
+    0.0,
+    2.7,
+    "Come into the store, we'll help you *pick and set up.*"
+   ]
+  ],
+  [
+   [
+    0.0,
+    4.2,
+    "What carrier do you use? Tell us in the *comments.*"
+   ]
+  ],
+  [
+   [
+    0.0,
+    3.42,
+    "*Follow,* like, share and comment. See you at *Phone ElectriK.*"
+   ]
+  ]
+ ],
+ "segments": [
+  [
+   0,
+   4.28
+  ],
+  [
+   4.3,
+   5.947
+  ],
+  [
+   5.967,
+   9.247
+  ],
+  [
+   9.267,
+   15.547
+  ],
+  [
+   15.567,
+   18.247
+  ],
+  [
+   18.267,
+   22.447
+  ],
+  [
+   22.467,
+   25.88
+  ]
+ ],
+ "captions": [
+  [
+   0.0,
+   2.5,
+   "Need a *SIM card* with *no contract?*"
+  ],
+  [
+   2.5,
+   4.3,
+   "Mohammed Fadawi here,"
+  ],
+  [
+   4.3,
+   5.95,
+   "*Phone ElectriK* in *Torrance.*"
+  ],
+  [
+   5.967,
+   9.267,
+   "We sell SIM cards for *Lyca Mobile* and *Simple Mobile.*"
+  ],
+  [
+   9.267,
+   11.117,
+   "It comes with *text,*"
+  ],
+  [
+   11.117,
+   15.567,
+   "*talk and data.* Prepaid, *no contract.*"
+  ],
+  [
+   15.567,
+   18.267,
+   "Come into the store, we'll help you *pick and set up.*"
+  ],
+  [
+   18.267,
+   22.467,
+   "What carrier do you use? Tell us in the *comments.*"
+  ],
+  [
+   22.467,
+   25.887,
+   "*Follow,* like, share and comment. See you at *Phone ElectriK.*"
+  ]
+ ],
+ "_note": "source is built from \"pieces\" (two takes) by the block in this file history; pieces/captions_by_piece kept for reference"
+}
