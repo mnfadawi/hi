@@ -189,5 +189,5 @@
    "*Follow,* like, share and comment. See you at *Phone ElectriK.*"
   ]
  ],
- "_note": "source is built from 'pieces' of the owner's two takes. Take 2 (IMG_2605) had a phone ringing 14-25 s; raw/59-sim-b-clean.mov = take 2 with narrow notch filters on the ringtone pitches (1568 2095 2349 2616 3135 3448 3920 4705 4887 5232 5487 5751 6272 7031 7055 7318 Hz, -32 dB, 45 Hz wide)."
+ "_note": "source is built from 'pieces' of the owner's two takes. Take 2 (IMG_2605) had a phone ringing 14-25 s; raw/59-sim-b-clean.mov = take 2 with narrow notch filters on the ringtone pitches (1568 2095 2349 2616 3135 3448 3920 4705 4887 5232 5487 5751 6272 7031 7055 7318 Hz, -32 dB, 45 Hz wide). Then tiktok/dering.py (args: in out 13.8 26.5 9 9 30) removed the remaining ringtone melody notes (steady narrow tones >=96 ms above 1.2 kHz), and equalizer f=2000 w=1.6 oct +5 dB between 13.8-26.5 s restored the voice's natural brightness."
 }
