@@ -73,3 +73,12 @@ Own folder: only Phone ElectriK. See `../HOW-TO-WORK-WITH-ME.md` for general rul
 - Follow Us / DM info is only on social.html. Where We Serve, the cities, "Everyone is welcome" and the store-inside photo are only on contact.html (Hours & Location). The urgency bar and "Ready to Get Your Device Fixed?" are only on the home page.
 - The footer's big social box was replaced by one link to social.html.
 - Small-screen CSS (max-width 360px) on all pages and links.html: tested 32 devices from a 280px folded Galaxy Fold to a 4K TV. Only Chromium is available here (no real Safari).
+
+## 2026-12-13 — White design, 16 one-topic pages (live, PR #52)
+- Owner wants: white/bright (not black), calm, not crowded, no long scrolling, every topic on its own page, people should know there is more to see. Owner left the final look to Claude.
+- 16 pages: index, services, diagnostic*, what-we-fix, brands*, accessories*, prepaid, why-us, review, leave-review*, policies, contact, areas*, about, quote, social (* = new). Old hash links (services#diagnostic etc.) forward to the new pages.
+- Every page: slim cream top line, white header with the orange PE mark (logo_pe_mark.png), page buttons row under the title ("swipe" on phones), "There's more to see — page X of 16" Back/Next box above the footer, small white "Call Us" button bottom-right on phones (no big orange bar). Menu: 2 columns on phones, 4-column grid on laptops.
+- Home: short hero (call + Hours & Directions), 15 page tiles, Good to Know.
+- Follow Us: TikTok, Instagram, YouTube as white cards; QR codes are local (images/qr/*.png), clickable, with link + Copy link + Follow button. Laptop Instagram pop-up removed; all outside links open in a new tab (apps open on phones via normal https links). Yelp links use www.yelp.com.
+- Build scripts used: scratchpad build_v6.py + light.css (style id="light"), build_calm.py (style id="calm").
+- Tested live: 212 link/QR/copy/next-page checks (iPhone, Android, iPad, laptop), See details buttons, 32 screen sizes, menu taps.
