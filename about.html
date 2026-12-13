@@ -224,6 +224,29 @@
     footer.ft a{color:#F26522;font-weight:700}
     footer.ft .ft-small{font-size:.75rem;color:#777;margin-top:8px}
     @media(min-width:821px){footer.ft{padding-bottom:24px}}
+  
+    /* ===== PAGES BAR (top of every page) ===== */
+    .pbar{background:#fff;border-bottom:1px solid #eee;padding:10px 0 12px}
+    .pbar-in{max-width:1040px;margin:0 auto;padding:0 12px;display:flex;flex-wrap:wrap;justify-content:center;gap:6px}
+    .pbar-t{width:100%;text-align:center;font-size:.75rem;font-weight:800;color:#888;letter-spacing:.08em;text-transform:uppercase;margin-bottom:2px}
+    .pbar a{display:inline-flex;align-items:center;gap:4px;font-size:.8rem;font-weight:700;color:#222;background:#f4f4f4;border:1px solid #e4e4e4;border-radius:50px;padding:6px 11px;text-decoration:none;white-space:nowrap}
+    .pbar a.on{background:#F26522;border-color:#F26522;color:#fff}
+    /* ===== TABS (one part of a long page at a time) ===== */
+    .tabs{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;padding:14px 12px 4px;max-width:1040px;margin:0 auto}
+    .tabs button{font-family:inherit;font-size:.9rem;font-weight:800;padding:10px 16px;border-radius:12px;border:2px solid #e3e3e3;background:#fff;color:#222;cursor:pointer;min-height:44px}
+    .tabs button.on{background:#111;border-color:#111;color:#fff}
+    body.tabs-ready .tab-panel{display:none}
+    body.tabs-ready .tab-panel.on{display:block}
+  
+    @media(max-width:700px){
+      .page-hero{padding:16px 16px 14px!important}
+      .page-hero .label{display:none!important}
+      .page-hero p{font-size:.85rem!important;line-height:1.45}
+      .pbar{padding:8px 0 10px}
+      .pbar a{font-size:.76rem;padding:5px 9px}
+    }
+    .social-section .tabs button{background:#222;color:#fff;border-color:#444}
+    .social-section .tabs button.on{background:#F26522;border-color:#F26522;color:#fff}
   </style>
 </head>
 <body>
@@ -277,6 +300,8 @@
   <h1>About Phone ElectriK</h1>
   <p>Your local phone and device repair shop in Torrance, CA.</p>
 </div>
+<nav class="pbar" aria-label="Our pages"><div class="pbar-in"><span class="pbar-t">Our Pages &mdash; tap to open</span><a href="index.html">🏠 Home</a><a href="services.html">🔧 Services</a><a href="prepaid.html">📶 Prepaid Lines</a><a href="what-we-fix.html">📱 What We Fix</a><a href="why-us.html">💡 Why Us</a><a href="review.html">⭐ Reviews</a><a href="policies.html">📋 Policies</a><a href="contact.html">📍 Hours &amp; Location</a><a href="about.html" class="on">ℹ️ About</a><a href="quote.html">✉️ Free Quote</a><a href="social.html">📲 Follow Us</a></div></nav>
+
 
 <!-- ABOUT -->
 <section class="section section-alt" id="about">
@@ -325,36 +350,6 @@
   </div>
 </section>
 
-<!-- MORE PAGES -->
-<section class="more-pages">
-  <style>
-.more-pages{background:#fff7f0;border-top:1px solid #f3d9c6;padding:44px 0}
-.more-pages .mp-in{max-width:960px;margin:0 auto;padding:0 16px;text-align:center}
-.more-pages h2{font-size:1.45rem;font-weight:900;color:#111;margin:0 0 6px}
-.more-pages p{color:#555;font-size:.95rem;margin:0 0 20px}
-.mp-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-@media(min-width:760px){.mp-grid{grid-template-columns:repeat(3,1fr)}}
-.mp-grid a{display:flex;align-items:center;gap:8px;background:#fff;border:1px solid #e6d3c4;border-radius:12px;padding:12px 12px;color:#111;font-weight:800;font-size:.92rem;text-align:left;text-decoration:none;line-height:1.25}
-.mp-grid a:hover{border-color:#F26522;color:#F26522}
-.mp-grid a span{font-size:1.2rem;flex-shrink:0}
-</style>
-  <div class="mp-in">
-    <h2>See Our Other Pages</h2>
-    <p>There&rsquo;s more on our website. Tap a page below.</p>
-    <div class="mp-grid">
-      <a href="index.html"><span>🏠</span>Home</a>
-      <a href="services.html"><span>🔧</span>Services</a>
-      <a href="prepaid.html"><span>📶</span>Prepaid Phone Lines</a>
-      <a href="what-we-fix.html"><span>📱</span>What We Fix</a>
-      <a href="why-us.html"><span>💡</span>Why Choose Us</a>
-      <a href="review.html"><span>⭐</span>Reviews</a>
-      <a href="policies.html"><span>📋</span>Warranty &amp; Policies</a>
-      <a href="contact.html"><span>📍</span>Hours &amp; Location</a>
-      <a href="quote.html"><span>✉️</span>Get a Free Quote</a>
-      <a href="social.html"><span>📲</span>Follow Us</a>
-    </div>
-  </div>
-</section>
 
 <!-- FOOTER -->
 <footer class="ft">
@@ -509,7 +504,7 @@ document.addEventListener('click',function(e){
             <span style="color:#fff;font-size:.88rem">Tap the link &mdash; opens Instagram</span>
           </div>
         </div>
-        <img src="https://api.qrserver.com/v1/create-qr-code/?size=100x100&data=https://www.instagram.com/phoneelectrik&ecc=H" width="100" height="100" alt="Instagram QR" style="border-radius:8px;background:#fff;padding:5px;flex-shrink:0">
+        <img src="images/qr/instagram.png" width="100" height="100" alt="Instagram QR" style="border-radius:8px;background:#fff;padding:5px;flex-shrink:0">
       </div>
     </div>
   </div>
