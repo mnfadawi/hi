@@ -254,6 +254,160 @@
 }
 </style>
 <script>document.addEventListener('DOMContentLoaded',function(){var a=document.querySelector('.pbar a.on'),r=a&&a.parentElement;if(r&&r.scrollWidth>r.clientWidth){r.scrollLeft=a.offsetLeft-(r.clientWidth-a.offsetWidth)/2}})</script>
+<style id="light">
+/* LIGHT LOOK: white, bright, easy to read */
+body{background:#fff!important;color:#1d1d1f}
+/* top info line */
+.service-bar.sb-slim{background:#fff5ee!important;color:#5a4636!important;border-bottom:1px solid #fde3d2!important}
+.service-bar.sb-slim b{color:#E05818!important}
+/* header */
+header{box-shadow:0 1px 10px rgba(0,0,0,.06)!important}
+.header-brand{background:#fff!important;border-bottom:2px solid #F26522!important}
+.brand-link img{height:42px!important;width:auto!important;filter:none!important}
+.brand-name{color:#1d1d1f!important}
+.brand-tagline{color:#888!important}
+.hamburger{background:#fff!important;border:1.5px solid #F26522!important;box-shadow:none!important}
+.hamburger:hover,.hamburger.open{background:#fff5ee!important}
+/* menu */
+.header-nav ul{background:#fff!important;border-top:1px solid #eee!important;border-bottom:2px solid #F26522!important;box-shadow:0 14px 30px rgba(0,0,0,.12)!important;scrollbar-color:#F26522 #fff!important}
+.header-nav ul::-webkit-scrollbar-track{background:#fff!important}
+.header-nav ul li{border-bottom:1px solid #f1f1f1!important}
+.header-nav ul li a{color:#222!important}
+.header-nav ul li a:hover,.header-nav ul li a.active{color:#E05818!important;background:#fff5ee!important}
+.nav-call{background:#F26522!important;color:#fff!important;border:0!important}
+@media(max-width:820px){
+  .header-nav ul{display:none;grid-template-columns:1fr 1fr;padding:6px 8px 10px!important;gap:0 6px}
+  .header-nav ul.open{display:grid!important}
+  .header-nav ul li a{padding:11px 10px!important;font-size:.9rem!important;white-space:normal!important;line-height:1.25}
+  .header-nav ul li a:hover,.header-nav ul li a.active{padding-left:10px!important;border-radius:8px}
+  .header-nav ul li.nav-call-li{grid-column:1 / -1;border-bottom:0!important}
+  .nav-call{margin:8px 4px 2px!important;text-align:center}
+}
+/* page titles */
+.page-hero{background:linear-gradient(180deg,#fff5ee 0%,#fff 100%)!important;color:#1d1d1f!important;border-bottom:1px solid #f3e3d8}
+.page-hero .label{display:none!important}
+.page-hero h1{color:#1d1d1f!important;-webkit-text-fill-color:#1d1d1f!important;text-shadow:none!important}
+.page-hero p{color:#4a4a4a!important;opacity:1!important}
+.page-hero strong,.page-hero b{color:#1d1d1f!important}
+/* home top */
+.h-top{background:linear-gradient(180deg,#fff5ee 0%,#fff 100%)!important;color:#1d1d1f!important;border-bottom:1px solid #f3e3d8!important}
+.h-top h1{color:#1d1d1f!important}
+.h-sub{color:#4a4a4a!important}.h-sub b{color:#1d1d1f!important}
+.h-rate{background:#fff!important;color:#333!important;border:1px solid #eadfd6!important}
+.h-rate span{color:#f5a400!important}
+.h-dir{background:#fff!important;color:#1d1d1f!important;border:1.5px solid #ddd!important}
+.h-go{padding:20px 0 6px!important}
+.h-tap{color:#666}
+.h-grid{grid-template-columns:1fr 1fr!important;gap:8px!important}
+.h-tile{flex-direction:row!important;justify-content:flex-start!important;text-align:left!important;min-height:64px!important;padding:10px 10px!important;gap:10px!important;border:1px solid #ececec!important;box-shadow:0 1px 3px rgba(0,0,0,.04)}
+.h-tile:hover{border-color:#F26522!important;background:#fffaf6}
+.h-ic{font-size:1.35rem!important}
+.h-tx b{font-size:.88rem!important}
+.h-tx small{font-size:.72rem!important}
+@media(min-width:700px){.h-grid{grid-template-columns:repeat(3,1fr)!important}}
+@media(min-width:1000px){.h-grid{grid-template-columns:repeat(5,1fr)!important}}
+/* sections that were dark */
+.section-dark{background:#fff8f3!important;color:#1d1d1f!important}
+.section-dark h2,.section-dark h3,.section-dark h4,.section-dark p,.section-dark .title,.section-dark .sub,.section-dark .label{color:#1d1d1f!important;-webkit-text-fill-color:#1d1d1f!important}
+.section-dark p,.section-dark .sub{color:#4a4a4a!important;-webkit-text-fill-color:#4a4a4a!important}
+.section-dark .label{background:#ffe9db!important;color:#C24E12!important;-webkit-text-fill-color:#C24E12!important}
+.diag-step,.diag-fee{background:#fff!important;border:1px solid #f0e1d6!important}
+.diag-num{background:#F26522!important;color:#fff!important;-webkit-text-fill-color:#fff!important}
+.diag-step p,.diag-fee p{color:#555!important;-webkit-text-fill-color:#555!important}
+.device-strip{background:#f7f7f7!important}
+.reveal[style*="background:#111"]{background:#fff5ee!important;border:1px solid #fbd9c4}
+.reveal[style*="background:#111"] p{color:#1d1d1f!important}
+.lr-link{display:inline-block;font-weight:800;color:#E05818;border:1.5px solid #F26522;border-radius:50px;padding:9px 18px}
+/* footer */
+footer.ft{background:#f7f7f7!important;color:#555!important;border-top:1px solid #eee}
+.ft .ft-name{color:#1d1d1f!important}
+.ft .ft-small{color:#888!important}
+/* small call button */
+@media(max-width:820px){
+  .mobile-call-bar{background:#fff!important;color:#1d1d1f!important;border:1.5px solid #F26522!important;box-shadow:0 4px 14px rgba(0,0,0,.15)!important}
+}
+/* "there's more" box at the end of every page */
+.nextp{max-width:760px;margin:8px auto 26px;padding:0 16px;text-align:center}
+.np-t{font-size:.8rem;font-weight:700;color:#888;margin:0 0 8px;letter-spacing:.02em}
+.np-row{display:flex;gap:10px;justify-content:center}
+.np-row a{flex:1;max-width:340px;display:flex;flex-direction:column;gap:2px;padding:12px 14px;border-radius:14px;border:1px solid #e6e6e6;background:#fff;text-decoration:none;text-align:left;min-width:0}
+.np-row a small{font-size:.75rem;color:#888;font-weight:700}
+.np-row a b{font-size:.95rem;color:#1d1d1f;font-weight:800;line-height:1.25}
+.np-row a.np-next{background:#fff5ee;border-color:#F26522;text-align:right}
+.np-row a.np-next small{color:#E05818}
+.np-menu{margin-top:10px;font-family:inherit;font-size:.85rem;font-weight:700;color:#444;background:none;border:0;text-decoration:underline;cursor:pointer;padding:6px}
+/* Follow Us page: clean white cards, all 3 visible */
+.social-section{background:#fafafa!important;padding:24px 14px 28px!important}
+.social-grid{grid-template-columns:1fr!important;gap:14px!important;max-width:1100px!important}
+@media(min-width:760px){.social-grid{grid-template-columns:repeat(3,1fr)!important}}
+.soc-wrap{min-width:0}
+.social-card{background:#fff!important;border:1px solid #e9e9e9!important;box-shadow:0 2px 10px rgba(0,0,0,.05)!important;border-radius:16px!important;padding:18px 16px!important;gap:10px!important;height:100%}
+.card-tiktok{border-top:4px solid #111!important}
+.card-ig{border-top:4px solid #d6249f!important}
+.card-yt{border-top:4px solid #ff0000!important}
+.platform-name{color:#1d1d1f!important;font-size:1.35rem!important}
+.platform-badge svg{width:38px;height:38px}
+.platform-handle-tiktok,.platform-handle-ig,.platform-handle-yt{font-size:1.05rem!important;color:#333!important}
+.qr-frame{box-shadow:none!important;border:1px solid #eee;padding:8px!important}
+.qr-frame img{width:150px!important;height:150px!important}
+.qr-hint{color:#777!important}
+.soc-url{background:#f6f6f6!important;border:1px solid #e6e6e6!important}
+.soc-url a{color:#1d1d1f!important}
+.copy-btn{background:#1d1d1f!important;color:#fff!important}
+.soc-more summary{color:#444!important;border-color:#ddd!important}
+.soc-more li,.soc-more p{color:#333!important}
+.soc-more strong{color:#1d1d1f!important}
+.soc-more li[style*="background"]{background:#f7fbfb!important;border-color:#d6eeee!important}
+.follow-btn{padding:11px 18px!important;font-size:.95rem!important}
+.follow-btn-tiktok{background:#111!important;color:#fff!important;border:0!important}
+.how-section{background:#fff!important;padding:24px 16px!important;border-top:1px solid #eee}
+.how-title{color:#1d1d1f!important;font-size:1.2rem!important}
+.how-sub{color:#555!important;margin-bottom:14px!important}
+.step-label{color:#333!important}
+.step-num{width:40px!important;height:40px!important;font-size:1.1rem!important}
+.step-arrow{color:#ccc!important}
+.no-scan-box{background:#fff5ee!important;border:1px solid #fbd9c4!important;padding:14px 16px!important;margin-top:16px!important}
+.no-scan-box p{color:#333!important;font-size:.92rem!important}
+.no-scan-box strong{color:#E05818!important}
+
+/* Areas page */
+.service-area-section{background:#fff!important}
+.service-area-section .label{background:#ffe9db!important;color:#C24E12!important}
+.service-area-section h2{color:#1d1d1f!important;-webkit-text-fill-color:#1d1d1f!important}
+.service-area-section p{color:#4a4a4a!important}
+.city-tag{background:#fff5ee!important;border:1px solid #f6c9ad!important;color:#5a3a24!important;padding:6px 14px!important;font-size:.85rem!important}
+.cities-wrap{gap:8px!important}
+/* Leave a Review buttons: normal size */
+.reveal a[href*="yelp.com"],.reveal a[href*="google.com"]{padding:12px 16px!important;font-size:1rem!important;border-radius:12px!important;box-shadow:none!important;max-width:420px;margin:0 auto;width:100%}
+.reveal a[href*="yelp.com"] *,.reveal a[href*="google.com"] *{font-size:1rem!important}
+/* QR steps: tidy grid */
+.steps{display:grid!important;grid-template-columns:repeat(4,1fr);gap:10px!important;max-width:640px}
+.step-arrow{display:none!important}
+.step{min-width:0!important;padding:0!important;gap:6px!important}
+.step-label{font-size:.82rem!important}
+@media(max-width:600px){.steps{grid-template-columns:1fr 1fr}}
+/* white text left from the dark design: make it readable */
+.service-area-section strong,.section-dark strong{color:#1d1d1f!important;-webkit-text-fill-color:#1d1d1f!important}
+/* laptop menu: all pages in a neat grid */
+@media(min-width:821px){
+  .header-nav ul.open{display:grid!important;grid-template-columns:repeat(4,1fr);gap:4px 10px;padding:12px 24px 16px!important;max-width:1100px;margin:0 auto;left:0;right:0}
+  .header-nav ul li{border-bottom:0!important}
+  .header-nav ul li a{padding:10px 12px!important;font-size:.95rem!important;border-radius:8px}
+  .header-nav ul li a:hover,.header-nav ul li a.active{padding-left:12px!important}
+  .header-nav ul li.nav-call-li{grid-column:1 / -1}
+  .nav-call{margin:6px auto 0!important;max-width:360px;text-align:center}
+}
+/* repair tip cards: slim on every screen */
+.battery-tip{flex-direction:row!important;background:#fff!important;border:1px solid #e6e6e6!important;border-left:3px solid #F26522!important;border-radius:12px!important;padding:12px 16px!important;margin-bottom:10px!important;gap:12px!important;max-width:900px;margin-left:auto!important;margin-right:auto!important}
+.battery-tip-icon{font-size:1.3rem!important;line-height:1.3}
+.battery-tip h3{font-size:.98rem!important;margin-bottom:4px!important}
+/* social link line: never split a word */
+.soc-url{flex-direction:column!important;gap:6px!important}
+.soc-url a{word-break:normal!important;overflow-wrap:anywhere;font-size:.82rem!important}
+@media(min-width:760px) and (max-width:1000px){.social-card{padding:16px 10px!important}.qr-frame img{width:130px!important;height:130px!important}}
+@media(min-width:760px) and (max-width:1000px){.soc-url a{font-size:.68rem!important;overflow-wrap:normal!important}}
+
+</style>
 </head>
 <body>
 
@@ -271,7 +425,7 @@
 <header>
   <div class="header-brand">
     <a href="index.html" class="brand-link">
-      <img src="logo-pe.png" alt="Phone ElectriK" />
+      <img src="logo_pe_mark.png" alt="Phone ElectriK" width="317" height="201" />
       <div class="brand-words">
         <span class="brand-name" translate="no">Phone ElectriK</span>
         <span class="brand-tagline">Cell Phone &middot; Tablet Repair &amp; Accessories &middot; Torrance, CA</span>
@@ -285,17 +439,22 @@
   <nav class="header-nav">
     <ul id="navLinks">
       <li><a href="index.html">🏠 Home</a></li>
-      <li><a href="services.html">🔧 Services</a></li>
-      <li><a href="prepaid.html">📶 Prepaid Phone Lines</a></li>
+      <li><a href="services.html">🔧 Repair Services</a></li>
+      <li><a href="diagnostic.html">🔍 Diagnostic Service</a></li>
       <li><a href="what-we-fix.html">📱 What We Fix</a></li>
+      <li><a href="brands.html">🏷️ Brands &amp; Devices</a></li>
+      <li><a href="accessories.html">🛍️ Accessories &amp; Phones</a></li>
+      <li><a href="prepaid.html">📶 Prepaid Phone Lines</a></li>
       <li><a href="why-us.html">💡 Why Choose Us</a></li>
-      <li><a href="review.html">⭐ Reviews &amp; Leave Us a Review</a></li>
+      <li><a href="review.html">⭐ Customer Reviews</a></li>
+      <li><a href="leave-review.html">✍️ Leave Us a Review</a></li>
       <li><a href="policies.html" class="active">📋 Warranty &amp; Policies</a></li>
       <li><a href="contact.html">📍 Hours &amp; Location</a></li>
+      <li><a href="areas.html">🗺️ Areas We Serve</a></li>
       <li><a href="about.html">ℹ️ About Us</a></li>
       <li><a href="quote.html">✉️ Get a Free Quote</a></li>
-      <li><a href="social.html">&#128242; Follow Us</a></li>
-      <li><a href="tel:3233486756" class="nav-call">&#128222; Call Now — (323) 348-6756</a></li>
+      <li><a href="social.html">📲 Follow Us</a></li>
+      <li class="nav-call-li"><a href="tel:3233486756" class="nav-call">&#128222; Call Now &mdash; (323) 348-6756</a></li>
     </ul>
   </nav>
 </header>
@@ -306,7 +465,7 @@
   <h1>Policies &amp; Important Information</h1>
   <p>Please read before your repair. We want every customer to know exactly what to expect.</p>
 </div>
-<nav class="pbar" aria-label="Our pages"><div class="pbar-in"><span class="pbar-t">Our Pages &mdash; tap to open</span><a href="index.html">🏠 Home</a><a href="services.html">🔧 Services</a><a href="prepaid.html">📶 Prepaid Lines</a><a href="what-we-fix.html">📱 What We Fix</a><a href="why-us.html">💡 Why Us</a><a href="review.html">⭐ Reviews</a><a href="policies.html" class="on">📋 Policies</a><a href="contact.html">📍 Hours &amp; Location</a><a href="about.html">ℹ️ About</a><a href="quote.html">✉️ Free Quote</a><a href="social.html">📲 Follow Us</a></div></nav>
+<nav class="pbar" aria-label="Our pages"><div class="pbar-in"><span class="pbar-t">Our Pages &mdash; tap to open</span><a href="index.html">🏠 Home</a><a href="services.html">🔧 Repairs</a><a href="diagnostic.html">🔍 Diagnostic</a><a href="what-we-fix.html">📱 What We Fix</a><a href="brands.html">🏷️ Brands</a><a href="accessories.html">🛍️ Accessories</a><a href="prepaid.html">📶 Prepaid Lines</a><a href="why-us.html">💡 Why Us</a><a href="review.html">⭐ Reviews</a><a href="leave-review.html">✍️ Leave a Review</a><a href="policies.html" class="on">📋 Policies</a><a href="contact.html">📍 Hours &amp; Location</a><a href="areas.html">🗺️ Areas We Serve</a><a href="about.html">ℹ️ About</a><a href="quote.html">✉️ Free Quote</a><a href="social.html">📲 Follow Us</a></div></nav>
 
 
 <!-- POLICIES -->
@@ -399,6 +558,16 @@
 </section>
 
 
+<!-- NEXT PAGE -->
+<nav class="nextp" aria-label="More pages">
+  <p class="np-t">There&rsquo;s more to see &mdash; page 11 of 16</p>
+  <div class="np-row">
+    <a class="np-prev" href="leave-review.html"><small>&larr; Back</small><b>✍️ Leave Us a Review</b></a>
+    <a class="np-next" href="contact.html"><small>Next page &rarr;</small><b>📍 Hours &amp; Location</b></a>
+  </div>
+  <button type="button" class="np-menu" onclick="window.scrollTo({top:0,behavior:'smooth'});setTimeout(function(){var b=document.getElementById('hamBtn');if(b&&!b.classList.contains('open'))b.click()},350)">&#9776; See all pages</button>
+</nav>
+
 <!-- FOOTER -->
 <footer class="ft">
   <div class="ft-in">
@@ -459,82 +628,6 @@ document.addEventListener('click',function(e){
 
 
 <!-- Instagram Desktop Modal -->
-<div id="ig-modal" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.9);z-index:9999;align-items:center;justify-content:center;padding:20px;overflow-y:auto">
-  <div style="background:#111;border:2px solid #e1306c;border-radius:20px;max-width:440px;width:100%;padding:28px 28px 24px;text-align:center;position:relative;box-shadow:0 0 60px rgba(225,48,108,.25);margin:auto">
-    <button onclick="document.getElementById('ig-modal').style.display='none'" style="position:absolute;top:12px;right:16px;background:none;border:none;color:#fff;font-size:1.7rem;cursor:pointer;line-height:1">&times;</button>
-    <div style="width:52px;height:52px;background:linear-gradient(135deg,#833ab4,#fd1d1d,#fcb045);border-radius:14px;display:flex;align-items:center;justify-content:center;margin:0 auto 12px">
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="26" height="26" fill="white"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
-    </div>
-    <h3 style="color:#fff;font-size:1.15rem;font-weight:800;margin:0 0 6px">Find Us on Instagram</h3>
-    <p style="color:rgba(255,255,255,.55);font-size:.84rem;margin:0 0 18px;line-height:1.5">Instagram requires a login to view profiles on a computer. Two ways to reach us:</p>
-
-    <!-- Option 1: On your computer -->
-    <div style="background:rgba(255,255,255,.05);border:1px solid rgba(225,48,108,.4);border-radius:12px;padding:14px 16px;text-align:left;margin-bottom:12px">
-      <p style="color:#e1306c;font-weight:800;font-size:.85rem;margin:0 0 10px">&#128187; On Your Computer</p>
-      <div style="display:flex;align-items:center;gap:10px;margin-bottom:8px">
-        <span style="min-width:22px;height:22px;background:#e1306c;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-weight:800;color:#fff;font-size:.75rem;flex-shrink:0">1</span>
-        <span style="color:#fff;font-size:.88rem">Go to <strong>Instagram.com</strong> and log in</span>
-      </div>
-      <div style="display:flex;align-items:center;gap:10px;margin-bottom:8px">
-        <span style="min-width:22px;height:22px;background:#e1306c;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-weight:800;color:#fff;font-size:.75rem;flex-shrink:0">2</span>
-        <span style="color:#fff;font-size:.88rem">Search <strong>@phoneelectrik</strong></span>
-      </div>
-      <div style="display:flex;align-items:center;gap:10px;margin-bottom:12px">
-        <span style="min-width:22px;height:22px;background:#e1306c;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-weight:800;color:#fff;font-size:.75rem;flex-shrink:0">3</span>
-        <span style="color:#fff;font-size:.88rem">Click <strong>Follow</strong></span>
-      </div>
-      <a href="https://www.instagram.com/phoneelectrik" target="_blank" rel="noopener" style="display:block;background:linear-gradient(135deg,#833ab4,#fd1d1d,#fcb045);color:#fff;padding:10px 16px;border-radius:9px;font-weight:800;text-decoration:none;font-size:.88rem;text-align:center">Open Instagram.com &rarr;</a>
-    </div>
-
-    <!-- Divider -->
-    <div style="display:flex;align-items:center;gap:10px;margin-bottom:12px">
-      <div style="flex:1;height:1px;background:rgba(255,255,255,.12)"></div>
-      <span style="color:rgba(255,255,255,.35);font-size:.8rem;font-weight:700">OR</span>
-      <div style="flex:1;height:1px;background:rgba(255,255,255,.12)"></div>
-    </div>
-
-    <!-- Option 2: On your phone -->
-    <div style="background:rgba(255,255,255,.05);border:1px solid rgba(225,48,108,.4);border-radius:12px;padding:14px 16px;text-align:left">
-      <p style="color:#e1306c;font-weight:800;font-size:.85rem;margin:0 0 10px">&#128241; On Your Phone — Faster</p>
-      <div style="display:flex;align-items:flex-start;gap:12px">
-        <div style="flex:1">
-          <div style="display:flex;align-items:center;gap:10px;margin-bottom:7px">
-            <span style="min-width:22px;height:22px;background:#e1306c;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-weight:800;color:#fff;font-size:.75rem;flex-shrink:0">1</span>
-            <span style="color:#fff;font-size:.88rem">Open your phone camera</span>
-          </div>
-          <div style="display:flex;align-items:center;gap:10px;margin-bottom:7px">
-            <span style="min-width:22px;height:22px;background:#e1306c;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-weight:800;color:#fff;font-size:.75rem;flex-shrink:0">2</span>
-            <span style="color:#fff;font-size:.88rem">Point at the QR code</span>
-          </div>
-          <div style="display:flex;align-items:center;gap:10px">
-            <span style="min-width:22px;height:22px;background:#e1306c;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-weight:800;color:#fff;font-size:.75rem;flex-shrink:0">3</span>
-            <span style="color:#fff;font-size:.88rem">Tap the link &mdash; opens Instagram</span>
-          </div>
-        </div>
-        <img src="images/qr/instagram.png" width="100" height="100" alt="Instagram QR" style="border-radius:8px;background:#fff;padding:5px;flex-shrink:0">
-      </div>
-    </div>
-  </div>
-</div>
-<script>
-(function(){
-  var isMobile=/Mobi|Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
-  if(!isMobile){
-    document.querySelectorAll('a[href*="instagram.com/phoneelectrik"]').forEach(function(a){
-      a.addEventListener('click',function(e){
-        e.preventDefault();
-        document.getElementById('ig-modal').style.display='flex';
-      });
-    });
-    document.getElementById('ig-modal').addEventListener('click',function(e){
-      if(e.target===this)this.style.display='none';
-    });
-  }
-})();
-</script>
-
-
-
 <script>
 /* Tap-to-open boxes: show the title first, details when tapped */
 (function(){
