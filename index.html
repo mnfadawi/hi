@@ -344,6 +344,16 @@
     .pp-card li::before{content:"\2713";position:absolute;left:0;color:#F26522;font-weight:900}
     .pp-cta{text-align:center;font-size:.95rem;font-weight:700;color:#555;margin:0}
     .pp-cta a{color:#F26522}
+    /* EXPLORE TILES */
+    .ex-grid{display:grid;grid-template-columns:1fr;gap:12px;max-width:960px;margin:0 auto}
+    @media(min-width:640px){.ex-grid{grid-template-columns:1fr 1fr}}
+    .ex-tile{display:flex;align-items:center;gap:14px;background:#fff;border:1px solid #dde3ea;border-radius:var(--radius-lg);padding:16px 18px;color:#111;transition:border-color .2s,box-shadow .2s,transform .2s}
+    .ex-tile:hover{border-color:#F26522;box-shadow:0 6px 20px rgba(242,101,34,.12);transform:translateY(-2px)}
+    .ex-ic{font-size:1.6rem;flex-shrink:0;width:48px;height:48px;display:flex;align-items:center;justify-content:center;background:#fff3e0;border-radius:12px}
+    .ex-tx{flex:1;min-width:0;display:flex;flex-direction:column}
+    .ex-tx b{font-size:1rem;font-weight:800;color:#111}
+    .ex-tx span{font-size:.85rem;color:#555;line-height:1.45}
+    .ex-go{color:#F26522;font-weight:900;font-size:1.2rem;flex-shrink:0}
   </style>
 </head>
 <body>
@@ -381,14 +391,14 @@
     <ul id="navLinks">
       <li><a href="index.html" class="active">🏠 Home</a></li>
       <li><a href="services.html">🔧 Services</a></li>
-      <li><a href="services.html#prepaid">📶 Prepaid Phone Lines</a></li>
-      <li><a href="#brands">📱 What We Fix</a></li>
-      <li><a href="#why">💡 Why Choose Us</a></li>
+      <li><a href="prepaid.html">📶 Prepaid Phone Lines</a></li>
+      <li><a href="what-we-fix.html">📱 What We Fix</a></li>
+      <li><a href="why-us.html">💡 Why Choose Us</a></li>
       <li><a href="review.html">⭐ Reviews &amp; Leave Us a Review</a></li>
       <li><a href="policies.html">📋 Warranty &amp; Policies</a></li>
       <li><a href="contact.html">📍 Hours &amp; Location</a></li>
-      <li><a href="contact.html#about">ℹ️ About Us</a></li>
-      <li><a href="contact.html#quote">✉️ Get a Free Quote</a></li>
+      <li><a href="about.html">ℹ️ About Us</a></li>
+      <li><a href="quote.html">✉️ Get a Free Quote</a></li>
       <li><a href="social.html">&#128242; Follow Us</a></li>
       <li><a href="tel:3233486756" class="nav-call">&#128222; Call Now — (323) 348-6756</a></li>
     </ul>
@@ -536,6 +546,29 @@
     <div class="trust-item">💵 Cash · Debit · Credit · Zelle · Apple Pay · Google Pay</div>
   </div>
 </div>
+
+<!-- EXPLORE OUR PAGES -->
+<section class="section" id="explore">
+  <div class="container">
+    <div class="section-header center">
+      <div class="label">Find What You Need</div>
+      <h2 class="title">Explore Our Website</h2>
+      <p class="sub">Tap a page to learn more. You can also open the <strong>Menu</strong> at the top anytime.</p>
+    </div>
+    <div class="ex-grid">
+      <a class="ex-tile" href="services.html"><span class="ex-ic">🔧</span><span class="ex-tx"><b>Services</b><span>Every repair we do: screens, batteries, charging ports, laptops, consoles and more.</span></span><span class="ex-go" aria-hidden="true">&rarr;</span></a>
+      <a class="ex-tile" href="what-we-fix.html"><span class="ex-ic">📱</span><span class="ex-tx"><b>What We Fix</b><span>Our most common repairs, and the brands and devices we fix.</span></span><span class="ex-go" aria-hidden="true">&rarr;</span></a>
+      <a class="ex-tile" href="prepaid.html"><span class="ex-ic">📶</span><span class="ex-tx"><b>Prepaid Phone Lines</b><span>Simple Mobile and Lyca Mobile. Data, talk, text and hotspot.</span></span><span class="ex-go" aria-hidden="true">&rarr;</span></a>
+      <a class="ex-tile" href="why-us.html"><span class="ex-ic">💡</span><span class="ex-tx"><b>Why Choose Us</b><span>Affordable, fast and honest. See why people trust us.</span></span><span class="ex-go" aria-hidden="true">&rarr;</span></a>
+      <a class="ex-tile" href="review.html"><span class="ex-ic">⭐</span><span class="ex-tx"><b>Reviews</b><span>4.7&#9733; on Yelp, 4.6&#9733; on Google. Read reviews or leave one.</span></span><span class="ex-go" aria-hidden="true">&rarr;</span></a>
+      <a class="ex-tile" href="policies.html"><span class="ex-ic">📋</span><span class="ex-tx"><b>Warranty &amp; Policies</b><span>Our 90-day warranty and what to know before your repair.</span></span><span class="ex-go" aria-hidden="true">&rarr;</span></a>
+      <a class="ex-tile" href="contact.html"><span class="ex-ic">📍</span><span class="ex-tx"><b>Hours &amp; Location</b><span>Store hours, directions and how to reach us.</span></span><span class="ex-go" aria-hidden="true">&rarr;</span></a>
+      <a class="ex-tile" href="about.html"><span class="ex-ic">ℹ️</span><span class="ex-tx"><b>About Us</b><span>Our story: repair it, don&rsquo;t replace it.</span></span><span class="ex-go" aria-hidden="true">&rarr;</span></a>
+      <a class="ex-tile" href="quote.html"><span class="ex-ic">✉️</span><span class="ex-tx"><b>Get a Free Quote</b><span>Tell us what&rsquo;s wrong and we&rsquo;ll tell you the price.</span></span><span class="ex-go" aria-hidden="true">&rarr;</span></a>
+      <a class="ex-tile" href="social.html"><span class="ex-ic">📲</span><span class="ex-tx"><b>Follow Us</b><span>Repair videos and tips on TikTok and Instagram.</span></span><span class="ex-go" aria-hidden="true">&rarr;</span></a>
+    </div>
+  </div>
+</section>
 
 <!-- FEATURED SERVICES -->
 <section class="section" id="services">
@@ -769,7 +802,7 @@
   <p>Walk in anytime — no appointment needed. Most repairs done while you wait.</p>
   <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap">
     <a href="tel:3233486756" class="btn btn-white">📞 (323) 348-6756</a>
-    <a href="contact.html#quote" class="btn btn-ghost">✉️ Get a Free Quote</a>
+    <a href="quote.html" class="btn btn-ghost">✉️ Get a Free Quote</a>
   </div>
   <p style="margin-top:20px;opacity:.7;font-size:.84rem">3025 Artesia Blvd STE 101, Torrance, CA 90504 · Mon–Sat 9AM–8PM · Sun 10AM–6PM</p>
 </div>
@@ -913,6 +946,13 @@ function toggleHam(){
   document.getElementById('navLinks').classList.toggle('open');
   document.getElementById('hamBtn').classList.toggle('open');
 }
+document.querySelectorAll('#navLinks a').forEach(function(a){
+  a.addEventListener('click',function(){
+    if(this.parentElement.classList.contains('has-dropdown')&&window.innerWidth<=820)return;
+    document.getElementById('navLinks').classList.remove('open');
+    var h=document.getElementById('hamBtn');if(h)h.classList.remove('open');
+  });
+});
 function fixPadding(){document.body.style.paddingTop=document.querySelector('header').offsetHeight+'px'}
 fixPadding();
 window.addEventListener('resize',fixPadding);

@@ -237,14 +237,14 @@
     <ul id="navLinks">
       <li><a href="index.html">🏠 Home</a></li>
       <li><a href="services.html" class="active">🔧 Services</a></li>
-      <li><a href="#prepaid">📶 Prepaid Phone Lines</a></li>
-      <li><a href="index.html#brands">📱 What We Fix</a></li>
-      <li><a href="index.html#why">💡 Why Choose Us</a></li>
+      <li><a href="prepaid.html">📶 Prepaid Phone Lines</a></li>
+      <li><a href="what-we-fix.html">📱 What We Fix</a></li>
+      <li><a href="why-us.html">💡 Why Choose Us</a></li>
       <li><a href="review.html">⭐ Reviews &amp; Leave Us a Review</a></li>
       <li><a href="policies.html">📋 Warranty &amp; Policies</a></li>
       <li><a href="contact.html">📍 Hours &amp; Location</a></li>
-      <li><a href="contact.html#about">ℹ️ About Us</a></li>
-      <li><a href="contact.html#quote">✉️ Get a Free Quote</a></li>
+      <li><a href="about.html">ℹ️ About Us</a></li>
+      <li><a href="quote.html">✉️ Get a Free Quote</a></li>
       <li><a href="social.html">&#128242; Follow Us</a></li>
       <li><a href="tel:3233486756" class="nav-call">&#128222; Call Now — (323) 348-6756</a></li>
     </ul>
@@ -853,6 +853,13 @@ function toggleHam(){
   document.getElementById('navLinks').classList.toggle('open');
   document.getElementById('hamBtn').classList.toggle('open');
 }
+document.querySelectorAll('#navLinks a').forEach(function(a){
+  a.addEventListener('click',function(){
+    if(this.parentElement.classList.contains('has-dropdown')&&window.innerWidth<=820)return;
+    document.getElementById('navLinks').classList.remove('open');
+    var h=document.getElementById('hamBtn');if(h)h.classList.remove('open');
+  });
+});
 function fixPadding(){document.body.style.paddingTop=document.querySelector('header').offsetHeight+'px'}
 fixPadding();
 window.addEventListener('resize',fixPadding);
