@@ -67,3 +67,9 @@ Own folder: only Phone ElectriK. See `../HOW-TO-WORK-WITH-ME.md` for general rul
 ## 2026-12-13 — Service areas: everyone is welcome (live, PR #50)
 - The city list is examples only, not limits. Owner: everyone is welcome, from anywhere in Southern California / South Bay / Torrance area.
 - Added: "& All Surrounding Areas" + "Everyone is welcome!" in the top bar; "These are just some of the cities near us. Everyone is welcome, no matter where you're coming from in Southern California." in Where We Serve sections; "+ All Surrounding Areas" tag; footer and FAQ lines. Cities were kept.
+
+## 2026-12-13 — Pages fully separate + smallest screens (live, PR #51)
+- Owner wants NO repeated sections across pages. Each page shows only its own info, plus the menu, the "See Our Other Pages" box and the footer.
+- Follow Us / DM info is only on social.html. Where We Serve, the cities, "Everyone is welcome" and the store-inside photo are only on contact.html (Hours & Location). The urgency bar and "Ready to Get Your Device Fixed?" are only on the home page.
+- The footer's big social box was replaced by one link to social.html.
+- Small-screen CSS (max-width 360px) on all pages and links.html: tested 32 devices from a 280px folded Galaxy Fold to a 4K TV. Only Chromium is available here (no real Safari).
