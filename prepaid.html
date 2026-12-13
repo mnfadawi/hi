@@ -223,6 +223,48 @@
     .social-section .tabs button{background:#222;color:#fff;border-color:#444}
     .social-section .tabs button.on{background:#F26522;border-color:#F26522;color:#fff}
   </style>
+<style id="calm">
+/* CALM LOOK: small call button, lighter header and menu */
+.hero-btns a:first-child,.cta-band .btn-white{animation:none!important}
+.mobile-call-bar{display:none}
+@media(max-width:820px){
+  .mobile-call-bar{display:flex!important;left:auto!important;right:14px!important;bottom:calc(14px + env(safe-area-inset-bottom))!important;
+    background:#1a1a1a!important;color:#fff!important;font-size:.9rem!important;font-weight:700!important;letter-spacing:0!important;
+    padding:10px 16px!important;border-radius:999px!important;border:1px solid rgba(242,101,34,.7)!important;
+    box-shadow:0 4px 14px rgba(0,0,0,.35)!important;gap:6px}
+  body:has(#navLinks.open) .mobile-call-bar{display:none!important}
+  footer.ft{padding-bottom:76px!important}
+  .brand-link{padding:8px 14px!important;gap:12px!important}
+  .brand-link img{height:40px!important;width:auto!important}
+  .brand-name{font-size:1.15rem!important}
+  .brand-tagline{display:none}
+  .hamburger{padding:7px 12px!important;gap:8px!important;border-width:1px!important;border-radius:8px!important;margin-right:10px!important;background:transparent!important;box-shadow:none!important}
+  .ham-label{font-size:.82rem!important}
+  .ham-icon{gap:4px!important}.ham-icon span{width:18px!important;height:2px!important}
+  .hamburger.open .ham-icon span:first-child{transform:rotate(45deg) translate(4px,4px)!important}
+  .hamburger.open .ham-icon span:last-child{transform:rotate(-45deg) translate(4px,-4px)!important}
+  .header-nav ul{padding:4px 0 10px!important;border-bottom-width:1px!important}
+  .header-nav ul li a{padding:11px 22px!important;font-size:.95rem!important;font-weight:600!important}
+  .header-nav ul li a:hover,.header-nav ul li a.active{padding-left:26px!important}
+  .nav-call{background:transparent!important;color:#fff!important;border:1px solid rgba(242,101,34,.8)!important;margin:10px 22px 2px!important;padding:10px 16px!important;font-size:.92rem!important}
+}
+@media(max-width:700px){
+  .pbar{padding:6px 0 8px!important}
+  .pbar::before{content:"Our pages — swipe →";display:block;text-align:center;font-size:.68rem;font-weight:800;color:#999;letter-spacing:.06em;text-transform:uppercase;margin-bottom:5px}
+  .pbar-t{display:none!important}
+  .pbar-in{flex-wrap:nowrap!important;justify-content:flex-start!important;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding:0 12px 2px!important}
+  .pbar-in::-webkit-scrollbar{display:none}
+  .pbar a{flex:0 0 auto}
+  .tabs{flex-wrap:nowrap!important;justify-content:flex-start!important;overflow-x:auto;scrollbar-width:none;padding:12px 12px 2px!important}
+  .tabs::-webkit-scrollbar{display:none}
+  .battery-tip{flex-direction:row!important;background:#fff!important;border:1px solid #e6e6e6!important;border-left:3px solid #F26522!important;border-radius:12px!important;padding:12px 14px!important;margin-bottom:10px!important;gap:10px!important}
+  .battery-tip-icon{font-size:1.3rem!important;line-height:1.3}
+  .battery-tip h3{font-size:.95rem!important;margin-bottom:6px!important}
+  .acc-btn{font-size:.82rem!important;padding:6px 12px!important}
+  .tabs button{flex:0 0 auto;font-size:.84rem!important;padding:8px 14px!important;min-height:40px!important;border-width:1px!important;border-radius:999px!important;white-space:nowrap}
+}
+</style>
+<script>document.addEventListener('DOMContentLoaded',function(){var a=document.querySelector('.pbar a.on'),r=a&&a.parentElement;if(r&&r.scrollWidth>r.clientWidth){r.scrollLeft=a.offsetLeft-(r.clientWidth-a.offsetWidth)/2}})</script>
 </head>
 <body>
 
@@ -326,7 +368,7 @@
 </footer>
 
 <!-- FLOATING MOBILE CALL BUTTON -->
-<a href="tel:3233486756" class="mobile-call-bar" aria-label="Call Phone ElectriK">📞 Call Now &mdash; (323) 348-6756</a>
+<a href="tel:3233486756" class="mobile-call-bar" aria-label="Call Phone ElectriK">📞 Call Us</a>
 
 <script>
   function toggleNav(){document.getElementById('navLinks').classList.toggle('open')}
