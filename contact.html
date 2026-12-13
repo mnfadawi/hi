@@ -445,6 +445,87 @@ footer.ft{background:#f7f7f7!important;color:#555!important;border-top:1px solid
 @media(min-width:760px) and (max-width:1000px){.soc-url a{font-size:.68rem!important;overflow-wrap:normal!important}}
 
 </style>
+<style id="v7">
+/* v7: quick contact row, grouped menu, home sections, finder, faq */
+.qbar{display:flex;gap:6px;justify-content:center;background:#fff;border-bottom:1px solid #eee;padding:6px 8px}
+.qbar a{flex:1 1 0;min-width:0;max-width:170px;display:flex;align-items:center;justify-content:center;gap:5px;padding:7px 4px;border:1px solid #e3e3e3;border-radius:999px;background:#fff;color:#1d1d1f!important;font-size:.8rem;font-weight:700;text-decoration:none;white-space:nowrap}
+.qbar a:hover{border-color:#F26522;background:#fff5ee}
+.qbar a.q-quote{background:#F26522;border-color:#F26522;color:#fff!important}
+.qbar.q-wait{display:none}
+.mobile-call-bar{display:none!important}
+.qinfo{margin:0;padding:8px 12px;text-align:center;font-size:.8rem;color:#444;background:#fafafa;border-bottom:1px solid #eee}
+.qinfo b{color:#1d1d1f}
+.qinfo .oh-open{color:#1a7f37;font-weight:700}
+.qinfo .oh-closed{color:#b42318;font-weight:700}
+.qinfo a{color:#C24E12;font-weight:700}
+/* grouped menu */
+.header-nav ul li.nav-grp{grid-column:1 / -1;border-bottom:0!important;padding:10px 10px 2px;font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#C24E12}
+@media(min-width:821px){
+  .header-nav ul.open{display:block!important;columns:3;column-gap:28px}
+  .header-nav ul li{break-inside:avoid}
+  .header-nav ul li.nav-grp{break-after:avoid;padding:12px 12px 2px}
+  .header-nav ul li.nav-grp.col-new{break-before:column;padding-top:0}
+  .header-nav ul li.nav-call-li{column-span:all;padding-top:6px}
+}
+/* home */
+.h-top h1 small{display:block;font-size:.55em;font-weight:700;color:#C24E12;margin-top:6px}
+.h-btns4{display:grid;grid-template-columns:1fr 1fr;gap:8px;max-width:620px;margin:14px auto 0}
+.h-btns4 a{display:flex;align-items:center;justify-content:center;gap:6px;padding:12px 8px;border-radius:12px;font-weight:800;font-size:.95rem;text-decoration:none;border:1.5px solid #ddd;background:#fff;color:#1d1d1f}
+.h-btns4 a.hb-quote{background:#F26522;border-color:#F26522;color:#fff}
+.h-btns4 a:hover{border-color:#F26522}
+@media(min-width:700px){.h-btns4{grid-template-columns:repeat(4,1fr)}}
+.h-sec{padding:18px 0 4px}
+.h-sec h2{font-size:1.25rem;font-weight:900;text-align:center;margin:0 0 4px;color:#1d1d1f}
+.h-sec .h-tap{text-align:center;margin:0 0 12px;font-size:.88rem}
+.pop{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.pop a{min-width:0;overflow:hidden}
+.pop a{display:flex;gap:8px;align-items:center;padding:10px;border:1px solid #ececec;border-radius:12px;background:#fff;text-decoration:none;color:#1d1d1f}
+.pop a:hover{border-color:#F26522;background:#fffaf6}
+.pop a span{font-size:1.3rem}
+.pop a b{display:block;font-size:.88rem}
+.pop a small{display:block;font-size:.72rem;color:#666}
+.pop a:last-child:nth-child(odd){grid-column:1 / -1}
+@media(min-width:700px){.pop{grid-template-columns:repeat(3,minmax(0,1fr))}.pop a:last-child:nth-child(odd){grid-column:auto}}
+@media(min-width:1100px){.pop{grid-template-columns:repeat(5,minmax(0,1fr))}}
+.finder{max-width:720px;margin:0 auto;background:#fff8f3;border:1px solid #f3e3d8;border-radius:14px;padding:14px}
+.finder .f-row{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.finder label{display:block;font-size:.78rem;font-weight:800;color:#333;margin-bottom:4px}
+.finder select{width:100%;padding:11px 10px;border:1.5px solid #ddd;border-radius:10px;font-size:16px;background:#fff;color:#1d1d1f}
+.f-out{margin-top:12px;background:#fff;border:1px solid #eee;border-radius:12px;padding:12px;font-size:.9rem;color:#333;line-height:1.5}
+.f-out b{color:#1d1d1f}
+.f-acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.f-acts a{flex:1 1 140px;text-align:center;padding:10px 8px;border-radius:10px;font-weight:800;font-size:.88rem;text-decoration:none;border:1.5px solid #ddd;color:#1d1d1f;background:#fff}
+.f-acts a.fa-main{background:#F26522;border-color:#F26522;color:#fff}
+@media(max-width:380px){.finder .f-row{grid-template-columns:1fr}}
+.trust{max-width:720px;margin:0 auto}
+.trust img{width:100%;height:auto;max-height:190px;object-fit:cover;border-radius:14px;display:block}
+.trust ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.trust li{font-size:.9rem;color:#333;background:#fff;border:1px solid #eee;border-radius:10px;padding:8px 12px}
+.trust li b{color:#1d1d1f}
+.trust li a{color:#C24E12;font-weight:700}
+.trust-cap{text-align:center;font-size:.85rem;color:#444;margin:8px 0 0}.trust-cap a{color:#C24E12;font-weight:700}
+.pop a div{min-width:0}
+.h-end{text-align:center;padding:16px 12px 6px}
+.h-end p{margin:0 0 10px;font-weight:800;color:#1d1d1f}
+/* faq */
+.faq-wrap{max-width:820px;margin:0 auto;padding:16px 16px 6px}
+.faq-wrap details{background:#fff;border:1px solid #eaeaea;border-radius:12px;margin-bottom:8px}
+.faq-wrap summary{cursor:pointer;padding:13px 14px;font-weight:800;font-size:.95rem;color:#1d1d1f;list-style:none;position:relative;padding-right:36px}
+.faq-wrap summary::-webkit-details-marker{display:none}
+.faq-wrap summary::after{content:"+";position:absolute;right:14px;top:10px;font-size:1.2rem;color:#F26522}
+.faq-wrap details[open] summary::after{content:"\2212"}
+.faq-wrap details p{margin:0;padding:0 14px 13px;color:#444;font-size:.9rem;line-height:1.6}
+.faq-wrap details p a{color:#C24E12;font-weight:700}
+/* quote by text */
+.q-alt{display:block;width:100%;margin-top:10px;padding:14px;border-radius:10px;border:2px solid #F26522;background:#fff;color:#C24E12;font-weight:800;font-size:1rem;cursor:pointer}
+.q-alt:hover{background:#fff5ee}
+.q-pref{display:flex;gap:8px;flex-wrap:wrap}
+.q-pref label{text-transform:none!important;letter-spacing:0!important;flex:1 1 130px;margin:0!important;display:flex;align-items:center;gap:6px;border:1.5px solid #ddd;border-radius:10px;padding:9px 12px;font-weight:700;font-size:.9rem;cursor:pointer;background:#fff}
+.q-ok{display:none;margin-top:12px;padding:12px;border-radius:10px;background:#ecfdf3;border:1px solid #abefc6;color:#05603a;font-size:.9rem;font-weight:600}
+[id]{scroll-margin-top:var(--hh,120px)}
+@media(max-width:480px){.qbar{gap:4px;padding:5px 6px}.qbar a{font-size:.74rem;gap:3px;padding:7px 2px}.qbar .ql{display:none}}
+@media(min-width:481px){.qbar .qs{display:none}}
+</style>
 </head>
 <body>
 
@@ -473,22 +554,29 @@ footer.ft{background:#f7f7f7!important;color:#555!important;border-top:1px solid
       <span class="ham-label">Menu</span>
     </button>
   </div>
+  <div class="qbar" id="qbar"><a href="tel:3233486756">&#128222; Call</a><a href="sms:+13233486756">&#128172; Text</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Phone+ElectriK+3025+Artesia+Blvd+Torrance+CA+90504" target="_blank" rel="noopener">&#128205; Directions</a><a href="quote.html" class="q-quote">&#9993;&#65039; <span class="ql">Free </span>Quote</a></div>
   <nav class="header-nav">
     <ul id="navLinks">
       <li><a href="index.html">🏠 Home</a></li>
+      <li class="nav-grp" aria-hidden="true">Repairs</li>
       <li><a href="services.html">🔧 Repair Services</a></li>
       <li><a href="diagnostic.html">🔍 Diagnostic Service</a></li>
       <li><a href="what-we-fix.html">📱 What We Fix</a></li>
       <li><a href="brands.html">🏷️ Brands &amp; Devices</a></li>
+      <li class="nav-grp" aria-hidden="true">Shop</li>
       <li><a href="accessories.html">🛍️ Accessories &amp; Phones</a></li>
       <li><a href="prepaid.html">📶 Prepaid Phone Lines</a></li>
-      <li><a href="why-us.html">💡 Why Choose Us</a></li>
+      <li class="nav-grp col-new" aria-hidden="true">Reviews</li>
       <li><a href="review.html">⭐ Customer Reviews</a></li>
       <li><a href="leave-review.html">✍️ Leave Us a Review</a></li>
+      <li class="nav-grp" aria-hidden="true">About Us</li>
+      <li><a href="about.html">ℹ️ About Us</a></li>
+      <li><a href="why-us.html">💡 Why Choose Us</a></li>
       <li><a href="policies.html">📋 Warranty &amp; Policies</a></li>
+      <li><a href="faq.html">❓ Questions (FAQ)</a></li>
+      <li class="nav-grp col-new" aria-hidden="true">Contact</li>
       <li><a href="contact.html" class="active">📍 Hours &amp; Location</a></li>
       <li><a href="areas.html">🗺️ Areas We Serve</a></li>
-      <li><a href="about.html">ℹ️ About Us</a></li>
       <li><a href="quote.html">✉️ Get a Free Quote</a></li>
       <li><a href="social.html">📲 Follow Us</a></li>
       <li class="nav-call-li"><a href="tel:3233486756" class="nav-call">&#128222; Call Now &mdash; (323) 348-6756</a></li>
@@ -502,7 +590,8 @@ footer.ft{background:#f7f7f7!important;color:#555!important;border-top:1px solid
   <h1>Contact Phone ElectriK</h1>
   <p>No appointment needed — walk in or call us. We're here to help.</p>
 </div>
-<nav class="pbar" aria-label="Our pages"><div class="pbar-in"><span class="pbar-t">Our Pages &mdash; tap to open</span><a href="index.html">🏠 Home</a><a href="services.html">🔧 Repairs</a><a href="diagnostic.html">🔍 Diagnostic</a><a href="what-we-fix.html">📱 What We Fix</a><a href="brands.html">🏷️ Brands</a><a href="accessories.html">🛍️ Accessories</a><a href="prepaid.html">📶 Prepaid Lines</a><a href="why-us.html">💡 Why Us</a><a href="review.html">⭐ Reviews</a><a href="leave-review.html">✍️ Leave a Review</a><a href="policies.html">📋 Policies</a><a href="contact.html" class="on">📍 Hours &amp; Location</a><a href="areas.html">🗺️ Areas We Serve</a><a href="about.html">ℹ️ About</a><a href="quote.html">✉️ Free Quote</a><a href="social.html">📲 Follow Us</a></div></nav>
+<p class="qinfo" id="qinfo">&#128336; <span class="oh">Mon&ndash;Sat 9AM&ndash;8PM &middot; Sun 10AM&ndash;6PM</span> &middot; 3025 Artesia Blvd STE 101, Torrance &middot; <a href="tel:3233486756">(323) 348-6756</a></p>
+<nav class="pbar" aria-label="Our pages"><div class="pbar-in"><span class="pbar-t">Our Pages &mdash; tap to open</span><a href="index.html">🏠 Home</a><a href="services.html">🔧 Repairs</a><a href="diagnostic.html">🔍 Diagnostic</a><a href="what-we-fix.html">📱 What We Fix</a><a href="brands.html">🏷️ Brands</a><a href="accessories.html">🛍️ Accessories</a><a href="prepaid.html">📶 Prepaid Lines</a><a href="review.html">⭐ Reviews</a><a href="leave-review.html">✍️ Leave a Review</a><a href="about.html">ℹ️ About</a><a href="why-us.html">💡 Why Us</a><a href="policies.html">📋 Warranty</a><a href="faq.html">❓ FAQ</a><a href="contact.html" class="on">📍 Hours &amp; Location</a><a href="areas.html">🗺️ Areas We Serve</a><a href="quote.html">✉️ Free Quote</a><a href="social.html">📲 Follow Us</a></div></nav>
 
 
 
@@ -545,9 +634,9 @@ footer.ft{background:#f7f7f7!important;color:#555!important;border-top:1px solid
 
 <!-- NEXT PAGE -->
 <nav class="nextp" aria-label="More pages">
-  <p class="np-t">There&rsquo;s more to see &mdash; page 12 of 16</p>
+  <p class="np-t">There&rsquo;s more to see &mdash; page 14 of 17</p>
   <div class="np-row">
-    <a class="np-prev" href="policies.html"><small>&larr; Back</small><b>📋 Warranty &amp; Policies</b></a>
+    <a class="np-prev" href="faq.html"><small>&larr; Back</small><b>❓ Questions (FAQ)</b></a>
     <a class="np-next" href="areas.html"><small>Next page &rarr;</small><b>🗺️ Areas We Serve</b></a>
   </div>
   <button type="button" class="np-menu" onclick="window.scrollTo({top:0,behavior:'smooth'});setTimeout(function(){var b=document.getElementById('hamBtn');if(b&&!b.classList.contains('open'))b.click()},350)">&#9776; See all pages</button>
@@ -683,6 +772,41 @@ document.addEventListener('click',function(e){
   var first=document.querySelector('.tab-panel'); var start=first.id;
   if(location.hash){var el=document.getElementById(location.hash.slice(1)); if(el){var p=el.closest('.tab-panel'); if(p) start=p.id;}}
   show(start);
+})();
+</script>
+<script id="pe-v7">
+(function(){
+  /* open now / closed (store time, Los Angeles) */
+  try{
+    var el=document.querySelector('#qinfo .oh');
+    if(el){
+      var p=new Intl.DateTimeFormat('en-US',{timeZone:'America/Los_Angeles',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
+      var g=function(t){for(var i=0;i<p.length;i++)if(p[i].type==t)return p[i].value};
+      var d=g('weekday'),h=(+g('hour'))%24+(+g('minute'))/60;
+      var sun=d=='Sun',o=sun?10:9,c=sun?18:20,cl=sun?'6PM':'8PM',ol=sun?'10AM':'9AM';
+      if(h>=o&&h<c)el.innerHTML='<span class="oh-open">Open now</span> until '+cl;
+      else if(h<o)el.innerHTML='<span class="oh-closed">Closed now</span> &middot; opens today '+ol;
+      else el.innerHTML='<span class="oh-closed">Closed now</span> &middot; opens tomorrow '+(d=='Sat'?'10AM':'9AM');
+    }
+  }catch(e){}
+  /* text links: iPhone uses &body=, others ?body= */
+  window.peSms=function(body){var ios=/iPhone|iPad|iPod/.test(navigator.userAgent)||(navigator.platform=='MacIntel'&&navigator.maxTouchPoints>1);return 'sms:+13233486756'+(body?(ios?'&':'?')+'body='+encodeURIComponent(body):'')};
+  /* home: show the quick row only after the big buttons scroll away */
+  var hb=document.getElementById('hbtns'),qb=document.getElementById('qbar');
+  if(hb&&qb&&'IntersectionObserver' in window){
+    qb.classList.add('q-wait');
+    new IntersectionObserver(function(es){es.forEach(function(e){qb.classList.toggle('q-wait',e.isIntersecting)})},{rootMargin:'-80px 0px 0px 0px'}).observe(hb);
+  }
+  /* Google Analytics events: call, text, directions, quote */
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('a');if(!a||typeof gtag!='function')return;
+    var h=a.getAttribute('href')||'',ev=null;
+    if(h.indexOf('tel:')==0)ev='click_call';
+    else if(h.indexOf('sms:')==0)ev='click_text';
+    else if(/google\.com\/maps|maps\.apple\.com/.test(h))ev='click_directions';
+    else if(/quote\.html/.test(h))ev='click_quote';
+    if(ev)gtag('event',ev,{page_path:location.pathname,link_text:(a.textContent||'').trim().slice(0,60)});
+  },true);
 })();
 </script>
 </body>
