@@ -55,3 +55,11 @@ Own folder: only Phone ElectriK. See `../HOW-TO-WORK-WITH-ME.md` for general rul
 - Lyca Mobile: 1 · 5 · 8 · 15 · 18 · 25 GB · 2 Unlimited plans; unlimited US talk & text (owner confirmed); 1/3/6/12 months; hotspot every plan (1–25 GB); unlimited intl talk & text 100+ countries; Wi-Fi calling, call forwarding; unlimited roaming Canada & Mexico; SIM or eSIM; 5G/4G LTE.
 - Where: home page (after What We Fix + trust bar line), services page (after Accessories, #prepaid), links page What We Sell card.
 - Owner wants a preview picture before anything is published.
+
+## 2026-12-13 — Every menu item is its own page (live, PR #49)
+- Pages: index, services, prepaid, what-we-fix, why-us, review, policies, contact (Hours & Location), about, quote, social. Every menu item opens its own page. Menu closes on tap.
+- Each page holds ONLY its own info. Prepaid is only on prepaid.html. What We Fix and the brands are only on what-we-fix.html. Why Choose Us is only on why-us.html. About and the quote form are only on about.html and quote.html.
+- Home page: hero, device photos, trust bar, "Explore Our Website" (10 page buttons), Follow Us, CTA, South Bay section with the store-inside photo.
+- Every page: "See Our Other Pages" box above the footer.
+- The 2 prepaid counter photos (added by another chat on Dec 6) were deleted. Both showed prices.
+- Owner rules: never delete info from the site (moving it to its own page is OK). Show preview pictures on phone/iPad/laptop/PC and explain exactly what changes, then wait for "publish".
