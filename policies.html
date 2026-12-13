@@ -154,6 +154,40 @@
       [style*="display:flex;align-items:flex-start;gap:1"]{display:block!important}
     }
     img{max-width:100%}
+  
+    /* ===== CLEAN LAYOUT (shorter pages, less orange, less empty space) ===== */
+    .service-bar.sb-slim{display:block;background:#1a1a1a;color:#cfcfcf;font-size:.78rem;font-weight:600;line-height:1.45;padding:7px 12px;text-align:center;border-bottom:1px solid #2c2c2c}
+    .service-bar.sb-slim b{color:#F26522}
+    .page-hero{background:#151515!important;padding:26px 18px 24px!important}
+    .page-hero h1{font-size:clamp(1.45rem,5vw,2.1rem)!important;margin-bottom:6px!important}
+    .page-hero p{font-size:.92rem!important;line-height:1.55}
+    .section,.service-area-section,.social-section,.how-section{padding-top:34px!important;padding-bottom:34px!important}
+    .section-header{margin-bottom:20px!important}
+    .section-header .sub,.sub{font-size:.92rem}
+    .container{max-width:1040px}
+    /* tap-to-open boxes */
+    .acc{cursor:default}
+    .acc .acc-body{display:none;margin-top:10px}
+    .acc.acc-open .acc-body{display:block}
+    .acc-btn{display:inline-flex;align-items:center;gap:6px;margin-top:8px;background:#fff;border:1.5px solid #F26522;color:#F26522;font-weight:800;font-size:.82rem;padding:6px 14px;border-radius:50px;cursor:pointer;font-family:inherit}
+    .acc.acc-open .acc-btn b{transform:rotate(180deg)}
+    .acc-btn b{transition:transform .2s;display:inline-block}
+    .card.acc,.policy-card.acc,.pp-card.acc{padding:16px 18px!important}
+    .card.acc .card-icon{width:40px!important;height:40px!important;font-size:1.25rem!important;margin-bottom:8px!important}
+    .cards-grid,.policies-grid{gap:12px!important}
+    /* compact "See Our Other Pages" */
+    .more-pages{padding:24px 0!important}
+    .more-pages h2{font-size:1.1rem!important}
+    .more-pages p{margin-bottom:12px!important;font-size:.85rem!important}
+    .mp-grid{gap:8px!important}
+    .mp-grid a{padding:9px 10px!important;font-size:.84rem!important;border-radius:10px!important}
+    /* compact footer */
+    footer.ft{background:#111;color:#aaa;padding:22px 16px 90px;text-align:center;font-size:.85rem;line-height:1.6}
+    footer.ft p{margin:0 0 4px}
+    footer.ft .ft-name{color:#fff;font-weight:900;letter-spacing:.04em;text-transform:uppercase}
+    footer.ft a{color:#F26522;font-weight:700}
+    footer.ft .ft-small{font-size:.75rem;color:#777;margin-top:8px}
+    @media(min-width:821px){footer.ft{padding-bottom:24px}}
   </style>
 </head>
 <body>
@@ -166,11 +200,7 @@
   </defs>
 </svg>
 
-<div class="service-bar">
-  <span class="service-bar-title">&#128205; Serving the South Bay Area</span>
-  <span class="service-bar-cities">Torrance &bull; Redondo Beach &bull; Hermosa Beach &bull; Manhattan Beach &bull; El Segundo &bull; Lomita &bull; Wilmington &bull; Long Beach &bull; Gardena &bull; Palos Verdes Peninsula &bull; Carson &bull; Compton &bull; Lawndale &bull; Hawthorne &bull; &amp; All Surrounding Areas</span>
-  <span class="service-bar-cities" style="margin-top:4px">Everyone is welcome!</span>
-</div>
+<div class="service-bar sb-slim">&#128205; Torrance, CA &middot; Serving the South Bay &amp; all surrounding areas &middot; <b>Everyone is welcome</b></div>
 
 <!-- HEADER -->
 <header>
@@ -225,6 +255,7 @@
           <li><span class="pi pi-check">✓</span><span>Keep your receipt — required to claim your warranty</span></li>
           <li><span class="pi pi-x">✕</span><span>Warranty voided by physical damage: cracked glass, broken frame, damaged LCD/OLED</span></li>
           <li><span class="pi pi-x">✕</span><span>Warranty voided by any liquid inside the device</span></li>
+          <li><span class="pi pi-x">✕</span><span>No warranty on other components — only the replaced part</span></li>
           <li><span class="pi pi-x">✕</span><span>No warranty on regular wear and tear</span></li>
           <li><span class="pi pi-warn">!</span><span>Repairing your device may void any existing manufacturer warranty — Phone ElectriK is not liable for this</span></li>
         </ul>
@@ -332,47 +363,12 @@
 </section>
 
 <!-- FOOTER -->
-<footer>
-  <div class="footer-grid">
-    <div class="footer-brand">
-      <div style="display:flex;align-items:center;gap:10px;margin-bottom:12px">
-        <img src="logo-pe.png" alt="Phone ElectriK" style="height:48px;width:auto;filter:drop-shadow(0 1px 6px rgba(242,101,34,.3))" />
-      </div>
-      <p style="font-size:.84rem;line-height:1.7">Torrance's top-rated electronics repair shop. 90-day warranty on every repair. Walk in or call us.</p>
-    </div>
-    <div class="footer-col">
-      <h5>Pages</h5>
-      <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="services.html">Services</a></li>
-        <li><a href="policies.html">Policies</a></li>
-        <li><a href="contact.html">Contact</a></li>
-        <li><a href="quote.html">Get a Quote</a></li>
-      </ul>
-    </div>
-    <div class="footer-col">
-      <h5>Visit Us</h5>
-      <ul>
-        <li><a href="tel:3233486756">(323) 348-6756</a></li>
-        <li><a href="contact.html">3025 Artesia Blvd STE 101</a></li>
-        <li><a href="contact.html">Torrance, CA 90504</a></li>
-        <li><a href="contact.html">Mon–Sat: 9AM–8PM</a></li>
-        <li><a href="contact.html">Sun: 10AM–6PM</a></li>
-      </ul>
-    </div>
-  </div>
-  <div style="max-width:1100px;margin:0 auto 20px;border-top:1px solid rgba(255,255,255,.08);padding-top:20px;text-align:center">
-    <p style="font-size:.78rem;font-weight:800;color:rgba(255,255,255,.5);letter-spacing:.08em;text-transform:uppercase;margin-bottom:7px">Serving the South Bay Area</p>
-    <p style="font-size:.76rem;color:rgba(255,255,255,.35);line-height:1.7">Torrance &bull; Redondo Beach &bull; Hermosa Beach &bull; Manhattan Beach &bull; El Segundo &bull; Lomita &bull; Wilmington &bull; Long Beach &bull; Gardena &bull; Palos Verdes Peninsula &bull; Carson &bull; Compton &bull; Lawndale &bull; Hawthorne &bull; and all surrounding areas. Everyone is welcome.</p>
-  </div>
-
-  <!-- FOLLOW US (link to the Follow Us page) -->
-  <div style="max-width:1100px;margin:0 auto 20px;padding-top:18px;border-top:1px solid rgba(255,255,255,.12);text-align:center">
-    <a href="social.html" style="color:#f97316;font-weight:800;font-size:.95rem;text-decoration:none">&#128242; Follow Us on TikTok &amp; Instagram &rarr;</a>
-  </div>
-  <div class="footer-bottom">
-    <span>© 2026 Phone ElectriK. All rights reserved.</span>
-    <span>3025 Artesia Blvd STE 101, Torrance, CA 90504</span>
+<footer class="ft">
+  <div class="ft-in">
+    <p class="ft-name">Phone ElectriK</p>
+    <p>3025 Artesia Blvd STE 101, Torrance, CA 90504</p>
+    <p>Mon&ndash;Sat 9AM&ndash;8PM &middot; Sun 10AM&ndash;6PM &middot; <a href="tel:3233486756">(323) 348-6756</a></p>
+    <p class="ft-small">&copy; 2026 Phone ElectriK. All rights reserved.</p>
   </div>
 </footer>
 
@@ -502,5 +498,21 @@ document.addEventListener('click',function(e){
 
 
 
+<script>
+/* Tap-to-open boxes: show the title first, details when tapped */
+(function(){
+  var sel='.cards-grid > .card, .policies-grid > .policy-card, .pp-cards > .pp-card, .battery-tip';
+  document.querySelectorAll(sel).forEach(function(el){
+    var h=el.querySelector('h3'); if(!h) return;
+    var par=h.parentElement, body=document.createElement('div'); body.className='acc-body';
+    var n=h.nextSibling; while(n){var nx=n.nextSibling; body.appendChild(n); n=nx;}
+    var btn=document.createElement('button'); btn.type='button'; btn.className='acc-btn';
+    btn.setAttribute('aria-expanded','false'); btn.innerHTML='<span>See details</span><b>&#9662;</b>';
+    par.appendChild(btn); par.appendChild(body); el.classList.add('acc');
+    function t(){var o=el.classList.toggle('acc-open'); btn.setAttribute('aria-expanded',o); btn.firstChild.textContent=o?'Hide details':'See details';}
+    btn.addEventListener('click',t); h.style.cursor='pointer'; h.addEventListener('click',t);
+  });
+})();
+</script>
 </body>
 </html>
