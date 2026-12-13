@@ -347,9 +347,9 @@ header{box-shadow:0 1px 10px rgba(0,0,0,.06)!important}
 .section-dark h2,.section-dark h3,.section-dark h4,.section-dark p,.section-dark .title,.section-dark .sub,.section-dark .label{color:#1d1d1f!important;-webkit-text-fill-color:#1d1d1f!important}
 .section-dark p,.section-dark .sub{color:#4a4a4a!important;-webkit-text-fill-color:#4a4a4a!important}
 .section-dark .label{background:#ffe9db!important;color:#C24E12!important;-webkit-text-fill-color:#C24E12!important}
-.diag-step,.diag-fee{background:#fff!important;border:1px solid #f0e1d6!important}
+.diag-step,.diag-info{background:#fff!important;border:1px solid #f0e1d6!important}
 .diag-num{background:#F26522!important;color:#fff!important;-webkit-text-fill-color:#fff!important}
-.diag-step p,.diag-fee p{color:#555!important;-webkit-text-fill-color:#555!important}
+.diag-step p,.diag-info p{color:#555!important;-webkit-text-fill-color:#555!important}
 .device-strip{background:#f7f7f7!important}
 .reveal[style*="background:#111"]{background:#fff5ee!important;border:1px solid #fbd9c4}
 .reveal[style*="background:#111"] p{color:#1d1d1f!important}
@@ -670,6 +670,32 @@ a.rp-card:hover{border-color:#F26522;background:#fffaf6}
 .qways .h-btns4 a small{font-weight:600;font-size:.74rem;opacity:.85}
 .h-btns4 a{text-align:center;line-height:1.25}
 </style>
+<style id="v10">
+/* gold stars: darker gold so they pass contrast on white (WCAG 3:1 for graphics, 4.5:1 for text) */
+.rating-stars,.review-stars,.h-rate span{color:#8a5a00!important;-webkit-text-fill-color:#8a5a00!important}
+.rp-photo{max-width:420px;margin:4px auto 14px}
+.rp-photo img{width:100%;height:auto;max-height:340px;object-fit:contain;border-radius:14px;background:#fff}
+.rp-end{margin:22px 0 6px;padding:14px 16px;border:1px solid #f3c9ad;background:#fff7f1;border-radius:12px;text-align:center;font-weight:600}
+.rp-end a{color:#C24E12;font-weight:800;white-space:nowrap}
+.diag-list{margin:8px 0 4px;padding-left:20px;color:#333!important;-webkit-text-fill-color:#333!important;font-size:.9rem;line-height:1.7}
+.bcards{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin:0 0 22px}
+.bcard{background:#fff;border:1px solid #e5e5e5;border-radius:14px;padding:10px;text-align:center}
+.bcard img{width:100%;height:120px;object-fit:contain}
+.bcard b{display:block;margin-top:6px;font-size:.92rem}.bcard small{display:block;color:#555;font-size:.78rem}
+@media(max-width:900px){.bcards{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:520px){.bcards{grid-template-columns:repeat(2,1fr)}}
+a.brand-chip{color:inherit;text-decoration:underline;text-decoration-color:#f3c9ad;text-underline-offset:3px}
+.rev-x{display:block;margin-top:8px;font-size:.8rem;font-weight:700;color:#C24E12}
+.about-photo img{width:100%;height:auto;border-radius:16px;box-shadow:0 8px 28px rgba(0,0,0,.18)}
+.about-photo p{font-size:.82rem;color:#555;margin-top:8px;text-align:center}
+.pillars{display:flex;flex-direction:column;gap:18px}
+.pillars-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;max-width:820px;margin:0 auto}
+.pillar{display:flex;gap:15px;align-items:flex-start}
+.pillar-icon{width:42px;height:42px;background:#F26522;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex-shrink:0;color:#fff}
+.pillar h4{font-size:.93rem;font-weight:700;margin-bottom:2px}
+.pillar p{font-size:.84rem;color:#555}
+@media(max-width:700px){.pillars-grid{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
 
@@ -709,7 +735,6 @@ a.rp-card:hover{border-color:#F26522;background:#fffaf6}
       <li><a href="about.html" class="active">ℹ️ About Us</a></li>
       <li><a href="policies.html">🛡️ Warranty</a></li>
       <li><a href="contact.html">📍 Contact &amp; Location</a></li>
-      <li class="nav-call-li"><a href="tel:3233486756" class="nav-call">&#128222; Call Now &mdash; (323) 348-6756</a></li>
     </ul>
   </nav>
 </header>
@@ -721,51 +746,24 @@ a.rp-card:hover{border-color:#F26522;background:#fffaf6}
   <p>Your local phone and device repair shop in Torrance, CA.</p>
 </div>
 <p class="qinfo" id="qinfo">&#128336; <span class="oh">Mon&ndash;Sat 9AM&ndash;8PM &middot; Sun 10AM&ndash;6PM</span> &middot; 3025 Artesia Blvd STE 101, Torrance &middot; <a href="tel:3233486756">(323) 348-6756</a></p>
-<nav class="pbar" aria-label="Our pages"><div class="pbar-in"><span class="pbar-t">Our Pages</span><a href="index.html">🏠 Home</a><a href="services.html">🔧 Repairs</a><a href="accessories.html">🛍️ Accessories</a><a href="review.html">⭐ Reviews</a><a href="social.html">📲 Follow Us</a><a href="about.html" class="on">ℹ️ About</a><a href="policies.html">🛡️ Warranty</a><a href="contact.html">📍 Contact</a></div></nav>
 
 
 <!-- ABOUT -->
 <section class="section section-alt" id="about">
   <div class="container">
     <div class="about-inner">
-      <div class="about-card reveal">
-        <div class="big-num">10+</div>
-        <div class="big-lbl">Years Serving the Community</div>
-        <hr style="border:none;border-top:1px solid rgba(255,255,255,.2);margin:24px 0"/>
-        <div class="about-values">
-          <span class="about-val">Affordable</span>
-          <span class="about-val">Fast</span>
-          <span class="about-val">Quality</span>
-          <span class="about-val">Honest</span>
-        </div>
+      <div class="about-photo reveal">
+        <img src="images/store/store-inside-900.jpg" srcset="images/store/store-inside-900.jpg 900w, images/store/store-inside.jpg 1400w" sizes="(max-width:760px) 100vw, 520px" width="1400" height="1050" loading="lazy" alt="Inside Phone ElectriK in Torrance: the repair counter and accessories on the walls">
+        <p>Inside our store at 3025 Artesia Blvd STE 101, Torrance</p>
       </div>
       <div class="about-text reveal">
         <div class="label">Our Story</div>
         <h2 class="title" style="background:linear-gradient(135deg,#F26522 0%,#c94a10 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text">Repair It. Don't Replace It.</h2>
         <p>We opened this shop because too many people were buying a brand new phone when a simple repair could fix the problem. We decided to do it differently — so our community would never have to look anywhere else.</p>
-        <p>We built this shop on the things we refuse to compromise on: <strong>Affordable, Quality Work, Honesty, and Speed.</strong> No upselling. No runaround. We tell you exactly what's wrong before we start — backed by a <strong>90-day warranty.</strong></p>
-        <p>Over 10 years of experience. Thousands of customers helped across Torrance and the South Bay. Fast, honest, and done right.</p>
+        <p>We built this shop on the things we refuse to compromise on: <strong>Quality Work, Honesty, and Speed.</strong> No upselling. No runaround. We tell you exactly what's wrong before we start — backed by a <strong>90-day warranty.</strong></p>
+        <p>Thousands of customers helped across Torrance and the South Bay. Fast, honest, and done right.</p>
         <p>Walk in anytime. No appointment. No pressure. We're here to help.</p>
-        <p style="font-size:.82rem;font-weight:700;color:#F26522;text-transform:uppercase;letter-spacing:.07em;margin-bottom:10px">We fix all models &amp; series — if it's on the list, we fix every version of it</p>
-        <div class="brand-tags">
-          <span class="brand-tag">iPhone (All Models)</span>
-          <span class="brand-tag">Samsung — Any S Series</span>
-          <span class="brand-tag">Samsung — Any A Series</span>
-          <span class="brand-tag">Samsung — Any Note Series</span>
-          <span class="brand-tag">Samsung — Any Z Fold</span>
-          <span class="brand-tag">Samsung — Any Z Flip</span>
-          <span class="brand-tag">Google Pixel (All Models)</span>
-          <span class="brand-tag">Motorola (All Models)</span>
-          <span class="brand-tag">LG (All Models)</span>
-          <span class="brand-tag">OnePlus (All Models)</span>
-          <span class="brand-tag">TCL (All Models)</span>
-          <span class="brand-tag">Nokia (All Models)</span>
-          <span class="brand-tag">iPad (All Models)</span>
-          <span class="brand-tag">MacBook (All Models)</span>
-          <span class="brand-tag">Android Laptop</span>
-          <span class="brand-tag">PC / Computer</span>
-        </div>
-        <p style="font-size:.88rem;font-weight:700;color:#555;margin-top:14px">Don't see your device? <span style="color:#F26522">We fix any device — bring it in!</span></p>
+        <p style="font-size:.9rem;font-weight:700;color:#555">We fix all models &amp; series of phones, tablets, laptops, watches and game consoles. <a href="brands.html" style="color:#C24E12">See all brands &amp; devices we fix &rarr;</a></p>
       </div>
     </div>
   </div>
@@ -774,20 +772,15 @@ a.rp-card:hover{border-color:#F26522;background:#fffaf6}
 
 <!-- WHY CHOOSE US (moved from why-us page) -->
 <div>
-<div class="section-header center moved-hero" style="padding:28px 16px 0;margin-bottom:0"><h2 class="title">Why Choose Phone ElectriK</h2><p class="sub">Honest service, quality parts and a 90-day warranty. Here&rsquo;s why people in the South Bay trust us.</p></div>
 <!-- WHY CHOOSE US -->
 <section class="section section-alt" id="why">
   <div class="container">
     <div class="section-header center">
-      <div class="label">Why Choose Us</div>
-      <h2 class="title" style="background:linear-gradient(135deg,#111 0%,#c94a10 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text">Repair Done Right, Every Time</h2>
-      <p class="sub">Here's what you can count on every time you walk in — we're affordable, fast, and honest about what's wrong.</p>
+      <div class="label">Repair Done Right, Every Time</div>
+      <h2 class="title" style="background:linear-gradient(135deg,#111 0%,#c94a10 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text">Why Choose Phone ElectriK</h2>
+      <p class="sub">Honest service, quality parts and a 90-day warranty. Here's what you can count on every time you walk in.</p>
     </div>
     <div class="pillars pillars-grid">
-      <div class="pillar reveal">
-        <div class="pillar-icon">💵</div>
-        <div><h4>Affordable</h4><p>We keep repairs affordable without cutting corners on quality.</p></div>
-      </div>
       <div class="pillar reveal">
         <div class="pillar-icon">⚡</div>
         <div><h4>Fast Turnaround</h4><p>Most repairs are done the same day — often while you wait.</p></div>
@@ -816,21 +809,20 @@ a.rp-card:hover{border-color:#F26522;background:#fffaf6}
     <a class="np-prev" href="social.html"><small>&larr; Back</small><b>📲 Follow Us</b></a>
     <a class="np-next" href="policies.html"><small>Next page &rarr;</small><b>🛡️ Warranty</b></a>
   </div>
-  <button type="button" class="np-menu" onclick="window.scrollTo({top:0,behavior:'smooth'});setTimeout(function(){var b=document.getElementById('hamBtn');if(b&&!b.classList.contains('open'))b.click()},350)">&#9776; See all pages</button>
 </nav>
 
 <!-- FOOTER -->
 <footer class="ft ft2">
   <div class="ft-in">
     <div class="ft-cols">
-      <div><p class="ft-h">Repairs</p>
-        <a href="iphone-repair.html">iPhone Repair</a><a href="samsung-repair.html">Samsung Repair</a><a href="pixel-repair.html">Google Pixel Repair</a><a href="ipad-repair.html">iPad &amp; Tablet Repair</a><a href="laptop-repair.html">MacBook &amp; Laptop Repair</a><a href="playstation-repair.html">PlayStation Repair</a><a href="nintendo-switch-repair.html">Nintendo Switch Repair</a></div>
-      <div><p class="ft-h">Repair Types</p>
-        <a href="screen-repair.html">Screen Replacement</a><a href="battery-replacement.html">Battery Replacement</a><a href="charging-port-repair.html">Charging Port Repair</a><a href="back-glass-repair.html">Back Glass Repair</a><a href="data-recovery.html">Data Recovery &amp; Transfer</a><a href="diagnostic.html">Diagnostic Service</a><a href="brands.html">All Brands We Fix</a></div>
-      <div><p class="ft-h">Store</p>
-        <a href="services.html">Repair Services</a><a href="accessories.html">Accessories &amp; Phones</a><a href="prepaid.html">Prepaid Phone Lines</a><a href="quote.html">Free Quote</a><a href="faq.html">Questions (FAQ)</a><a href="policies.html">Warranty</a><a href="about.html">About Us</a><a href="contact.html">Contact &amp; Location</a></div>
-      <div><p class="ft-h">Reviews &amp; Social</p>
-        <a href="review.html">Customer Reviews</a><a href="https://www.google.com/search?q=Phone+ElectriK+Torrance+reviews" target="_blank" rel="noopener">Google Reviews</a><a href="https://www.yelp.com/biz/phone-electrik-torrance-2" target="_blank" rel="noopener">Yelp</a><a href="https://www.tiktok.com/@phoneelectrik" target="_blank" rel="noopener">TikTok</a><a href="https://www.instagram.com/phoneelectrik" target="_blank" rel="noopener">Instagram</a><a href="https://www.youtube.com/@phoneelectrik" target="_blank" rel="noopener">YouTube</a></div>
+      <div><p class="ft-h">Repairs by Device</p>
+        <a href="iphone-repair.html">iPhone Repair</a><a href="samsung-repair.html">Samsung Repair</a><a href="pixel-repair.html">Google Pixel Repair</a><a href="ipad-repair.html">iPad &amp; Tablet Repair</a><a href="laptop-repair.html">MacBook &amp; Laptop Repair</a><a href="playstation-repair.html">PlayStation Repair</a><a href="nintendo-switch-repair.html">Nintendo Switch Repair</a><a href="brands.html">All Brands We Fix</a></div>
+      <div><p class="ft-h">Repairs by Type</p>
+        <a href="screen-repair.html">Screen Replacement</a><a href="battery-replacement.html">Battery Replacement</a><a href="charging-port-repair.html">Charging Port Repair</a><a href="back-glass-repair.html">Back Glass Repair</a><a href="data-recovery.html">Data Recovery &amp; Transfer</a><a href="diagnostic.html">Diagnostic Service</a></div>
+      <div><p class="ft-h">More Help</p>
+        <a href="quote.html">Get a Free Quote</a><a href="faq.html">Questions (FAQ)</a><a href="prepaid.html">Prepaid Phone Lines</a></div>
+      <div><p class="ft-h">Find Us Online</p>
+        <a href="https://www.google.com/search?q=Phone+ElectriK+Torrance+reviews" target="_blank" rel="noopener">Google Reviews</a><a href="https://www.yelp.com/biz/phone-electrik-torrance-2" target="_blank" rel="noopener">Yelp</a><a href="https://www.tiktok.com/@phoneelectrik" target="_blank" rel="noopener">TikTok</a><a href="https://www.instagram.com/phoneelectrik" target="_blank" rel="noopener">Instagram</a><a href="https://www.youtube.com/@phoneelectrik" target="_blank" rel="noopener">YouTube</a></div>
     </div>
     <p class="ft-name">Phone ElectriK</p>
     <p>3025 Artesia Blvd STE 101, Torrance, CA 90504</p>

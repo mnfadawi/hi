@@ -128,9 +128,9 @@
     .diag-step h4{font-size:.9rem;font-weight:700;margin-bottom:2px}
     .diag-step p{font-size:.82rem;color:rgba(255,255,255,.75);margin:0}
     .diag-right{display:flex;flex-direction:column;gap:14px}
-    .diag-fee{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:var(--radius);padding:22px}
-    .diag-fee h4{font-size:.95rem;font-weight:700;margin-bottom:4px}
-    .diag-fee p{font-size:.82rem;color:rgba(255,255,255,.75);margin:0}
+    .diag-info{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:var(--radius);padding:22px}
+    .diag-info h4{font-size:.95rem;font-weight:700;margin-bottom:4px}
+    .diag-info p{font-size:.82rem;color:rgba(255,255,255,.75);margin:0}
     .warranty-box{margin-top:4px;background:rgba(255,255,255,.06);border-radius:var(--radius);padding:20px}
     .warranty-box h4{font-size:.9rem;font-weight:800;color:#fff;margin-bottom:12px}
     .warranty-item{display:flex;gap:10px;align-items:flex-start;margin-bottom:10px;font-size:.83rem;color:rgba(255,255,255,.8);line-height:1.5}
@@ -387,9 +387,9 @@ header{box-shadow:0 1px 10px rgba(0,0,0,.06)!important}
 .section-dark h2,.section-dark h3,.section-dark h4,.section-dark p,.section-dark .title,.section-dark .sub,.section-dark .label{color:#1d1d1f!important;-webkit-text-fill-color:#1d1d1f!important}
 .section-dark p,.section-dark .sub{color:#4a4a4a!important;-webkit-text-fill-color:#4a4a4a!important}
 .section-dark .label{background:#ffe9db!important;color:#C24E12!important;-webkit-text-fill-color:#C24E12!important}
-.diag-step,.diag-fee{background:#fff!important;border:1px solid #f0e1d6!important}
+.diag-step,.diag-info{background:#fff!important;border:1px solid #f0e1d6!important}
 .diag-num{background:#F26522!important;color:#fff!important;-webkit-text-fill-color:#fff!important}
-.diag-step p,.diag-fee p{color:#555!important;-webkit-text-fill-color:#555!important}
+.diag-step p,.diag-info p{color:#555!important;-webkit-text-fill-color:#555!important}
 .device-strip{background:#f7f7f7!important}
 .reveal[style*="background:#111"]{background:#fff5ee!important;border:1px solid #fbd9c4}
 .reveal[style*="background:#111"] p{color:#1d1d1f!important}
@@ -710,6 +710,32 @@ a.rp-card:hover{border-color:#F26522;background:#fffaf6}
 .qways .h-btns4 a small{font-weight:600;font-size:.74rem;opacity:.85}
 .h-btns4 a{text-align:center;line-height:1.25}
 </style>
+<style id="v10">
+/* gold stars: darker gold so they pass contrast on white (WCAG 3:1 for graphics, 4.5:1 for text) */
+.rating-stars,.review-stars,.h-rate span{color:#8a5a00!important;-webkit-text-fill-color:#8a5a00!important}
+.rp-photo{max-width:420px;margin:4px auto 14px}
+.rp-photo img{width:100%;height:auto;max-height:340px;object-fit:contain;border-radius:14px;background:#fff}
+.rp-end{margin:22px 0 6px;padding:14px 16px;border:1px solid #f3c9ad;background:#fff7f1;border-radius:12px;text-align:center;font-weight:600}
+.rp-end a{color:#C24E12;font-weight:800;white-space:nowrap}
+.diag-list{margin:8px 0 4px;padding-left:20px;color:#333!important;-webkit-text-fill-color:#333!important;font-size:.9rem;line-height:1.7}
+.bcards{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin:0 0 22px}
+.bcard{background:#fff;border:1px solid #e5e5e5;border-radius:14px;padding:10px;text-align:center}
+.bcard img{width:100%;height:120px;object-fit:contain}
+.bcard b{display:block;margin-top:6px;font-size:.92rem}.bcard small{display:block;color:#555;font-size:.78rem}
+@media(max-width:900px){.bcards{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:520px){.bcards{grid-template-columns:repeat(2,1fr)}}
+a.brand-chip{color:inherit;text-decoration:underline;text-decoration-color:#f3c9ad;text-underline-offset:3px}
+.rev-x{display:block;margin-top:8px;font-size:.8rem;font-weight:700;color:#C24E12}
+.about-photo img{width:100%;height:auto;border-radius:16px;box-shadow:0 8px 28px rgba(0,0,0,.18)}
+.about-photo p{font-size:.82rem;color:#555;margin-top:8px;text-align:center}
+.pillars{display:flex;flex-direction:column;gap:18px}
+.pillars-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;max-width:820px;margin:0 auto}
+.pillar{display:flex;gap:15px;align-items:flex-start}
+.pillar-icon{width:42px;height:42px;background:#F26522;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex-shrink:0;color:#fff}
+.pillar h4{font-size:.93rem;font-weight:700;margin-bottom:2px}
+.pillar p{font-size:.84rem;color:#555}
+@media(max-width:700px){.pillars-grid{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
 
@@ -749,7 +775,6 @@ a.rp-card:hover{border-color:#F26522;background:#fffaf6}
       <li><a href="about.html">ℹ️ About Us</a></li>
       <li><a href="policies.html">🛡️ Warranty</a></li>
       <li><a href="contact.html">📍 Contact &amp; Location</a></li>
-      <li class="nav-call-li"><a href="tel:3233486756" class="nav-call">&#128222; Call Now &mdash; (323) 348-6756</a></li>
     </ul>
   </nav>
 </header>
@@ -758,16 +783,15 @@ a.rp-card:hover{border-color:#F26522;background:#fffaf6}
 <div class="page-hero">
   <div class="label" style="background:rgba(255,255,255,.15);color:#fff">What We Fix</div>
   <h1>Repair Services</h1>
-  <p>Most repairs done while you wait. Every repair includes a <strong>90-day warranty</strong> on the part replaced.<br>Screen · Battery · Charging Port · Camera Lens · Virus Removal · Slow Device · Data Transfer · Unlocking &amp; more.</p>
+  <p>Every repair includes a <strong>90-day warranty</strong> on the part replaced.<br>Screen · Battery · Charging Port · Camera Lens · Virus Removal · Slow Device · Data Transfer · Unlocking &amp; more.</p>
 </div>
 <p class="qinfo" id="qinfo">&#128336; <span class="oh">Mon&ndash;Sat 9AM&ndash;8PM &middot; Sun 10AM&ndash;6PM</span> &middot; 3025 Artesia Blvd STE 101, Torrance &middot; <a href="tel:3233486756">(323) 348-6756</a></p>
-<nav class="pbar" aria-label="Our pages"><div class="pbar-in"><span class="pbar-t">Our Pages</span><a href="index.html">🏠 Home</a><a href="services.html" class="on">🔧 Repairs</a><a href="accessories.html">🛍️ Accessories</a><a href="review.html">⭐ Reviews</a><a href="social.html">📲 Follow Us</a><a href="about.html">ℹ️ About</a><a href="policies.html">🛡️ Warranty</a><a href="contact.html">📍 Contact</a></div></nav>
 
 <!-- REPAIR HUB -->
-<section class="hub" id="choose">
+<section class="hub" id="choose"><span id="fix"></span>
 <div class="rp-in">
 <h2>Choose Your Device</h2>
-<div class="hub-grid"><a class="hub-card" href="iphone-repair.html"><img src="IMG_0096.jpeg" alt="iPhone" width="468" height="600" loading="lazy" decoding="async" class="hub-pic"><span class="hub-tx"><b>iPhone Repair</b><small>All models</small></span></a><a class="hub-card" href="samsung-repair.html"><img src="IMG_0097.jpeg" alt="Samsung Galaxy" width="829" height="1000" loading="lazy" decoding="async" class="hub-pic"><span class="hub-tx"><b>Samsung Repair</b><small>S, A, Note, Z Fold, Z Flip</small></span></a><a class="hub-card" href="pixel-repair.html"><img src="IMG_0108.jpeg" alt="Google Pixel" width="447" height="447" loading="lazy" decoding="async" class="hub-pic"><span class="hub-tx"><b>Google Pixel Repair</b><small>All models</small></span></a><a class="hub-card" href="ipad-repair.html"><span class="hub-emo">📟</span><span class="hub-tx"><b>iPad &amp; Tablet Repair</b><small>iPad &amp; Android tablets</small></span></a><a class="hub-card" href="laptop-repair.html"><img src="IMG_0100.jpeg" alt="MacBook" width="1200" height="563" loading="lazy" decoding="async" class="hub-pic"><span class="hub-tx"><b>MacBook &amp; Laptop Repair</b><small>MacBook, Windows, PC</small></span></a><a class="hub-card" href="playstation-repair.html"><img src="IMG_0099.png" alt="PlayStation 5" width="800" height="800" loading="lazy" decoding="async" class="hub-pic"><span class="hub-tx"><b>PlayStation Repair</b><small>PS4 &amp; PS5</small></span></a><a class="hub-card" href="nintendo-switch-repair.html"><img src="IMG_0098.jpeg" alt="Nintendo Switch" width="1600" height="900" loading="lazy" decoding="async" class="hub-pic"><span class="hub-tx"><b>Nintendo Switch Repair</b><small>All models</small></span></a><a class="hub-card" href="brands.html"><span class="hub-emo">🏷️</span><span class="hub-tx"><b>All Brands We Fix</b><small>Motorola, LG, OnePlus, Nokia, TCL, Apple Watch, Xbox &amp; more</small></span></a></div>
+<div class="hub-grid"><a class="hub-card" href="iphone-repair.html"><span class="hub-emo">&#127822;</span><span class="hub-tx"><b>iPhone Repair</b><small>All models</small></span></a><a class="hub-card" href="samsung-repair.html"><span class="hub-emo">&#128241;</span><span class="hub-tx"><b>Samsung Repair</b><small>S, A, Note, Z Fold, Z Flip</small></span></a><a class="hub-card" href="pixel-repair.html"><span class="hub-emo">&#128241;</span><span class="hub-tx"><b>Google Pixel Repair</b><small>All models</small></span></a><a class="hub-card" href="ipad-repair.html"><span class="hub-emo">📟</span><span class="hub-tx"><b>iPad &amp; Tablet Repair</b><small>iPad &amp; Android tablets</small></span></a><a class="hub-card" href="laptop-repair.html"><span class="hub-emo">&#128187;</span><span class="hub-tx"><b>MacBook &amp; Laptop Repair</b><small>MacBook, Windows, PC</small></span></a><a class="hub-card" href="playstation-repair.html"><span class="hub-emo">&#127918;</span><span class="hub-tx"><b>PlayStation Repair</b><small>PS4 &amp; PS5</small></span></a><a class="hub-card" href="nintendo-switch-repair.html"><span class="hub-emo">&#128377;&#65039;</span><span class="hub-tx"><b>Nintendo Switch Repair</b><small>All models</small></span></a><a class="hub-card" href="brands.html"><span class="hub-emo">🏷️</span><span class="hub-tx"><b>All Brands We Fix</b><small>Motorola, LG, OnePlus, Nokia, TCL, Apple Watch, Xbox &amp; more</small></span></a></div>
 <h2>Choose Your Repair</h2>
 <div class="hub-grid hub-types"><a class="hub-card" href="screen-repair.html"><span class="hub-emo">📱</span><span class="hub-tx"><b>Screen Replacement</b><small>Cracked, lines, black screen</small></span></a><a class="hub-card" href="battery-replacement.html"><span class="hub-emo">🔋</span><span class="hub-tx"><b>Battery Replacement</b><small>Drains fast, shuts off</small></span></a><a class="hub-card" href="charging-port-repair.html"><span class="hub-emo">🔌</span><span class="hub-tx"><b>Charging Port Repair</b><small>Won't charge</small></span></a><a class="hub-card" href="back-glass-repair.html"><span class="hub-emo">🪟</span><span class="hub-tx"><b>Back Glass Repair</b><small>iPhone &amp; any phone</small></span></a><a class="hub-card" href="data-recovery.html"><span class="hub-emo">💾</span><span class="hub-tx"><b>Data Recovery &amp; Transfer</b><small>Photos, contacts, files</small></span></a><a class="hub-card" href="diagnostic.html"><span class="hub-emo">🔍</span><span class="hub-tx"><b>Diagnostic Service</b><small>Won't turn on, got wet</small></span></a></div>
 <p class="hub-note">Don&rsquo;t see your device? Walk in and ask &mdash; we fix most makes &amp; models. Apple Watch: Series 1&ndash;10, Ultra &amp; SE.</p>
@@ -795,94 +819,15 @@ a.rp-card:hover{border-color:#F26522;background:#fffaf6}
 <section class="section" id="services">
   <div class="container">
 
-    <!-- Screen Tip -->
-    <div class="battery-tip" style="margin-bottom:20px">
-      <div class="battery-tip-icon">📱</div>
-      <div>
-        <h3>Does Your Screen Need to Be Replaced?</h3>
-        <p>A damaged screen shows up in many ways. If you're seeing any of these, your screen likely needs to be replaced:</p>
-        <div class="tip-tags">
-          <span class="tip-tag">Cracked or shattered screen</span>
-          <span class="tip-tag">Vertical lines</span>
-          <span class="tip-tag">Horizontal lines</span>
-          <span class="tip-tag">Full black screen</span>
-          <span class="tip-tag">Full white screen</span>
-          <span class="tip-tag">Full red screen</span>
-          <span class="tip-tag">Full green screen</span>
-          <span class="tip-tag">Screen glitching / flickering</span>
-          <span class="tip-tag">Typing on its own (ghost touch)</span>
-          <span class="tip-tag">Black ink spreading</span>
-        </div>
-        <p class="cta-line">📍 Walk in and we'll replace your screen while you wait.</p>
-      </div>
-    </div>
-
-    <!-- Battery Tip -->
-    <div class="battery-tip">
-      <div class="battery-tip-icon">🔋</div>
-      <div>
-        <h3>Does Your iPhone, Samsung &amp; Android Battery Need Replacing?</h3>
-        <p>If your battery is draining fast or not lasting after you charge it, it may be time for a replacement. Signs your battery needs replacing:</p>
-        <div class="tip-tags">
-          <span class="tip-tag">Battery drains fast</span>
-          <span class="tip-tag">Fluctuating battery %</span>
-          <span class="tip-tag">Screen goes dark randomly</span>
-          <span class="tip-tag">Phone powers off unexpectedly</span>
-          <span class="tip-tag">Shows 100% then jumps to 17% &amp; shuts off</span>
-          <span class="tip-tag">Swollen / inflated battery</span>
-        </div>
-        <p class="cta-line">📍 Come in and we'll replace your battery while you wait.</p>
-      </div>
-    </div>
-
-    <div class="section-header center">
-      <div class="label">All Services</div>
-      <h2 class="title">Everything We Repair</h2>
+            <div class="section-header center">
+      <div class="label">More Services</div>
+      <h2 class="title">More Repairs &amp; Services</h2>
       <p class="sub">Bring in any phone or device — we'll tell you if it's repairable and exactly what's wrong with it.</p>
     </div>
 
     <div class="cards-grid">
 
-      <div class="card reveal">
-        <div class="card-icon">📱</div>
-        <h3>Screen Repair</h3>
-        <ul class="card-bullets">
-          <li>Cracked or shattered screen</li>
-          <li>Vertical or horizontal lines on screen</li>
-          <li>Black, white, red, or green full screen</li>
-          <li>Screen glitching or flickering</li>
-          <li>Typing on its own (ghost touch)</li>
-          <li>Black ink spreading across screen</li>
-          <li>iPhone, Samsung, Google Pixel, Android, iPad &amp; tablet</li>
-          <li>Multiple screen quality options available</li>
-          <li>Done while you wait · 90-day warranty</li>
-        </ul>
-      </div>
-
-      <div class="card reveal">
-        <div class="card-icon">🪟</div>
-        <h3>Back Glass Repair</h3>
-        <ul class="card-bullets">
-          <li>Cracked back glass on any make or model</li>
-          <li>Looks and feels like new again</li>
-          <li>All iPhone models supported</li>
-          <li>90-day warranty on part replaced</li>
-        </ul>
-      </div>
-
-      <div class="card reveal">
-        <div class="card-icon">🔋</div>
-        <h3>Battery Replacement</h3>
-        <ul class="card-bullets">
-          <li>iPhone, Samsung, Android, iPad</li>
-          <li>Apple Watch battery replacement</li>
-          <li>Battery draining fast or not lasting after charging</li>
-          <li>Swollen or inflated battery — come in immediately</li>
-          <li>Done while you wait</li>
-        </ul>
-      </div>
-
-      <div class="card reveal">
+      <div id="liquid" class="card reveal">
         <div class="card-icon">💧</div>
         <h3>Liquid Damage</h3>
         <ul class="card-bullets">
@@ -892,22 +837,10 @@ a.rp-card:hover{border-color:#F26522;background:#fffaf6}
           <li>Bring it in ASAP for best results</li>
           <li>We find the problem &amp; you decide next steps</li>
         </ul>
-        <div class="card-note">→ See Diagnostic section below</div>
+        <div class="card-note">→ <a href="diagnostic.html">See our Diagnostic Service</a></div>
       </div>
 
-      <div class="card reveal">
-        <div class="card-icon">🔌</div>
-        <h3>Charging Port Repair</h3>
-        <ul class="card-bullets">
-          <li>Phone won't charge on any cable</li>
-          <li>Loose or damaged charging port</li>
-          <li>iPhone, Samsung, Android, iPad</li>
-          <li>Port cleaning or full replacement</li>
-          <li>90-day warranty on port replaced</li>
-        </ul>
-      </div>
-
-      <div class="card reveal">
+      <div id="watch" class="card reveal">
         <div class="card-icon">⌚</div>
         <h3>Apple Watch Repair</h3>
         <ul class="card-bullets">
@@ -918,20 +851,7 @@ a.rp-card:hover{border-color:#F26522;background:#fffaf6}
         </ul>
       </div>
 
-      <div class="card reveal">
-        <div class="card-icon">💻</div>
-        <h3>Laptop &amp; MacBook Repair</h3>
-        <ul class="card-bullets">
-          <li>Screen, battery, keyboard &amp; more</li>
-          <li>Windows laptops &amp; MacBooks</li>
-          <li>Slow computer? Bring it in — we can fix it</li>
-          <li>Parts ordered from our vendor</li>
-          <li>Timing depends on the device and the part. Some repairs are done the same day, others take longer.</li>
-          <li>Leave your device or bring it back when ready</li>
-        </ul>
-      </div>
-
-      <div class="card reveal">
+      <div id="console" class="card reveal">
         <div class="card-icon">🎮</div>
         <h3>Game Console Repair</h3>
         <ul class="card-bullets">
@@ -941,21 +861,10 @@ a.rp-card:hover{border-color:#F26522;background:#fffaf6}
           <li>Timing depends on the device and the part. Some repairs are done the same day, others take longer.</li>
           <li>Leave device here or bring it back when part arrives</li>
         </ul>
+        <div class="card-note">→ <a href="playstation-repair.html">PlayStation</a> &middot; <a href="nintendo-switch-repair.html">Nintendo Switch</a></div>
       </div>
 
-      <div class="card reveal">
-        <div class="card-icon">📟</div>
-        <h3>iPad &amp; Tablet Repair</h3>
-        <ul class="card-bullets">
-          <li>Apple iPad — all models</li>
-          <li>Android tablets</li>
-          <li>Screen, battery, charging port</li>
-          <li>Done while you wait in most cases</li>
-          <li>90-day warranty on part replaced</li>
-        </ul>
-      </div>
-
-      <div class="card reveal">
+      <div id="camera" class="card reveal">
         <div class="card-icon">📷</div>
         <h3>Camera Lens Replacement</h3>
         <ul class="card-bullets">
@@ -968,7 +877,7 @@ a.rp-card:hover{border-color:#F26522;background:#fffaf6}
         </ul>
       </div>
 
-      <div class="card reveal">
+      <div id="reset" class="card reveal">
         <div class="card-icon">🔁</div>
         <h3>Phone Reset / Factory Wipe</h3>
         <ul class="card-bullets">
@@ -980,7 +889,7 @@ a.rp-card:hover{border-color:#F26522;background:#fffaf6}
         </ul>
       </div>
 
-      <div class="card reveal">
+      <div id="unlock" class="card reveal">
         <div class="card-icon">🔓</div>
         <h3>Device Unlocking</h3>
         <ul class="card-bullets">
@@ -991,45 +900,7 @@ a.rp-card:hover{border-color:#F26522;background:#fffaf6}
         </ul>
       </div>
 
-      <div class="card reveal">
-        <div class="card-icon">🔀</div>
-        <h3>Data Transfer</h3>
-        <ul class="card-bullets">
-          <li>Transfer everything from one device to another</li>
-          <li>iPhone to Samsung · Samsung to iPhone</li>
-          <li>Any phone to any phone — any brand, any model</li>
-          <li>Phone to laptop, MacBook, or computer</li>
-          <li>Contacts, photos, videos, messages, apps &amp; more</li>
-          <li>Bring both devices in and we'll handle the rest</li>
-        </ul>
-      </div>
-
-      <div class="card reveal">
-        <div class="card-icon">💾</div>
-        <h3>Data Recovery</h3>
-        <ul class="card-bullets">
-          <li>Recover photos, contacts &amp; files</li>
-          <li>Damaged or unresponsive devices</li>
-          <li>Phone won't turn on or boot</li>
-          <li>Walk in and we'll assess it</li>
-        </ul>
-      </div>
-
-      <div class="card featured reveal">
-        <div class="card-icon">🔍</div>
-        <h3>Diagnostic Service</h3>
-        <ul class="card-bullets">
-          <li>Don't know what's wrong? We'll find out</li>
-          <li>Any device, any problem</li>
-          <li>Liquid damage, black screen, won't charge</li>
-          <li>iPhone stuck on Apple logo / boot loop / keeps restarting</li>
-          <li>Frozen screen, phone won't respond or turn on</li>
-          <li>We tell you if it's repairable and give you a quote — you decide</li>
-        </ul>
-        <div class="card-note">→ Full details below</div>
-      </div>
-
-      <div class="card reveal">
+      <div id="virus" class="card reveal">
         <div class="card-icon">🦠</div>
         <h3>Virus &amp; Malware Removal</h3>
         <ul class="card-bullets">
@@ -1038,10 +909,12 @@ a.rp-card:hover{border-color:#F26522;background:#fffaf6}
           <li>Virus or malware causing your device to slow down? We take care of it</li>
           <li>Pop-ups, unusual behavior, or device acting strange? Bring it in</li>
           <li>We diagnose the problem and fix it — no guessing on your end</li>
+          <li>Computer slow for no reason? We still fix it</li>
+          <li>iPhone, Samsung, Android, laptop, MacBook &amp; more</li>
         </ul>
       </div>
 
-      <div class="card reveal">
+      <div id="special" class="card reveal">
         <div class="card-icon">📦</div>
         <h3>Special Orders</h3>
         <ul class="card-bullets">
@@ -1057,179 +930,7 @@ a.rp-card:hover{border-color:#F26522;background:#fffaf6}
   </div>
 </section>
 
-<!-- WHAT WE FIX (moved from what-we-fix page) -->
-<div id="fix">
-<div class="section-header center moved-hero" style="padding:28px 16px 0;margin-bottom:0"><p class="sub">Phones, tablets, laptops, watches and game consoles. Most repairs done while you wait, with a 90-day warranty.</p></div>
-<!-- DEVICE PHOTO STRIP -->
-<div class="device-strip">
-  <div class="device-grid">
 
-    <div class="d-card">
-      <img src="IMG_0096.jpeg" alt="iPhone 17 Pro Max" loading="lazy" style="width:100%;height:100%;object-fit:contain" />
-      <div class="d-card-info">
-        <p>Apple iPhone — Any Model</p>
-        <span>Any issue · Screen · Battery · Back Glass · Port</span>
-      </div>
-    </div>
-
-    <div class="d-card">
-      <img src="IMG_0097.jpeg" alt="Samsung Galaxy S26" loading="lazy" style="width:100%;height:100%;object-fit:contain" />
-      <div class="d-card-info">
-        <p>Samsung Galaxy — All Series</p>
-        <span>S · A · Note · Any model · Any issue</span>
-      </div>
-    </div>
-
-    <div class="d-card">
-      <img src="IMG_0108.jpeg" alt="Google Pixel" loading="lazy" style="width:100%;height:100%;object-fit:contain" />
-      <div class="d-card-info">
-        <p>Google Pixel — Any Model</p>
-        <span>Any issue · Screen · Battery · Port</span>
-      </div>
-    </div>
-
-    <div class="d-card">
-      <img src="IMG_0110.jpeg" alt="Motorola Razr" loading="lazy" style="width:100%;height:100%;object-fit:contain" />
-      <div class="d-card-info">
-        <p>Motorola — Any Model</p>
-        <span>Any issue · Screen · Battery · Port</span>
-      </div>
-    </div>
-
-    <div class="d-card">
-      <img src="IMG_0112.webp" alt="LG Phone" loading="lazy" style="width:100%;height:100%;object-fit:contain" />
-      <div class="d-card-info">
-        <p>LG — Any Model</p>
-        <span>Any issue · Screen · Battery · Port</span>
-      </div>
-    </div>
-
-    <div class="d-card">
-      <img src="IMG_0113.webp" alt="Nokia Phone" loading="lazy" style="width:100%;height:100%;object-fit:contain" />
-      <div class="d-card-info">
-        <p>Nokia — Any Model</p>
-        <span>Any issue · Screen · Battery · Port</span>
-      </div>
-    </div>
-
-    <div class="d-card">
-      <img src="IMG_0100.jpeg" alt="MacBook Pro" loading="lazy" style="width:100%;height:100%;object-fit:contain" />
-      <div class="d-card-info">
-        <p>MacBook &amp; Laptop — Any Model</p>
-        <span>Any issue · Screen · Battery · Keyboard · Port</span>
-      </div>
-    </div>
-
-    <div class="d-card">
-      <img src="IMG_0101.png" alt="Apple Watch" loading="lazy" style="width:100%;height:100%;object-fit:contain" />
-      <div class="d-card-info">
-        <p>Apple Watch — Any Series</p>
-        <span>Series 1–10 · Ultra · SE · Any issue</span>
-      </div>
-    </div>
-
-    <div class="d-card">
-      <img src="IMG_0099.png" alt="PlayStation 5" loading="lazy" style="width:100%;height:100%;object-fit:contain" />
-      <div class="d-card-info">
-        <p>PlayStation — PS4 &amp; PS5 Pro</p>
-        <span>Any issue · HDMI · Disc Drive · Controller</span>
-      </div>
-    </div>
-
-    <div class="d-card">
-      <img src="IMG_0098.jpeg" alt="Nintendo Switch" loading="lazy" style="width:100%;height:100%;object-fit:contain" />
-      <div class="d-card-info">
-        <p>Nintendo Switch (All Models)</p>
-        <span>Any issue · Screen · Joy-Con · Port</span>
-      </div>
-    </div>
-
-    <div class="d-card">
-      <img src="IMG_0115.png" alt="TCL Phone" loading="lazy" style="width:100%;height:100%;object-fit:contain" />
-      <div class="d-card-info">
-        <p>TCL — Any Model</p>
-        <span>Any issue · Screen · Battery · Port</span>
-      </div>
-    </div>
-
-  </div>
-  <p style="text-align:center;color:#555;font-size:.85rem;padding:14px 24px 18px">Don't see your device? Walk in and ask — we fix most makes &amp; models.</p>
-</div>
-
-<!-- FEATURED SERVICES -->
-<section class="section" id="fix-services">
-  <div class="container">
-    <div class="section-header center">
-      <div class="label">Most Common Repairs</div>
-      <h2 class="title">What We Fix</h2>
-      <p class="sub">Bring in your device — we'll tell you exactly what's wrong and walk you through your options. <strong>90-day warranty</strong> on every repair.</p>
-    </div>
-    <div class="cards-grid">
-
-      <div class="card reveal">
-        <div class="card-icon">📱</div>
-        <h3>Screen Repair</h3>
-        <ul class="card-bullets">
-          <li>Cracked screen, lines, black/white/green screen</li>
-          <li>Screen glitching, ghost touch, ink spreading</li>
-          <li>iPhone, Samsung, Google Pixel, Android, iPad &amp; tablet</li>
-          <li>Done while you wait · 90-day warranty</li>
-        </ul>
-      </div>
-
-      <div class="card reveal">
-        <div class="card-icon">🔋</div>
-        <h3>Battery Replacement</h3>
-        <ul class="card-bullets">
-          <li>iPhone, Samsung, Android, iPad</li>
-          <li>Apple Watch battery</li>
-          <li>Draining fast? Won't hold charge? Come in</li>
-          <li>Done while you wait</li>
-        </ul>
-      </div>
-
-      <div class="card reveal">
-        <div class="card-icon">🪟</div>
-        <h3>Back Glass Repair</h3>
-        <ul class="card-bullets">
-          <li>All iPhone models</li>
-          <li>Any phone make or model</li>
-          <li>Looks and feels like new again</li>
-          <li>90-day warranty on part replaced</li>
-        </ul>
-      </div>
-
-      <div class="card reveal">
-        <div class="card-icon">🦠</div>
-        <h3>Virus, Bug &amp; Slow Device Fix</h3>
-        <ul class="card-bullets">
-          <li>We remove any bug or virus on your phone or computer</li>
-          <li>Phone running slow? We fix it — even if you don't know why</li>
-          <li>Computer slow for no reason? We still fix it</li>
-          <li>iPhone, Samsung, Android, laptop, MacBook &amp; more</li>
-        </ul>
-      </div>
-
-      <div class="card reveal">
-        <div class="card-icon">🔌</div>
-        <h3>Charging Port Repair</h3>
-        <ul class="card-bullets">
-          <li>Won't charge on any cable?</li>
-          <li>iPhone, Samsung, Android, iPad</li>
-          <li>Port cleaning or full replacement</li>
-          <li>90-day warranty on port replaced</li>
-        </ul>
-      </div>
-
-    </div>
-    <div style="text-align:center;margin-top:32px">
-      <a href="services.html" class="btn btn-blue">View All Services →</a>
-    </div>
-  </div>
-</section>
-</div>
-
-<section class="rp"><div class="rp-in"><div class="watch"><p class="watch-t">&#127909; <b>Watch Our Repairs</b> &mdash; real repairs from our shop</p><div class="watch-b"><a href="https://www.tiktok.com/@phoneelectrik" target="_blank" rel="noopener">TikTok</a><a href="https://www.youtube.com/@phoneelectrik" target="_blank" rel="noopener">YouTube</a><a href="https://www.instagram.com/phoneelectrik" target="_blank" rel="noopener">Instagram</a></div></div></div></section>
 
 <!-- NEXT PAGE -->
 <nav class="nextp" aria-label="More pages">
@@ -1238,21 +939,20 @@ a.rp-card:hover{border-color:#F26522;background:#fffaf6}
     <a class="np-prev" href="index.html"><small>&larr; Back</small><b>🏠 Home</b></a>
     <a class="np-next" href="accessories.html"><small>Next page &rarr;</small><b>🛍️ Accessories &amp; Phones</b></a>
   </div>
-  <button type="button" class="np-menu" onclick="window.scrollTo({top:0,behavior:'smooth'});setTimeout(function(){var b=document.getElementById('hamBtn');if(b&&!b.classList.contains('open'))b.click()},350)">&#9776; See all pages</button>
 </nav>
 
 <!-- FOOTER -->
 <footer class="ft ft2">
   <div class="ft-in">
     <div class="ft-cols">
-      <div><p class="ft-h">Repairs</p>
-        <a href="iphone-repair.html">iPhone Repair</a><a href="samsung-repair.html">Samsung Repair</a><a href="pixel-repair.html">Google Pixel Repair</a><a href="ipad-repair.html">iPad &amp; Tablet Repair</a><a href="laptop-repair.html">MacBook &amp; Laptop Repair</a><a href="playstation-repair.html">PlayStation Repair</a><a href="nintendo-switch-repair.html">Nintendo Switch Repair</a></div>
-      <div><p class="ft-h">Repair Types</p>
-        <a href="screen-repair.html">Screen Replacement</a><a href="battery-replacement.html">Battery Replacement</a><a href="charging-port-repair.html">Charging Port Repair</a><a href="back-glass-repair.html">Back Glass Repair</a><a href="data-recovery.html">Data Recovery &amp; Transfer</a><a href="diagnostic.html">Diagnostic Service</a><a href="brands.html">All Brands We Fix</a></div>
-      <div><p class="ft-h">Store</p>
-        <a href="services.html">Repair Services</a><a href="accessories.html">Accessories &amp; Phones</a><a href="prepaid.html">Prepaid Phone Lines</a><a href="quote.html">Free Quote</a><a href="faq.html">Questions (FAQ)</a><a href="policies.html">Warranty</a><a href="about.html">About Us</a><a href="contact.html">Contact &amp; Location</a></div>
-      <div><p class="ft-h">Reviews &amp; Social</p>
-        <a href="review.html">Customer Reviews</a><a href="https://www.google.com/search?q=Phone+ElectriK+Torrance+reviews" target="_blank" rel="noopener">Google Reviews</a><a href="https://www.yelp.com/biz/phone-electrik-torrance-2" target="_blank" rel="noopener">Yelp</a><a href="https://www.tiktok.com/@phoneelectrik" target="_blank" rel="noopener">TikTok</a><a href="https://www.instagram.com/phoneelectrik" target="_blank" rel="noopener">Instagram</a><a href="https://www.youtube.com/@phoneelectrik" target="_blank" rel="noopener">YouTube</a></div>
+      <div><p class="ft-h">Repairs by Device</p>
+        <a href="iphone-repair.html">iPhone Repair</a><a href="samsung-repair.html">Samsung Repair</a><a href="pixel-repair.html">Google Pixel Repair</a><a href="ipad-repair.html">iPad &amp; Tablet Repair</a><a href="laptop-repair.html">MacBook &amp; Laptop Repair</a><a href="playstation-repair.html">PlayStation Repair</a><a href="nintendo-switch-repair.html">Nintendo Switch Repair</a><a href="brands.html">All Brands We Fix</a></div>
+      <div><p class="ft-h">Repairs by Type</p>
+        <a href="screen-repair.html">Screen Replacement</a><a href="battery-replacement.html">Battery Replacement</a><a href="charging-port-repair.html">Charging Port Repair</a><a href="back-glass-repair.html">Back Glass Repair</a><a href="data-recovery.html">Data Recovery &amp; Transfer</a><a href="diagnostic.html">Diagnostic Service</a></div>
+      <div><p class="ft-h">More Help</p>
+        <a href="quote.html">Get a Free Quote</a><a href="faq.html">Questions (FAQ)</a><a href="prepaid.html">Prepaid Phone Lines</a></div>
+      <div><p class="ft-h">Find Us Online</p>
+        <a href="https://www.google.com/search?q=Phone+ElectriK+Torrance+reviews" target="_blank" rel="noopener">Google Reviews</a><a href="https://www.yelp.com/biz/phone-electrik-torrance-2" target="_blank" rel="noopener">Yelp</a><a href="https://www.tiktok.com/@phoneelectrik" target="_blank" rel="noopener">TikTok</a><a href="https://www.instagram.com/phoneelectrik" target="_blank" rel="noopener">Instagram</a><a href="https://www.youtube.com/@phoneelectrik" target="_blank" rel="noopener">YouTube</a></div>
     </div>
     <p class="ft-name">Phone ElectriK</p>
     <p>3025 Artesia Blvd STE 101, Torrance, CA 90504</p>
