@@ -523,7 +523,14 @@
     .today .is-closed { color: #ff6b6b; }
     .sub-title { font-size: .95rem; font-weight: 800; color: #F26522; margin: 0 0 8px; text-align: left; }
     .divider-line { height: 1px; background: rgba(255,255,255,.1); margin: 14px 0; }
-  </style>
+  
+/* Very small screens (folded phones, Apple Watch): let the top lines wrap instead of sticking out */
+@media (max-width: 330px) {
+  .brand-compact .brand-tag { white-space: normal; letter-spacing: .03em; }
+  .brand-compact .brand-name { font-size: 1.8rem; }
+  .connect-label { white-space: normal; }
+}
+</style>
 
 <style id="cue-css">
   .swipe-hint { animation: nudge 1.4s ease-in-out infinite !important; color: #F26522 !important; font-weight: 800 !important; }

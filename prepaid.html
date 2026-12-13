@@ -147,6 +147,24 @@
     .pp-card li::before{content:"\2713";position:absolute;left:0;color:#F26522;font-weight:900}
     .pp-cta{text-align:center;font-size:.95rem;font-weight:700;color:#555;margin:0}
     .pp-cta a{color:#F26522}
+      /* Very small screens (folded phones, Apple Watch): keep logo + Menu button inside the screen */
+    @media(max-width:360px){
+      .header-brand{padding-left:10px!important;padding-right:10px!important;gap:8px}
+      .brand-link{min-width:0;gap:8px!important}
+      .brand-link img{width:38px!important;height:auto!important;flex-shrink:0}
+      .brand-words{min-width:0}
+      .brand-name{font-size:.95rem!important;letter-spacing:.03em!important}
+      .hamburger{padding:8px 10px!important;gap:6px!important}
+      .ham-label{font-size:.8rem!important}
+      .container{padding-left:14px!important;padding-right:14px!important}
+      .cards-grid,.policies-grid,.social-grid,.form-row,[style*="minmax(280px"],[style*="minmax(260px"],[style*="minmax(300px"]{grid-template-columns:minmax(0,1fr)!important}
+      .card,.policy-card,.social-card,.form-group{min-width:0}
+      .social-card{padding:24px 14px!important}
+      .qr-frame img{max-width:100%;height:auto}
+      input,select,textarea{min-width:0;max-width:100%}
+      [style*="display:flex;align-items:flex-start;gap:1"]{display:block!important}
+    }
+    img{max-width:100%}
   </style>
 </head>
 <body>
