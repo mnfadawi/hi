@@ -564,6 +564,135 @@ footer.ft{background:#f7f7f7!important;color:#555!important;border-top:1px solid
 @media(max-width:480px){.qbar{gap:4px;padding:5px 6px}.qbar a{font-size:.74rem;gap:3px;padding:7px 2px}.qbar .ql{display:none}}
 @media(min-width:481px){.qbar .qs{display:none}}
 </style>
+<style id="v8">
+/* v8: repair pages, how it works, warranty summary, reviews, watch strip */
+.rp{padding:16px 0 4px}
+.rp-in{max-width:900px;margin:0 auto;padding:0 16px}
+.rp h2{font-size:1.2rem;font-weight:900;color:#1d1d1f;text-align:center;margin:20px 0 10px}
+.rp-top{display:grid;grid-template-columns:1fr;gap:12px;align-items:center}
+.rp-img{display:flex;justify-content:center;gap:8px;background:#f7f7f7;border-radius:14px;padding:10px}
+.rp-img img{max-height:200px;width:auto;max-width:100%;height:auto;object-fit:contain;border-radius:10px}
+.rp-img.two img{max-width:48%}
+@media(min-width:700px){.rp-top{grid-template-columns:1fr 1fr}}
+.rp-facts{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.rp-facts li{background:#fff8f3;border:1px solid #f3e3d8;border-radius:10px;padding:9px 12px;font-size:.9rem;font-weight:700;color:#1d1d1f}
+.rp-facts.solo{grid-template-columns:1fr 1fr}
+@media(min-width:760px){.rp-facts.solo{grid-template-columns:repeat(4,1fr)}}
+.rp-signs{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.rp-signs li{background:#fff;border:1px solid #eee;border-left:3px solid #F26522;border-radius:8px;padding:8px 10px;font-size:.86rem;color:#333}
+@media(min-width:760px){.rp-signs{grid-template-columns:repeat(3,1fr)}}
+.rp-grid{display:grid;grid-template-columns:1fr;gap:8px}
+@media(min-width:600px){.rp-grid{grid-template-columns:1fr 1fr}}
+.rp-card{display:flex;align-items:center;gap:10px;padding:11px 12px;border:1px solid #ececec;border-radius:12px;background:#fff;color:#1d1d1f;text-decoration:none;min-width:0}
+a.rp-card:hover{border-color:#F26522;background:#fffaf6}
+.rp-ic{font-size:1.35rem;flex:0 0 auto}
+.rp-tx{flex:1 1 auto;min-width:0}
+.rp-tx b{display:block;font-size:.93rem}
+.rp-tx small{display:block;font-size:.78rem;color:#555;line-height:1.4}
+.rp-go{font-size:1.5rem;color:#F26522;flex:0 0 auto}
+.rp-note{margin:12px 0 0;font-size:.85rem;color:#444;background:#fafafa;border:1px solid #eee;border-radius:10px;padding:10px 12px}
+.rp-note a,.rp-more a{color:#C24E12;font-weight:700}
+.rp-cta{margin:16px 0 0;background:#fff8f3;border:1px solid #f3e3d8;border-radius:14px;padding:14px;text-align:center}
+.rp-cta p{margin:0 0 4px;font-size:.92rem;color:#333}
+.rp-more{text-align:center;font-size:.88rem;margin:12px 0 0;color:#666}
+.watch{margin:14px auto 6px;max-width:720px;text-align:center;border:1px solid #eee;border-radius:14px;padding:12px;background:#fff}
+.watch-t{margin:0 0 8px;font-size:.92rem;color:#333}
+.watch-b{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+.watch-b a{flex:1 1 90px;max-width:160px;padding:9px 8px;border-radius:999px;border:1.5px solid #ddd;font-weight:800;font-size:.88rem;color:#1d1d1f;text-decoration:none}
+.watch-b a:hover{border-color:#F26522}
+/* how it works */
+.how6{max-width:900px;margin:0 auto;padding:18px 16px 6px}
+.how6 h2{text-align:center;font-size:1.25rem;font-weight:900;margin:0 0 10px;color:#1d1d1f}
+.how6-list{list-style:none;counter-reset:s;margin:0;padding:0;display:grid;grid-template-columns:1fr;gap:8px}
+@media(min-width:600px){.how6-list{grid-template-columns:1fr 1fr}}
+@media(min-width:1000px){.how6-list{grid-template-columns:repeat(3,1fr)}}
+.how6-list li{counter-increment:s;position:relative;background:#fff;border:1px solid #eee;border-radius:12px;padding:10px 12px 10px 50px;min-height:54px}
+.how6-list li::before{content:counter(s);position:absolute;left:12px;top:10px;width:28px;height:28px;border-radius:50%;background:#F26522;color:#fff;font-weight:900;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+.how6-list b{display:block;font-size:.93rem;color:#1d1d1f}
+.how6-list span{display:block;font-size:.82rem;color:#555;line-height:1.45}
+/* warranty summary */
+.claim{max-width:900px;margin:0 auto;padding:16px 16px 0}
+.claim-grid{display:grid;grid-template-columns:1fr;gap:8px}
+@media(min-width:700px){.claim-grid{grid-template-columns:repeat(3,1fr)}}
+.claim-box{border-radius:12px;padding:12px 14px;border:1px solid #eee;background:#fff}
+.claim-box h3{margin:0 0 4px;font-size:1rem;color:#1d1d1f}
+.claim-box p{margin:0;font-size:.87rem;color:#444;line-height:1.5}
+.claim-box.ok{background:#f3fbf5;border-color:#cdebd6}
+.claim-box.no{background:#fff6f5;border-color:#f6d5d1}
+.claim-box.how{background:#fff8f3;border-color:#f3e3d8}
+/* home */
+.devrow{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+@media(min-width:700px){.devrow{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:1100px){.devrow{grid-template-columns:repeat(6,1fr)}}
+.devrow a{text-align:center;padding:11px 6px;border:1px solid #ececec;border-radius:12px;background:#fff;color:#1d1d1f;font-weight:800;font-size:.88rem;text-decoration:none}
+.devrow a:hover{border-color:#F26522;background:#fffaf6}
+.h-howlink{text-align:center;font-size:.88rem;margin:10px 0 0}
+.h-howlink a{color:#C24E12;font-weight:700}
+.say{display:grid;grid-template-columns:1fr;gap:8px;max-width:900px;margin:0 auto}
+@media(min-width:700px){.say{grid-template-columns:1fr 1fr}}
+.say blockquote{margin:0;background:#fff;border:1px solid #eee;border-radius:12px;padding:12px 14px}
+.say p{margin:0 0 6px;font-size:.9rem;color:#333;line-height:1.5;font-style:italic}
+.say cite{font-style:normal;font-size:.8rem;color:#C24E12;font-weight:700}
+/* v9: 8-page menu, repair hub, reviews + social, footer links */
+@media(min-width:821px){
+  .header-nav ul.open{display:grid!important;columns:auto!important;grid-template-columns:repeat(4,1fr)}
+}
+.rp-intro{font-size:.98rem;line-height:1.65;color:#333;margin:4px 0 14px;text-align:center}
+.rp-rel{font-size:.84rem;color:#555;line-height:1.9;margin:14px 0 0;text-align:center}
+.rp-rel a{color:#C24E12;font-weight:700;white-space:nowrap}
+/* repair hub */
+.hub{padding:16px 0 4px}
+.hub h2{font-size:1.2rem;font-weight:900;color:#1d1d1f;text-align:center;margin:12px 0 10px}
+.hub-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+@media(min-width:700px){.hub-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.hub-types{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(min-width:700px){.hub-types{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.hub-card{display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px;padding:12px 8px;border:1px solid #ececec;border-radius:14px;background:#fff;color:#1d1d1f;text-decoration:none;min-width:0}
+.hub-card:hover{border-color:#F26522;background:#fffaf6}
+.hub-pic{height:74px;width:auto;max-width:100%;object-fit:contain}
+.hub-emo{font-size:2.2rem;line-height:74px;height:74px}
+.hub-types .hub-emo{font-size:1.7rem;line-height:40px;height:40px}
+.hub-tx b{display:block;font-size:.9rem}
+.hub-tx small{display:block;font-size:.75rem;color:#666;line-height:1.35}
+.hub-note{text-align:center;font-size:.86rem;color:#555;margin:12px 0 0}
+.hub-note a{color:#C24E12;font-weight:700}
+/* ratings */
+.rev2{display:grid;grid-template-columns:1fr 1fr;gap:8px;max-width:720px;margin:0 auto 10px}
+.rcard{background:#fff;border:1px solid #eee;border-radius:14px;padding:12px;text-align:center}
+.rc-src{margin:0;font-weight:800;color:#1d1d1f;font-size:.95rem}
+.rc-num{margin:2px 0 0;font-size:1.7rem;font-weight:900;color:#1d1d1f}
+.rc-num span{color:#f5a400}
+.rc-cnt{margin:0 0 8px;font-size:.8rem;color:#666}
+.rc-b{display:flex;flex-direction:column;gap:6px}
+.rc-b a{padding:8px 6px;border-radius:999px;border:1.5px solid #ddd;font-weight:800;font-size:.82rem;color:#1d1d1f;text-decoration:none}
+.rc-b a.rc-w{background:#F26522;border-color:#F26522;color:#fff}
+/* social */
+.soc3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;max-width:900px;margin:6px auto 0}
+@media(max-width:600px){.sc-d{display:none}.scard{padding:10px 6px}.sc-h{font-size:.72rem;overflow-wrap:anywhere}.scard a{padding:8px 4px;font-size:.8rem}}
+.scard{border:1px solid #eee;border-radius:14px;padding:12px;text-align:center;background:#fff}
+.sc-n{margin:0;font-weight:900;font-size:1rem;color:#1d1d1f}
+.sc-h{margin:0;font-size:.85rem;color:#C24E12;font-weight:700}
+.sc-d{margin:2px 0 8px;font-size:.82rem;color:#555}
+.scard a{display:block;padding:10px;border-radius:999px;font-weight:800;font-size:.88rem;color:#fff;text-decoration:none}
+.scard.tt a{background:#111}
+.scard.ig a{background:linear-gradient(90deg,#f58529,#dd2a7b,#8134af)}
+.scard.yt a{background:#e00}
+.vids{display:grid;grid-template-columns:1fr;gap:8px;max-width:900px;margin:0 auto 8px}
+@media(min-width:700px){.vids{grid-template-columns:repeat(3,1fr)}}
+.vid{position:relative;border:0;padding:0;border-radius:12px;overflow:hidden;cursor:pointer;background:#000;aspect-ratio:16/9}
+.vid img{width:100%;height:100%;object-fit:cover;opacity:.85}
+.vid-play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:2.4rem;color:#fff}
+.vid-t{position:absolute;left:0;right:0;bottom:0;padding:6px 8px;background:rgba(0,0,0,.55);color:#fff;font-size:.8rem;text-align:left}
+.vids iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:12px}
+/* footer links */
+.ft2 .ft-cols{display:grid;grid-template-columns:1fr 1fr;gap:14px 16px;text-align:left;max-width:1000px;margin:0 auto 18px}
+@media(min-width:760px){.ft2 .ft-cols{grid-template-columns:repeat(4,1fr)}}
+.ft2 .ft-h{margin:0 0 6px;font-weight:900;font-size:.85rem;color:#1d1d1f;text-transform:uppercase;letter-spacing:.06em}
+.ft2 .ft-cols a{display:block;font-size:.84rem;color:#444;text-decoration:none;padding:3px 0}
+.ft2 .ft-cols a:hover{color:#C24E12}
+.trust img{max-height:170px}
+@media(min-width:700px){.trust img{max-height:240px}}
+</style>
 </head>
 <body>
 
@@ -596,27 +725,13 @@ footer.ft{background:#f7f7f7!important;color:#555!important;border-top:1px solid
   <nav class="header-nav">
     <ul id="navLinks">
       <li><a href="index.html">🏠 Home</a></li>
-      <li class="nav-grp" aria-hidden="true">Repairs</li>
       <li><a href="services.html">🔧 Repair Services</a></li>
-      <li><a href="diagnostic.html">🔍 Diagnostic Service</a></li>
-      <li><a href="what-we-fix.html">📱 What We Fix</a></li>
-      <li><a href="brands.html">🏷️ Brands &amp; Devices</a></li>
-      <li class="nav-grp" aria-hidden="true">Shop</li>
       <li><a href="accessories.html" class="active">🛍️ Accessories &amp; Phones</a></li>
-      <li><a href="prepaid.html">📶 Prepaid Phone Lines</a></li>
-      <li class="nav-grp col-new" aria-hidden="true">Reviews</li>
-      <li><a href="review.html">⭐ Customer Reviews</a></li>
-      <li><a href="leave-review.html">✍️ Leave Us a Review</a></li>
-      <li class="nav-grp" aria-hidden="true">About Us</li>
-      <li><a href="about.html">ℹ️ About Us</a></li>
-      <li><a href="why-us.html">💡 Why Choose Us</a></li>
-      <li><a href="policies.html">📋 Warranty &amp; Policies</a></li>
-      <li><a href="faq.html">❓ Questions (FAQ)</a></li>
-      <li class="nav-grp col-new" aria-hidden="true">Contact</li>
-      <li><a href="contact.html">📍 Hours &amp; Location</a></li>
-      <li><a href="areas.html">🗺️ Areas We Serve</a></li>
-      <li><a href="quote.html">✉️ Get a Free Quote</a></li>
+      <li><a href="review.html">⭐ Reviews</a></li>
       <li><a href="social.html">📲 Follow Us</a></li>
+      <li><a href="about.html">ℹ️ About Us</a></li>
+      <li><a href="policies.html">🛡️ Warranty</a></li>
+      <li><a href="contact.html">📍 Contact &amp; Location</a></li>
       <li class="nav-call-li"><a href="tel:3233486756" class="nav-call">&#128222; Call Now &mdash; (323) 348-6756</a></li>
     </ul>
   </nav>
@@ -628,7 +743,7 @@ footer.ft{background:#f7f7f7!important;color:#555!important;border-top:1px solid
   <p>Quality accessories you won&rsquo;t find at other shops. Stop by and browse anytime.</p>
 </div>
 <p class="qinfo" id="qinfo">&#128336; <span class="oh">Mon&ndash;Sat 9AM&ndash;8PM &middot; Sun 10AM&ndash;6PM</span> &middot; 3025 Artesia Blvd STE 101, Torrance &middot; <a href="tel:3233486756">(323) 348-6756</a></p>
-<nav class="pbar" aria-label="Our pages"><div class="pbar-in"><span class="pbar-t">Our Pages &mdash; tap to open</span><a href="index.html">🏠 Home</a><a href="services.html">🔧 Repairs</a><a href="diagnostic.html">🔍 Diagnostic</a><a href="what-we-fix.html">📱 What We Fix</a><a href="brands.html">🏷️ Brands</a><a href="accessories.html" class="on">🛍️ Accessories</a><a href="prepaid.html">📶 Prepaid Lines</a><a href="review.html">⭐ Reviews</a><a href="leave-review.html">✍️ Leave a Review</a><a href="about.html">ℹ️ About</a><a href="why-us.html">💡 Why Us</a><a href="policies.html">📋 Warranty</a><a href="faq.html">❓ FAQ</a><a href="contact.html">📍 Hours &amp; Location</a><a href="areas.html">🗺️ Areas We Serve</a><a href="quote.html">✉️ Free Quote</a><a href="social.html">📲 Follow Us</a></div></nav>
+<nav class="pbar" aria-label="Our pages"><div class="pbar-in"><span class="pbar-t">Our Pages</span><a href="index.html">🏠 Home</a><a href="services.html">🔧 Repairs</a><a href="accessories.html" class="on">🛍️ Accessories</a><a href="review.html">⭐ Reviews</a><a href="social.html">📲 Follow Us</a><a href="about.html">ℹ️ About</a><a href="policies.html">🛡️ Warranty</a><a href="contact.html">📍 Contact</a></div></nav>
 
 
 
@@ -687,17 +802,27 @@ footer.ft{background:#f7f7f7!important;color:#555!important;border-top:1px solid
 
 <!-- NEXT PAGE -->
 <nav class="nextp" aria-label="More pages">
-  <p class="np-t">There&rsquo;s more to see &mdash; page 6 of 17</p>
+  <p class="np-t">There&rsquo;s more to see &mdash; page 3 of 8</p>
   <div class="np-row">
-    <a class="np-prev" href="brands.html"><small>&larr; Back</small><b>🏷️ Brands &amp; Devices</b></a>
-    <a class="np-next" href="prepaid.html"><small>Next page &rarr;</small><b>📶 Prepaid Phone Lines</b></a>
+    <a class="np-prev" href="services.html"><small>&larr; Back</small><b>🔧 Repair Services</b></a>
+    <a class="np-next" href="review.html"><small>Next page &rarr;</small><b>⭐ Reviews</b></a>
   </div>
   <button type="button" class="np-menu" onclick="window.scrollTo({top:0,behavior:'smooth'});setTimeout(function(){var b=document.getElementById('hamBtn');if(b&&!b.classList.contains('open'))b.click()},350)">&#9776; See all pages</button>
 </nav>
 
 <!-- FOOTER -->
-<footer class="ft">
+<footer class="ft ft2">
   <div class="ft-in">
+    <div class="ft-cols">
+      <div><p class="ft-h">Repairs</p>
+        <a href="iphone-repair.html">iPhone Repair</a><a href="samsung-repair.html">Samsung Repair</a><a href="pixel-repair.html">Google Pixel Repair</a><a href="ipad-repair.html">iPad &amp; Tablet Repair</a><a href="laptop-repair.html">MacBook &amp; Laptop Repair</a><a href="playstation-repair.html">PlayStation Repair</a><a href="nintendo-switch-repair.html">Nintendo Switch Repair</a></div>
+      <div><p class="ft-h">Repair Types</p>
+        <a href="screen-repair.html">Screen Replacement</a><a href="battery-replacement.html">Battery Replacement</a><a href="charging-port-repair.html">Charging Port Repair</a><a href="back-glass-repair.html">Back Glass Repair</a><a href="data-recovery.html">Data Recovery &amp; Transfer</a><a href="diagnostic.html">Diagnostic Service</a><a href="brands.html">All Brands We Fix</a></div>
+      <div><p class="ft-h">Store</p>
+        <a href="services.html">Repair Services</a><a href="accessories.html">Accessories &amp; Phones</a><a href="prepaid.html">Prepaid Phone Lines</a><a href="quote.html">Free Quote</a><a href="faq.html">Questions (FAQ)</a><a href="policies.html">Warranty</a><a href="about.html">About Us</a><a href="contact.html">Contact &amp; Location</a></div>
+      <div><p class="ft-h">Reviews &amp; Social</p>
+        <a href="review.html">Customer Reviews</a><a href="https://www.google.com/search?q=Phone+ElectriK+Torrance+reviews" target="_blank" rel="noopener">Google Reviews</a><a href="https://www.yelp.com/biz/phone-electrik-torrance-2" target="_blank" rel="noopener">Yelp</a><a href="https://www.tiktok.com/@phoneelectrik" target="_blank" rel="noopener">TikTok</a><a href="https://www.instagram.com/phoneelectrik" target="_blank" rel="noopener">Instagram</a><a href="https://www.youtube.com/@phoneelectrik" target="_blank" rel="noopener">YouTube</a></div>
+    </div>
     <p class="ft-name">Phone ElectriK</p>
     <p>3025 Artesia Blvd STE 101, Torrance, CA 90504</p>
     <p>Mon&ndash;Sat 9AM&ndash;8PM &middot; Sun 10AM&ndash;6PM &middot; <a href="tel:3233486756">(323) 348-6756</a></p>
@@ -820,6 +945,10 @@ document.addEventListener('click',function(e){
     if(ev)gtag('event',ev,{page_path:location.pathname,link_text:(a.textContent||'').trim().slice(0,60)});
   },true);
 })();
+</script>
+<script id="pe-v8">
+document.querySelectorAll('a[data-sms]').forEach(function(a){if(window.peSms)a.href=window.peSms(a.getAttribute('data-sms'))});
+document.querySelectorAll('button[data-yt]').forEach(function(b){b.addEventListener('click',function(){var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+b.getAttribute('data-yt')+'?autoplay=1&mute=1';f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;f.title=b.getAttribute('aria-label');b.replaceWith(f)})});
 </script>
 </body>
 </html>
