@@ -860,7 +860,7 @@ document.querySelectorAll('#navLinks a').forEach(function(a){
     var h=document.getElementById('hamBtn');if(h)h.classList.remove('open');
   });
 });
-function fixPadding(){document.body.style.paddingTop=document.querySelector('header').offsetHeight+'px'}
+function fixPadding(){var h=document.querySelector('header').offsetHeight;document.body.style.paddingTop=h+'px';document.documentElement.style.scrollPaddingTop=h+'px'}
 fixPadding();
 window.addEventListener('resize',fixPadding);
 document.addEventListener('click',function(e){

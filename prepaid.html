@@ -147,6 +147,13 @@
     .pp-card li::before{content:"\2713";position:absolute;left:0;color:#F26522;font-weight:900}
     .pp-cta{text-align:center;font-size:.95rem;font-weight:700;color:#555;margin:0}
     .pp-cta a{color:#F26522}
+    /* Store photos: full, uncropped; each row's photos share one height */
+    .photo-row{display:flex;flex-direction:column;gap:18px;max-width:1000px;margin:0 auto}
+    @media(min-width:760px){.photo-row{flex-direction:row;align-items:flex-start}}
+    .photo-row figure{margin:0;text-align:center;flex:var(--ar) 1 0}
+    .photo-row img{width:100%;height:auto;border-radius:var(--radius-lg);box-shadow:0 6px 22px rgba(0,0,0,.12);display:block}
+    .photo-row figcaption{font-size:.9rem;color:var(--muted);margin-top:10px}
+    .pp-photos{max-width:820px;margin:0 auto 26px}
   </style>
 </head>
 <body>
@@ -207,6 +214,16 @@
 <!-- PREPAID PHONE LINES -->
 <section class="section" id="prepaid">
   <div class="container">
+    <div class="photo-row pp-photos">
+      <figure style="--ar:1.025">
+        <img src="images/store/prepaid-counter.jpg" width="413" height="403" loading="lazy" alt="Lyca Mobile and Simple Mobile prepaid brochures on the Phone ElectriK counter">
+        <figcaption>Lyca Mobile &amp; Simple Mobile, right at our counter</figcaption>
+      </figure>
+      <figure style="--ar:1.333">
+        <img src="images/store/prepaid-counter-full.jpg" width="1400" height="1050" loading="lazy" alt="The Phone ElectriK counter with Lyca Mobile and Simple Mobile prepaid plans and accessories">
+        <figcaption>Find them at our front counter</figcaption>
+      </figure>
+    </div>
     <div class="pp-cards">
       <div class="pp-card">
         <h3>Simple Mobile</h3>
@@ -407,7 +424,7 @@ document.querySelectorAll('#navLinks a').forEach(function(a){
     var h=document.getElementById('hamBtn');if(h)h.classList.remove('open');
   });
 });
-function fixPadding(){document.body.style.paddingTop=document.querySelector('header').offsetHeight+'px'}
+function fixPadding(){var h=document.querySelector('header').offsetHeight;document.body.style.paddingTop=h+'px';document.documentElement.style.scrollPaddingTop=h+'px'}
 fixPadding();
 window.addEventListener('resize',fixPadding);
 document.addEventListener('click',function(e){
