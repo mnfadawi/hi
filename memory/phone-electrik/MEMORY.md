@@ -63,3 +63,7 @@ Own folder: only Phone ElectriK. See `../HOW-TO-WORK-WITH-ME.md` for general rul
 - Every page: "See Our Other Pages" box above the footer.
 - The 2 prepaid counter photos (added by another chat on Dec 6) were deleted. Both showed prices.
 - Owner rules: never delete info from the site (moving it to its own page is OK). Show preview pictures on phone/iPad/laptop/PC and explain exactly what changes, then wait for "publish".
+
+## 2026-12-13 — Service areas: everyone is welcome (live, PR #50)
+- The city list is examples only, not limits. Owner: everyone is welcome, from anywhere in Southern California / South Bay / Torrance area.
+- Added: "& All Surrounding Areas" + "Everyone is welcome!" in the top bar; "These are just some of the cities near us. Everyone is welcome, no matter where you're coming from in Southern California." in Where We Serve sections; "+ All Surrounding Areas" tag; footer and FAQ lines. Cities were kept.
