@@ -670,6 +670,99 @@ a.brand-chip{color:inherit;text-decoration:underline;text-decoration-color:#f3c9
 .pillar p{font-size:.84rem;color:#555}
 @media(max-width:700px){.pillars-grid{grid-template-columns:1fr}}
 </style>
+<style id="v11">
+/* ---- round 11 ---- */
+/* home hero: text + real store photo side by side on wide screens */
+.h-top .h-in{display:flex;flex-direction:column;align-items:center}
+.h-photo{order:5;margin:18px auto 0;width:100%;max-width:620px}
+.h-photo img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:16px;box-shadow:0 10px 30px rgba(0,0,0,.16);display:block}
+.h-photo figcaption{font-size:.78rem;color:#555;margin-top:7px;text-align:center}
+.h-top .h-btns4{width:100%}
+@media(min-width:960px){
+ .h-top{padding:40px 0 38px!important}
+ .h-top .h-in{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);column-gap:48px;align-items:center;justify-items:start;max-width:1160px;text-align:left}
+ .h-top .h-in>*{grid-column:1}
+ .h-top .h-photo{grid-column:2;grid-row:1 / span 4;margin:0;order:0;max-width:none}
+ .h-top h1{font-size:2.6rem}
+ .h-top .h-sub{margin:0 0 14px;font-size:1.05rem;max-width:none}
+ .h-top .h-btns4{grid-template-columns:1fr 1fr;margin:8px 0 0;max-width:none}
+ .h-top .h-btns4 a{padding:15px 10px;font-size:1rem}
+}
+/* why choose phone electrik */
+.why8{background:linear-gradient(180deg,#1a1a1a 0%,#2a1206 100%);color:#fff;padding:44px 0 46px;margin-top:4px}
+.why-in{max-width:1160px;margin:0 auto;padding:0 16px}
+.why-k{display:table;margin:0 auto 8px;font-size:.72rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#C24E12;background:#fff1e8;padding:5px 12px;border-radius:99px}
+.why8 .why-k{background:rgba(242,101,34,.16);color:#ffb37f}
+.why8 h2,.rr h2{text-align:center;font-size:clamp(1.5rem,4.2vw,2.2rem);font-weight:900;margin:0 0 8px;line-height:1.2}
+.why8 h2{color:#fff;-webkit-text-fill-color:#fff}
+.why-sub{text-align:center;max-width:640px;margin:0 auto 26px;color:#e6e6e6;font-size:.98rem;line-height:1.6}
+.why-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.why-card{background:#fff;color:#1d1d1f;border-radius:16px;padding:20px 18px;display:flex;flex-direction:column;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.why-ic{width:46px;height:46px;border-radius:12px;background:#fff1e8;display:flex;align-items:center;justify-content:center;font-size:1.35rem;margin-bottom:12px}
+.why-card h3{font-size:1.02rem;font-weight:900;margin:0 0 6px;color:#1d1d1f}
+.why-card p{font-size:.9rem;line-height:1.55;color:#444;margin:0}
+.why-card a{margin-top:auto;padding-top:10px;font-weight:800;font-size:.86rem;color:#C24E12;text-decoration:none}
+@media(max-width:1000px){.why-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.why-grid{grid-template-columns:1fr;gap:12px}.why-card{padding:16px}.why8{padding:34px 0 36px}}
+/* about: experience card + repair-it-first reasons */
+.big-sm{font-size:.88rem;opacity:.85;margin:6px 0 0}
+.rr{background:#fff7f1;padding:44px 0 46px;border-top:1px solid #f3e3d8}
+.rr-in{max-width:1160px;margin:0 auto;padding:0 16px}
+.rr h2{color:#1d1d1f;margin-bottom:24px}
+.rr-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.rr-card{background:#fff;border:1px solid #f0dccd;border-radius:16px;padding:20px 18px}
+.rr-ic{display:flex;width:46px;height:46px;border-radius:50%;background:#F26522;align-items:center;justify-content:center;font-size:1.3rem;margin-bottom:12px}
+.rr-card h3{font-size:1.02rem;font-weight:900;margin:0 0 6px;color:#1d1d1f}
+.rr-card p{font-size:.9rem;line-height:1.55;color:#444;margin:0}
+.rr-end{text-align:center;margin:24px auto 0;font-size:1.02rem;color:#1d1d1f;max-width:700px}
+.rr-end a{color:#C24E12;font-weight:800;white-space:nowrap}
+@media(max-width:1000px){.rr-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.rr-grid{grid-template-columns:1fr;gap:12px}}
+/* contact: save contact / digital card */
+.c-save{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.c-save a{display:flex;align-items:center;justify-content:center;gap:6px;padding:13px 10px;border-radius:12px;border:1.5px solid #F26522;color:#C24E12;font-weight:800;text-decoration:none;text-align:center;background:#fff}
+.c-save a:first-child{background:#F26522;color:#fff}
+@media(max-width:380px){.c-save{grid-template-columns:1fr}}
+/* repair pages: side panel + main column */
+.rp{background:linear-gradient(180deg,#fffaf6 0%,#fff 60%)}
+.rp2{display:grid;grid-template-columns:1fr;gap:20px;max-width:1160px!important}
+.rp-side{background:linear-gradient(150deg,#141414 0%,#2a1206 55%,#b8420f 100%);border-radius:18px;padding:18px;color:#fff;text-align:center;box-shadow:0 10px 26px rgba(0,0,0,.18)}
+.rp-vis{background:#fff;border-radius:14px;padding:12px;display:flex;align-items:center;justify-content:center;min-height:150px}
+.rp-vis img{width:100%;height:auto;max-height:260px;object-fit:contain;border-radius:8px}
+.rp-icon{font-size:76px;line-height:1;background:linear-gradient(160deg,#fff4ec,#ffe1cc);min-height:170px}
+.rp-side-t{margin:14px 0 10px;font-weight:800;font-size:1.02rem;color:#fff}
+.rp-side-b{display:grid;gap:8px}
+.rp-side-b a{display:flex;align-items:center;justify-content:center;gap:6px;padding:12px 10px;border-radius:12px;font-weight:800;text-decoration:none;border:1.5px solid rgba(255,255,255,.55);color:#fff;font-size:.95rem}
+.rp-side-b a.rsb-q{background:#F26522;border-color:#F26522}
+.rp-main .rp-intro{margin-top:0}
+@media(min-width:900px){
+ .rp2{grid-template-columns:340px minmax(0,1fr);gap:36px;align-items:start}
+ .rp-side{position:sticky;top:150px}
+ .rp-vis img{max-height:300px}
+ .rp-main .rp-intro{text-align:left;font-size:1.05rem}
+ .rp-main h2{text-align:left}
+}
+@media(min-width:1300px){.rp2{grid-template-columns:380px minmax(0,1fr)}}
+@media(max-width:899px){.rp-side-ico{order:2}.rp-side-ico .rp-icon{min-height:96px;font-size:52px}.rp-main{order:1}}
+/* phone: compact why cards (icon left of title) */
+@media(max-width:560px){
+ .why-card{display:grid;grid-template-columns:40px 1fr;column-gap:12px;padding:14px!important}
+ .why-card .why-ic{width:40px;height:40px;font-size:1.15rem;margin:0;grid-row:span 3}
+ .why-card h3{margin:2px 0 4px!important;align-self:center}
+ .why-card p,.why-card a{grid-column:2}
+ .why-grid{gap:10px!important}
+}
+/* tablet: keep the store photo a sensible size */
+@media(min-width:561px) and (max-width:959px){.h-photo{max-width:560px;margin-left:auto;margin-right:auto}}
+@media(max-width:899px){.rp-side-ico .rp-vis{display:none}.rp-side-ico .rp-side-t{margin-top:0}}
+@media(min-width:561px) and (max-width:899px){.rp-side-b{grid-template-columns:1fr 1fr}.rp-vis img{max-height:200px}}
+/* brands: centre the last row so no empty slot shows */
+@media(max-width:1000px){.bcards{display:flex!important;flex-wrap:wrap;justify-content:center}.bcards>*{flex:0 1 calc(33.333% - 8px)}}
+@media(max-width:560px){.bcards>*{flex-basis:calc(50% - 6px)}}
+/* very narrow screens (watch): let the email address wrap */
+.contact-card a[href^="mailto:"]{overflow-wrap:anywhere;word-break:break-word}
+.contact-card{min-width:0}
+</style>
 </head>
 <body>
 
@@ -715,7 +808,9 @@ a.brand-chip{color:inherit;text-decoration:underline;text-decoration-color:#f3c9
 
 <!-- PAGE CONTENT -->
 <section class="rp">
-<div class="rp-in">
+<div class="rp-in rp2">
+<aside class="rp-side rp-side-ico"><div class="rp-vis rp-icon" aria-hidden="true">&#128268;</div><p class="rp-side-t">Quotes are always free.</p><div class="rp-side-b"><a class="rsb-q" href="quote.html">&#9993;&#65039; Get a Free Quote</a><a href="sms:+13233486756" data-sms="Hi Phone ElectriK! I&rsquo;d like a free quote for my phone. Problem: ">&#128172; Text Us for a Free Quote</a></div></aside>
+<div class="rp-main">
 <p class="rp-intro">Sometimes the port only needs a cleaning. If it is damaged or loose, we replace it.</p>
 <h2>Signs Your Charging Port Needs Help</h2>
 <ul class="rp-signs"><li>Phone won't charge on any cable</li><li>Loose or damaged charging port</li></ul>
@@ -727,7 +822,7 @@ a.brand-chip{color:inherit;text-decoration:underline;text-decoration-color:#f3c9
 <a class="rp-card" href="playstation-repair.html"><span class="rp-ic">🎮</span><span class="rp-tx"><b>Game Consoles</b><small>HDMI ports on PlayStation & Xbox, Switch port</small></span><span class="rp-go">&rsaquo;</span></a>
 </div>
 <p class="rp-note">&#9432;&#65039; 90-day warranty on the port replaced. <a href="policies.html">Warranty &rarr;</a></p>
-<p class="rp-end">Quotes are always free. <a href="quote.html">Get a Free Quote</a> or <a href="sms:+13233486756" data-sms="Hi Phone ElectriK! I&rsquo;d like a free quote for my phone. Problem: ">Text Us for a Free Quote</a></p>
+</div>
 </div>
 </section>
 
