@@ -828,6 +828,20 @@ section.rr{padding-top:14px!important}
 @media(max-width:959px){.diag-inner{gap:18px!important}}
 @media(min-width:960px){.diag-inner{gap:36px!important}}
 #brands{padding-top:14px!important;padding-bottom:22px!important}
+/* round 13: repair-type cards on Services, photos and icons the same height so titles line up */
+.hub-card .hub-emo{height:64px!important;line-height:64px!important;font-size:2rem!important}
+.hub-card .hub-pic.hub-t{height:64px!important;width:auto;border-radius:8px}
+/* round 14: every photo shown whole, at its own proportions, a little larger */
+.rp-ic.rp-ph{width:auto!important;min-width:56px;max-width:104px;height:60px!important;flex:0 0 auto!important;padding:4px}
+.rp-ic.rp-ph img{height:100%;width:auto;max-width:100%;object-fit:contain}
+.hub-card .hub-pic.hub-t{height:64px!important;width:auto!important;max-width:100%;object-fit:contain;border-radius:6px}
+img{image-rendering:auto}
+.hub-card .hub-pic{height:112px!important;width:auto!important;max-width:100%;object-fit:contain}
+.hub-card .hub-pic.hub-t{height:84px!important}
+.hub-card .hub-emo{height:84px!important;line-height:84px!important;font-size:2.4rem!important}
+.hub-trio{height:112px;display:flex;align-items:center;justify-content:center;gap:4px}.hub-trio .hub-mini{height:84px!important;max-width:32%!important;object-fit:contain}
+.rp-ic.rp-ph{height:72px!important;min-width:64px;max-width:128px}
+@media(max-width:560px){.hub-card .hub-pic{height:92px!important}.hub-card .hub-pic.hub-t{height:72px!important}.hub-card .hub-emo{height:72px!important;line-height:72px!important}.hub-trio{height:92px}.hub-trio .hub-mini{height:72px!important}.rp-ic.rp-ph{height:64px!important;max-width:104px}}
 </style>
 </head>
 <body>
@@ -880,7 +894,7 @@ section.rr{padding-top:14px!important}
 <p class="rp-intro">We repair iPad and tablet screens, batteries and charging ports at our Torrance shop.</p>
 <h2>What We Fix on Your iPad or Tablet</h2>
 <div class="rp-grid">
-<a class="rp-card" href="screen-repair.html"><span class="rp-ic">📱</span><span class="rp-tx"><b>Screen Repair</b><small>Cracked screen, lines, glitching, ghost touch</small></span><span class="rp-go">&rsaquo;</span></a>
+<a class="rp-card" href="screen-repair.html"><span class="rp-ic rp-ph"><img src="card-front-bg.jpg" alt="Cracked phone screen" loading="lazy" decoding="async" class=""></span><span class="rp-tx"><b>Screen Repair</b><small>Cracked screen, lines, glitching, ghost touch</small></span><span class="rp-go">&rsaquo;</span></a>
 <a class="rp-card" href="battery-replacement.html"><span class="rp-ic">🔋</span><span class="rp-tx"><b>Battery Replacement</b><small>Drains fast or won't hold a charge</small></span><span class="rp-go">&rsaquo;</span></a>
 <a class="rp-card" href="charging-port-repair.html"><span class="rp-ic">🔌</span><span class="rp-tx"><b>Charging Port</b><small>Won't charge, loose port. Cleaning or replacement</small></span><span class="rp-go">&rsaquo;</span></a>
 <a class="rp-card" href="diagnostic.html"><span class="rp-ic">🔍</span><span class="rp-tx"><b>Not Sure What's Wrong?</b><small>Won't turn on, got wet, black screen</small></span><span class="rp-go">&rsaquo;</span></a>
