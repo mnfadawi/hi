@@ -18,7 +18,7 @@
   <link rel="manifest" href="/site.webmanifest" />
   <meta name="theme-color" content="#F26522" />
   <title>Phone, Tablet, Laptop, Watch & Console Repair | Phone ElectriK</title>
-  <meta name="description" content="Screen, battery, charging port, back glass & liquid damage repair, plus unlocking, data recovery & virus removal. 90-day warranty, walk-ins welcome." />
+  <meta name="description" content="Screen, battery and back glass replacement, charging port repair, liquid damage repair, plus unlocking, data recovery & virus removal. 90-day warranty, walk-ins welcome." />
   <link rel="canonical" href="https://phoneelectrik.com/services.html" />
   <meta property="og:url" content="https://phoneelectrik.com/services.html" />
   <meta property="og:image" content="https://phoneelectrik.com/og-image.png" />
@@ -919,10 +919,42 @@ img{image-rendering:auto}
 .card-icon.card-icon-pic img{display:block;height:100%;width:auto;max-width:100%;object-fit:contain}
 .card-pic-cap{font-size:.82rem;line-height:1.35;color:#555;margin:0 0 8px}
 
-/* round 17: iPhone Duo wide photo on iPhone Repair page (whole photo, no crop) */
-.rp-wide{margin:0 0 18px;background:#f5f5f7;border-radius:14px;overflow:visible;text-align:center}
-.rp-wide img{display:block;width:100%;height:auto;object-fit:contain;border-radius:14px}
-.rp-wide figcaption{font-size:.86rem;color:#555;padding:2px 10px 10px}
+
+.card-icon.card-icon-pic{gap:10px}
+
+/* round 18: accessories list with short details */
+.acc-item .acc-n{font-weight:700}
+.acc-item .acc-d{display:block;font-size:.8rem;font-weight:400;color:#555;margin-top:2px;line-height:1.3}
+
+/* round 19: charging port steps */
+.rp-steps{margin:0 0 18px;padding:0;list-style:none;counter-reset:st;display:grid;gap:8px}
+.rp-steps li{counter-increment:st;position:relative;padding:12px 14px 12px 50px;background:#fff;border:1px solid #ececec;border-left:3px solid #F26522;border-radius:12px;line-height:1.5;color:#333;font-size:.95rem}
+.rp-steps li::before{content:counter(st);position:absolute;left:12px;top:11px;width:26px;height:26px;border-radius:50%;background:#F26522;color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+
+/* round 23: repair vs replacement explanation box */
+.rr-box{max-width:720px;margin:0 auto 18px;padding:14px 16px;background:#fff7f1;border:1px solid #f6d2bb;border-left:4px solid #F26522;border-radius:12px;text-align:left;font-size:.92rem;line-height:1.6;color:#333}
+.rr-box p{margin:0}
+.rr-box .rr-t{font-weight:800;color:#1d1d1f;margin-bottom:4px;font-size:1rem}
+
+/* round 27: search what we fix */
+.srch{max-width:640px;margin:0 auto 22px;text-align:left}
+.srch-l{display:block;font-weight:800;font-size:1.05rem;color:#1d1d1f;margin:0 0 8px;text-align:center}
+.srch-row input{width:100%;box-sizing:border-box;font:inherit;font-size:1rem;padding:13px 16px;border:2px solid #F26522;border-radius:14px;background:#fff;color:#1d1d1f;outline:none;-webkit-appearance:none;appearance:none}
+.srch-row input:focus{box-shadow:0 0 0 3px rgba(242,101,34,.25)}
+.srch-out{display:grid;gap:6px;margin-top:8px}
+.srch-hit{display:grid;grid-template-columns:1fr auto;column-gap:10px;align-items:center;padding:10px 14px;background:#fff;border:1px solid #ececec;border-radius:12px;text-decoration:none;color:#1d1d1f}
+.srch-hit b{font-weight:800;font-size:.95rem}
+.srch-hit small{grid-column:1;color:#555;font-size:.82rem;line-height:1.35}
+.srch-hit span{grid-column:2;grid-row:1/3;color:#F26522;font-size:1.4rem;font-weight:800}
+.srch-hit:hover{border-color:#F26522;background:#fffaf6}
+.srch-more{margin:2px 0 0;font-size:.85rem;color:#555;text-align:center}
+.srch-more a{color:#c2410c;font-weight:700}
+.srch-none{padding:14px;background:#fff7f1;border:1px solid #f6d2bb;border-radius:12px;color:#333;font-size:.92rem;line-height:1.5}
+.srch-none p{margin:0 0 6px}
+.srch-cta{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.srch-cta a{flex:1 1 150px;text-align:center;padding:10px 12px;border-radius:12px;font-weight:800;text-decoration:none;border:1.5px solid #F26522;color:#c2410c;background:#fff}
+.srch-cta a:first-child{background:#F26522;color:#fff}
+.srch-cta a:first-child{flex-basis:100%;white-space:nowrap}
 </style>
 </head>
 <body>
@@ -971,18 +1003,20 @@ img{image-rendering:auto}
 <div class="page-hero">
   <div class="label" style="background:rgba(255,255,255,.15);color:#fff">What We Fix</div>
   <h1>Repair Services</h1>
-  <p>Every repair includes a <strong>90-day warranty</strong> on the part replaced.<br>Screen · Battery · Charging Port · Camera Lens · Virus Removal · Slow Device · Data Transfer · Unlocking &amp; more.</p>
+  <p>Every repair includes a <strong>90-day warranty</strong> on the part replaced.<br>Screen · Battery · Charging Port · Camera · Virus Removal · Slow Device · Data Transfer · Unlocking &amp; more.</p>
 </div>
 <p class="qinfo" id="qinfo">&#128336; <span class="oh">Mon&ndash;Sat 9AM&ndash;8PM &middot; Sun 10AM&ndash;6PM</span> &middot; 3025 Artesia Blvd STE 101, Torrance &middot; <a href="tel:3233486756">(323) 348-6756</a></p>
 
 <!-- REPAIR HUB -->
 <section class="hub" id="choose"><span id="fix"></span>
 <div class="rp-in">
+<form class="srch" role="search" onsubmit="return false"><label for="srch-svc" class="srch-l">&#128269; Search our website</label><div class="srch-row"><input id="srch-svc" type="search" placeholder="Try: cracked screen, Samsung, forgot passcode, hours" autocomplete="off" enterkeyhint="search"></div><div class="srch-out" aria-live="polite"></div></form>
 <h2>Choose Your Device</h2>
 <div class="hub-grid"><a class="hub-card" href="iphone-repair.html"><img src="IMG_0096.jpeg" alt="iPhone" width="468" height="600" loading="eager" decoding="async" class="hub-pic"><span class="hub-tx"><b>iPhone Repair</b><small>All models</small></span></a><a class="hub-card" href="samsung-repair.html"><img src="IMG_0097.jpeg" alt="Samsung Galaxy" width="829" height="1000" loading="eager" decoding="async" class="hub-pic"><span class="hub-tx"><b>Samsung Repair</b><small>S, A, Note, Z Fold, Z Flip</small></span></a><a class="hub-card" href="pixel-repair.html"><img src="IMG_0108.jpeg" alt="Google Pixel" width="447" height="447" loading="eager" decoding="async" class="hub-pic"><span class="hub-tx"><b>Google Pixel Repair</b><small>All models</small></span></a><a class="hub-card" href="ipad-repair.html"><img src="images/devices/ipad.jpg" alt="iPad" loading="eager" decoding="async" class="hub-pic"><span class="hub-tx"><b>iPad &amp; Tablet Repair</b><small>iPad &amp; Android tablets</small></span></a><a class="hub-card" href="laptop-repair.html"><img src="IMG_0100.jpeg" alt="MacBook" width="1200" height="563" loading="eager" decoding="async" class="hub-pic"><span class="hub-tx"><b>MacBook &amp; Laptop Repair</b><small>MacBook, Windows, PC</small></span></a><a class="hub-card" href="playstation-repair.html"><img src="IMG_0099.png" alt="PlayStation 5" width="800" height="800" loading="eager" decoding="async" class="hub-pic"><span class="hub-tx"><b>PlayStation Repair</b><small>PS4 &amp; PS5</small></span></a><a class="hub-card" href="nintendo-switch-repair.html"><img src="IMG_0098.jpeg" alt="Nintendo Switch" width="1600" height="900" loading="eager" decoding="async" class="hub-pic"><span class="hub-tx"><b>Nintendo Switch Repair</b><small>All models</small></span></a><a class="hub-card" href="brands.html"><span class="hub-trio"><img src="IMG_0110.jpeg" alt="Motorola" loading="eager" decoding="async" class="hub-mini"><img src="IMG_0112.webp" alt="LG" loading="eager" decoding="async" class="hub-mini"><img src="IMG_0101.png" alt="Apple Watch" loading="eager" decoding="async" class="hub-mini"></span><span class="hub-tx"><b>All Brands We Fix</b><small>Motorola, LG, OnePlus, Nokia, TCL, Apple Watch, Xbox &amp; more</small></span></a></div>
 <h2>Choose Your Repair</h2>
-<p class="hub-ex">Photos are examples. We do every repair on all brands and models: Apple, Samsung, Google, Motorola, LG and more.</p>
-<div class="hub-grid hub-types"><a class="hub-card" href="screen-repair.html"><img src="card-front-bg.jpg" alt="Cracked phone screen" loading="lazy" decoding="async" class="hub-pic hub-t"><span class="hub-tx"><b>Screen Replacement</b><small>Cracked, lines, black screen</small></span></a><a class="hub-card" href="battery-replacement.html"><img src="images/devices/battery.webp" alt="iPhone replacement battery and box" loading="lazy" decoding="async" class="hub-pic hub-t"><span class="hub-tx"><b>Battery Replacement</b><small>Drains fast, shuts off</small></span></a><a class="hub-card" href="charging-port-repair.html"><img src="images/devices/charging-port.jpg" alt="iPhone charging port replacement part" loading="lazy" decoding="async" class="hub-pic hub-t"><span class="hub-tx"><b>Charging Port Repair</b><small>Won't charge</small></span></a><a class="hub-card" href="back-glass-repair.html"><img src="images/devices/back-glass.webp" alt="iPhone back glass replacement part" loading="lazy" decoding="async" class="hub-pic hub-t"><span class="hub-tx"><b>Back Glass Repair</b><small>iPhone &amp; any phone</small></span></a><a class="hub-card" href="data-recovery.html"><span class="hub-emo">💾</span><span class="hub-tx"><b>Data Recovery &amp; Transfer</b><small>Photos, contacts, files</small></span></a><a class="hub-card" href="diagnostic.html"><span class="hub-emo">🔍</span><span class="hub-tx"><b>Diagnostic Service</b><small>Won't turn on, got wet</small></span></a></div>
+<p class="hub-ex">We fix all kinds of phones, not just iPhone: Samsung, Motorola, Google Pixel, LG and more.</p>
+<div class="rr-box"><p class="rr-t">Repair or replacement: what&rsquo;s the difference?</p><p>Everything we do is a repair. You keep your own phone, tablet or laptop, and we work on it.<br><b>Repair:</b> we fix the part that is already in your device. For example, we clean a charging port so it charges again.<br><b>Replacement:</b> when a part is too damaged to fix, we take out only that part and put in a new one. For example, a new screen or a new battery. The rest of your device stays the same.</p></div>
+<div class="hub-grid hub-types"><a class="hub-card" href="screen-repair.html"><img src="images/devices/screen-replacement.jpg" alt="iPhone 16 replacement screen, front and back" loading="lazy" decoding="async" class="hub-pic hub-t"><span class="hub-tx"><b>Screen Replacement</b><small>Cracked, lines, black screen</small></span></a><a class="hub-card" href="battery-replacement.html"><img src="images/devices/battery.webp" alt="iPhone replacement battery and box" loading="lazy" decoding="async" class="hub-pic hub-t"><span class="hub-tx"><b>Battery Replacement</b><small>Drains fast, shuts off</small></span></a><a class="hub-card" href="charging-port-repair.html"><img src="images/devices/charging-port.jpg" alt="iPhone charging port replacement part" loading="lazy" decoding="async" class="hub-pic hub-t"><span class="hub-tx"><b>Charging Port Repair &amp; Replacement</b><small>Won't charge</small></span></a><a class="hub-card" href="back-glass-repair.html"><img src="images/devices/back-glass.webp" alt="iPhone back glass replacement part" loading="lazy" decoding="async" class="hub-pic hub-t"><span class="hub-tx"><b>Back Glass Replacement</b><small>Cracked back of the phone</small></span></a><a class="hub-card" href="data-recovery.html"><span class="hub-emo">💾</span><span class="hub-tx"><b>Data Recovery &amp; Transfer</b><small>Photos, contacts, files</small></span></a><a class="hub-card" href="diagnostic.html"><span class="hub-emo">🔍</span><span class="hub-tx"><b>Not Sure What&rsquo;s Wrong?</b><small>We find the problem. Won't turn on, got wet</small></span></a></div>
 <div class="fixall"><p class="fixall-t">&#128295; This is not a full list. We fix anything and everything.</p><p>These are just the repairs we do every day. Don&rsquo;t see your device, brand or problem? Call us, text us or come down to the store, and we&rsquo;ll work it out.</p><div class="fixall-b"><a href="tel:3233486756">&#128222; Call (323) 348-6756</a><a href="sms:+13233486756" data-sms="Hi Phone ElectriK! Do you fix my device? It&#39;s a: ">&#128172; Text Us</a><a href="contact.html">&#128205; Visit the Store</a></div></div>
 </div>
 </section>
@@ -1018,7 +1052,7 @@ img{image-rendering:auto}
 
       <div id="liquid" class="card reveal">
         <div class="card-icon">💧</div>
-        <h3>Liquid Damage</h3>
+        <h3>Phone Got Wet? (Liquid Damage)</h3>
         <ul class="card-bullets">
           <li>Phone acting up after liquid exposure</li>
           <li>Not charging, black screen, or unresponsive</li>
@@ -1026,7 +1060,7 @@ img{image-rendering:auto}
           <li>Bring it in ASAP for best results</li>
           <li>We find the problem &amp; you decide next steps</li>
         </ul>
-        <div class="card-note">→ <a href="diagnostic.html">See our Diagnostic Service</a></div>
+        <div class="card-note">→ <a href="diagnostic.html">Not sure what&rsquo;s wrong? We find the problem</a></div>
       </div>
 
       <div id="watch" class="card reveal">
@@ -1054,45 +1088,64 @@ img{image-rendering:auto}
       </div>
 
       <div id="camera" class="card reveal">
-        <div class="card-icon card-icon-pic"><img src="images/devices/front-camera.jpg" alt="iPhone front camera part" loading="lazy" decoding="async" class=""></div>
-        <h3>Camera Lens Replacement</h3>
-        <p class="card-pic-cap">Example photo: iPhone front camera. We fix cameras on every brand and model.</p>
+        <div class="card-icon card-icon-pic"><img src="images/devices/front-camera.jpg" alt="iPhone front camera part" loading="lazy" decoding="async" class=""><img src="images/devices/back-camera.jpg" alt="iPhone back camera part" loading="lazy" decoding="async" class=""></div>
+        <h3>Camera Replacement</h3>
+        <p class="card-pic-cap">New iPhone front and back cameras, like the ones we put in your phone. We do this for Samsung, Motorola, Google Pixel, LG and more too.</p>
         <ul class="card-bullets">
-          <li>Cracked or shattered camera lens glass</li>
-          <li>Blurry photos from a damaged lens</li>
-          <li>iPhone 6, 7, 8, 10, 11 — each lens replaced separately</li>
-          <li>iPhone 12, 13, 14 — each lens replaced separately</li>
-          <li>Front &amp; rear camera lens available</li>
+          <li>Front and back camera replacement</li>
+          <li>Camera not working or blurry photos</li>
+          <li>Cracked camera lens glass can also be replaced on its own</li>
           <li>Done while you wait · 90-day warranty</li>
         </ul>
       </div>
 
       <div id="reset" class="card reveal">
         <div class="card-icon">🔁</div>
-        <h3>Phone Reset / Factory Wipe</h3>
+        <h3>Erase Your Phone (Factory Reset)</h3>
         <ul class="card-bullets">
           <li>Full factory reset — all data will be deleted</li>
           <li>Selling your phone? We'll wipe it clean</li>
           <li>Device running slow or acting up? A reset can fix it</li>
           <li>iPhone, Samsung, Android &amp; more</li>
+          <li>iPhone: you&rsquo;ll need your Apple ID (iCloud) email and password after the reset</li>
           <li>⚠️ Back up your data before bringing it in — data cannot be recovered after reset</li>
         </ul>
       </div>
 
       <div id="unlock" class="card reveal">
         <div class="card-icon">🔓</div>
-        <h3>Device Unlocking</h3>
+        <h3>Forgot Your Passcode? We Can Remove It</h3>
         <ul class="card-bullets">
-          <li>Carrier unlock — switch to any carrier</li>
-          <li>Forgot your password? We can unlock your device</li>
-          <li>iPhone, Samsung, Google Pixel, Android &amp; more</li>
-          <li>Walk in or call to check compatibility</li>
+          <li>Forgot your screen passcode or PIN? We can remove it on almost any phone</li>
+          <li>⚠️ Removing the passcode erases the phone (factory reset). Your photos, contacts and apps will be lost</li>
+          <li>iPhone: after that, you must sign in with your Apple ID (iCloud) email and password. If you don&rsquo;t know them, the phone can&rsquo;t be used</li>
+          <li>Come in and we&rsquo;ll check your phone</li>
+        </ul>
+      </div>
+
+      <div id="google-lock" class="card reveal">
+        <div class="card-icon">👤</div>
+        <h3>Locked by a Google Account? (Android)</h3>
+        <ul class="card-bullets">
+          <li>Don&rsquo;t know the Google account on your Android phone, or want it removed? We can try to remove it</li>
+          <li>This does not work on every phone, and it is not always successful</li>
+          <li>Come in and we&rsquo;ll check your phone</li>
+        </ul>
+      </div>
+
+      <div id="sim-unlock" class="card reveal">
+        <div class="card-icon">📶</div>
+        <h3>SIM Unlock: Use Any Carrier</h3>
+        <ul class="card-bullets">
+          <li>Want your phone to work with any carrier&rsquo;s SIM card? We can try to unlock it</li>
+          <li>This does not work on every phone, and it is not always successful</li>
+          <li>Come in and we&rsquo;ll check your phone</li>
         </ul>
       </div>
 
       <div id="virus" class="card reveal">
         <div class="card-icon">🦠</div>
-        <h3>Virus &amp; Malware Removal</h3>
+        <h3>Slow Phone or Computer? Virus Removal</h3>
         <ul class="card-bullets">
           <li>We remove any bug or virus on your phone or computer</li>
           <li>Phone or computer running slow? We fix it — even if you don't know why</li>
@@ -1106,7 +1159,7 @@ img{image-rendering:auto}
 
       <div id="special" class="card reveal">
         <div class="card-icon">📦</div>
-        <h3>Special Orders</h3>
+        <h3>Parts We Order for You</h3>
         <ul class="card-bullets">
           <li>Uncommon or less popular devices</li>
           <li>We need to physically see the device — not just a description</li>
@@ -1138,7 +1191,7 @@ img{image-rendering:auto}
       <div><p class="ft-h">Repairs by Device</p>
         <a href="iphone-repair.html">iPhone Repair</a><a href="samsung-repair.html">Samsung Repair</a><a href="pixel-repair.html">Google Pixel Repair</a><a href="ipad-repair.html">iPad &amp; Tablet Repair</a><a href="laptop-repair.html">MacBook &amp; Laptop Repair</a><a href="playstation-repair.html">PlayStation Repair</a><a href="nintendo-switch-repair.html">Nintendo Switch Repair</a><a href="brands.html">All Brands We Fix</a></div>
       <div><p class="ft-h">Repairs by Type</p>
-        <a href="screen-repair.html">Screen Replacement</a><a href="battery-replacement.html">Battery Replacement</a><a href="charging-port-repair.html">Charging Port Repair</a><a href="back-glass-repair.html">Back Glass Repair</a><a href="data-recovery.html">Data Recovery &amp; Transfer</a><a href="diagnostic.html">Diagnostic Service</a></div>
+        <a href="screen-repair.html">Screen Replacement</a><a href="battery-replacement.html">Battery Replacement</a><a href="charging-port-repair.html">Charging Port Repair &amp; Replacement</a><a href="back-glass-repair.html">Back Glass Replacement</a><a href="data-recovery.html">Data Recovery &amp; Transfer</a><a href="diagnostic.html">Not Sure What&rsquo;s Wrong?</a></div>
       <div><p class="ft-h">More Help</p>
         <a href="quote.html">Get a Free Quote</a><a href="faq.html">Questions (FAQ)</a><a href="prepaid.html">Prepaid Phone Lines</a></div>
       <div><p class="ft-h">Find Us Online</p>
@@ -1272,5 +1325,6 @@ document.querySelectorAll('a[data-sms]').forEach(function(a){if(window.peSms)a.h
 document.querySelectorAll('button[data-yt]').forEach(function(b){b.addEventListener('click',function(){var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+b.getAttribute('data-yt')+'?autoplay=1&mute=1';f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;f.title=b.getAttribute('aria-label');b.replaceWith(f)})});
 </script>
 <script id="v11pad">(function(){var hd=document.querySelector("header");if(!hd)return;var qb=document.getElementById("qbar");if(qb&&!hd.contains(qb))qb=null;var home=!!(qb&&document.getElementById("hbtns"));function fp(){var h=hd.offsetHeight;if(home)h-=qb.offsetHeight;document.body.style.paddingTop=h+"px";}fp();window.addEventListener("resize",fp);window.addEventListener("load",fp);if("ResizeObserver" in window)new ResizeObserver(fp).observe(hd);})();</script>
+<script src="site-search.js" defer></script>
 </body>
 </html>

@@ -59,20 +59,22 @@
       "@type": "OfferCatalog",
       "name": "Repair Services & Products",
       "itemListElement": [
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "iPhone Screen Repair", "description": "Cracked screen, lines, black screen, ghost touch — all iPhone models." } },
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Samsung Screen Repair", "description": "Screen repair for Samsung S Series, A Series, Note Series, Z Fold, Z Flip." } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "iPhone Screen Replacement", "description": "Cracked screen, lines, black screen, ghost touch — all iPhone models." } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Samsung Screen Replacement", "description": "Screen replacement for Samsung S Series, A Series, Note Series, Z Fold, Z Flip." } },
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Battery Replacement", "description": "iPhone, Samsung, Android, iPad, Apple Watch battery replacement." } },
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Back Glass Repair", "description": "Cracked back glass repair for iPhone and Android phones." } },
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Charging Port Repair", "description": "Charging port cleaning or full replacement for iPhone, Samsung, Android, iPad." } },
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Camera Lens Replacement", "description": "Cracked camera lens replacement for iPhone 6 through 14, front and rear." } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Back Glass Replacement", "description": "Cracked back glass replacement for iPhone and Android phones." } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Charging Port Repair & Replacement", "description": "We try to fix the charging port first, and only replace it if needed. iPhone, Samsung, Android, iPad." } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Camera Replacement", "description": "Front and back camera replacement. Cracked camera lens glass can also be replaced on its own." } },
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Virus & Bug Removal", "description": "Remove any virus or bug from your phone or computer. Fix slow phones and slow computers." } },
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Data Transfer", "description": "Transfer contacts, photos, videos, apps and more from any phone to any phone, laptop, MacBook or computer." } },
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Phone Reset / Factory Wipe", "description": "Full factory reset — all data deleted. For selling your phone or fixing a slow device." } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Phone Erase / Factory Reset", "description": "Full factory reset — all data deleted. For selling your phone or fixing a slow device." } },
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "MacBook & Laptop Repair", "description": "Screen, battery, keyboard and more for MacBooks and Windows laptops. Slow computer repair." } },
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "iPad & Tablet Repair", "description": "Screen, battery, charging port for all iPad models and Android tablets." } },
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Apple Watch Repair", "description": "Screen and battery replacement for all Apple Watch series." } },
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Game Console Repair", "description": "PlayStation 4, PS5, Xbox, Nintendo Switch (all models) — HDMI, disc drive, controller repair." } },
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Device Unlocking", "description": "Carrier unlock and password unlock for iPhone, Samsung, Android and more." } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Forgotten Passcode Removal", "description": "Screen passcode or PIN removal on almost any phone. This erases the phone." } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Google Account Removal (Android)", "description": "We can try to remove the Google account on an Android phone. Not every phone, not always successful." } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "SIM Unlock", "description": "We can try to unlock your phone to work with any carrier. Not every phone, not always successful." } },
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Data Recovery", "description": "Recover photos, contacts and files from damaged or unresponsive devices." } },
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Diagnostic Service", "description": "Phone got wet, black screen, won't turn on, or a problem nobody can find? We diagnose it in 2–3 hours and tell you if it's repairable or not, and give you a quote. You decide." } },
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Special Orders", "description": "Parts ordered for uncommon devices. Timing depends on the device and the part. Some repairs are done the same day, others take longer." } },
@@ -102,12 +104,12 @@
       {
         "@type": "Question",
         "name": "How long does a phone repair take?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Most repairs are done while you wait — screen replacements, battery swaps, and charging port repairs typically take 30–60 minutes. We'll give you an exact time estimate when you bring your device in." }
+        "acceptedAnswer": { "@type": "Answer", "text": "Most repairs are done while you wait — screen replacements, battery replacements, and charging port repairs typically take 30–60 minutes. We'll give you an exact time estimate when you bring your device in." }
       },
       {
         "@type": "Question",
         "name": "What is your warranty on repairs?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Every repair comes with a 90-day warranty on the part we replaced. If anything goes wrong with that part within 90 days, we fix it at no charge." }
+        "acceptedAnswer": { "@type": "Answer", "text": "Every repair comes with a 90-day warranty on the part we replaced. If that part stops working within 90 days, we replace it again at no charge. The warranty does not cover liquid damage, physical damage or any other part." }
       },
       {
         "@type": "Question",
@@ -1072,10 +1074,42 @@ img{image-rendering:auto}
 .card-icon.card-icon-pic img{display:block;height:100%;width:auto;max-width:100%;object-fit:contain}
 .card-pic-cap{font-size:.82rem;line-height:1.35;color:#555;margin:0 0 8px}
 
-/* round 17: iPhone Duo wide photo on iPhone Repair page (whole photo, no crop) */
-.rp-wide{margin:0 0 18px;background:#f5f5f7;border-radius:14px;overflow:visible;text-align:center}
-.rp-wide img{display:block;width:100%;height:auto;object-fit:contain;border-radius:14px}
-.rp-wide figcaption{font-size:.86rem;color:#555;padding:2px 10px 10px}
+
+.card-icon.card-icon-pic{gap:10px}
+
+/* round 18: accessories list with short details */
+.acc-item .acc-n{font-weight:700}
+.acc-item .acc-d{display:block;font-size:.8rem;font-weight:400;color:#555;margin-top:2px;line-height:1.3}
+
+/* round 19: charging port steps */
+.rp-steps{margin:0 0 18px;padding:0;list-style:none;counter-reset:st;display:grid;gap:8px}
+.rp-steps li{counter-increment:st;position:relative;padding:12px 14px 12px 50px;background:#fff;border:1px solid #ececec;border-left:3px solid #F26522;border-radius:12px;line-height:1.5;color:#333;font-size:.95rem}
+.rp-steps li::before{content:counter(st);position:absolute;left:12px;top:11px;width:26px;height:26px;border-radius:50%;background:#F26522;color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+
+/* round 23: repair vs replacement explanation box */
+.rr-box{max-width:720px;margin:0 auto 18px;padding:14px 16px;background:#fff7f1;border:1px solid #f6d2bb;border-left:4px solid #F26522;border-radius:12px;text-align:left;font-size:.92rem;line-height:1.6;color:#333}
+.rr-box p{margin:0}
+.rr-box .rr-t{font-weight:800;color:#1d1d1f;margin-bottom:4px;font-size:1rem}
+
+/* round 27: search what we fix */
+.srch{max-width:640px;margin:0 auto 22px;text-align:left}
+.srch-l{display:block;font-weight:800;font-size:1.05rem;color:#1d1d1f;margin:0 0 8px;text-align:center}
+.srch-row input{width:100%;box-sizing:border-box;font:inherit;font-size:1rem;padding:13px 16px;border:2px solid #F26522;border-radius:14px;background:#fff;color:#1d1d1f;outline:none;-webkit-appearance:none;appearance:none}
+.srch-row input:focus{box-shadow:0 0 0 3px rgba(242,101,34,.25)}
+.srch-out{display:grid;gap:6px;margin-top:8px}
+.srch-hit{display:grid;grid-template-columns:1fr auto;column-gap:10px;align-items:center;padding:10px 14px;background:#fff;border:1px solid #ececec;border-radius:12px;text-decoration:none;color:#1d1d1f}
+.srch-hit b{font-weight:800;font-size:.95rem}
+.srch-hit small{grid-column:1;color:#555;font-size:.82rem;line-height:1.35}
+.srch-hit span{grid-column:2;grid-row:1/3;color:#F26522;font-size:1.4rem;font-weight:800}
+.srch-hit:hover{border-color:#F26522;background:#fffaf6}
+.srch-more{margin:2px 0 0;font-size:.85rem;color:#555;text-align:center}
+.srch-more a{color:#c2410c;font-weight:700}
+.srch-none{padding:14px;background:#fff7f1;border:1px solid #f6d2bb;border-radius:12px;color:#333;font-size:.92rem;line-height:1.5}
+.srch-none p{margin:0 0 6px}
+.srch-cta{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.srch-cta a{flex:1 1 150px;text-align:center;padding:10px 12px;border-radius:12px;font-weight:800;text-decoration:none;border:1.5px solid #F26522;color:#c2410c;background:#fff}
+.srch-cta a:first-child{background:#F26522;color:#fff}
+.srch-cta a:first-child{flex-basis:100%;white-space:nowrap}
 </style>
 </head>
 <body>
@@ -1148,6 +1182,7 @@ img{image-rendering:auto}
 
 <section class="h-sec" id="finder">
   <div class="h-in">
+<form class="srch" role="search" onsubmit="return false"><label for="srch-home" class="srch-l">&#128269; Search our website</label><div class="srch-row"><input id="srch-home" type="search" placeholder="Try: cracked screen, Samsung, forgot passcode, hours" autocomplete="off" enterkeyhint="search"></div><div class="srch-out" aria-live="polite"></div></form>
     <h2>What&rsquo;s Wrong With Your Device?</h2>
     <p class="h-tap">Pick your device and the problem. We&rsquo;ll point you to the right help.</p>
     <div class="finder">
@@ -1155,7 +1190,7 @@ img{image-rendering:auto}
         <div><label for="f-dev">My device</label>
           <select id="f-dev"><option value="">Choose&hellip;</option><option value="iphone">iPhone</option><option value="samsung">Samsung phone</option><option value="pixel">Google Pixel</option><option value="android">Other Android phone</option><option value="ipad">iPad / tablet</option><option value="laptop">MacBook / laptop / PC</option><option value="watch">Apple Watch</option><option value="playstation">PlayStation</option><option value="switch">Nintendo Switch</option><option value="xbox">Xbox</option></select></div>
         <div><label for="f-prob">The problem</label>
-          <select id="f-prob"><option value="">Choose&hellip;</option><option value="screen">Broken or bad screen</option><option value="battery">Battery problem</option><option value="charge">Won&rsquo;t charge</option><option value="back">Cracked back glass</option><option value="camera">Cracked camera lens</option><option value="slow">Slow / virus / freezing</option><option value="dead">Won&rsquo;t turn on / got wet / not sure</option></select></div>
+          <select id="f-prob"><option value="">Choose&hellip;</option><option value="screen">Broken or bad screen</option><option value="battery">Battery problem</option><option value="charge">Won&rsquo;t charge</option><option value="back">Cracked back glass</option><option value="camera">Camera not working or cracked lens</option><option value="slow">Slow / virus / freezing</option><option value="dead">Won&rsquo;t turn on / got wet / not sure</option></select></div>
       </div>
       <div class="f-out" id="f-out" style="display:none" aria-live="polite"></div>
     </div>
@@ -1179,7 +1214,7 @@ img{image-rendering:auto}
       <div><p class="ft-h">Repairs by Device</p>
         <a href="iphone-repair.html">iPhone Repair</a><a href="samsung-repair.html">Samsung Repair</a><a href="pixel-repair.html">Google Pixel Repair</a><a href="ipad-repair.html">iPad &amp; Tablet Repair</a><a href="laptop-repair.html">MacBook &amp; Laptop Repair</a><a href="playstation-repair.html">PlayStation Repair</a><a href="nintendo-switch-repair.html">Nintendo Switch Repair</a><a href="brands.html">All Brands We Fix</a></div>
       <div><p class="ft-h">Repairs by Type</p>
-        <a href="screen-repair.html">Screen Replacement</a><a href="battery-replacement.html">Battery Replacement</a><a href="charging-port-repair.html">Charging Port Repair</a><a href="back-glass-repair.html">Back Glass Repair</a><a href="data-recovery.html">Data Recovery &amp; Transfer</a><a href="diagnostic.html">Diagnostic Service</a></div>
+        <a href="screen-repair.html">Screen Replacement</a><a href="battery-replacement.html">Battery Replacement</a><a href="charging-port-repair.html">Charging Port Repair &amp; Replacement</a><a href="back-glass-repair.html">Back Glass Replacement</a><a href="data-recovery.html">Data Recovery &amp; Transfer</a><a href="diagnostic.html">Not Sure What&rsquo;s Wrong?</a></div>
       <div><p class="ft-h">More Help</p>
         <a href="quote.html">Get a Free Quote</a><a href="faq.html">Questions (FAQ)</a><a href="prepaid.html">Prepaid Phone Lines</a></div>
       <div><p class="ft-h">Find Us Online</p>
@@ -1248,16 +1283,16 @@ document.addEventListener('click',function(e){
   var dev=document.getElementById('f-dev'),pr=document.getElementById('f-prob'),out=document.getElementById('f-out');
   if(!dev)return;
   var P={
-    screen:{t:'Screen Repair',u:'screen-repair.html',d:['iphone','samsung','pixel','android','ipad'],
-      m:'Cracked screen, lines, black or green screen, glitching or ghost touch. Most screen repairs are done while you wait, with a 90-day warranty on the part we replace.'},
+    screen:{t:'Screen Replacement',u:'screen-repair.html',d:['iphone','samsung','pixel','android','ipad'],
+      m:'Cracked screen, lines, black or green screen, glitching or ghost touch. Most screen replacements are done while you wait, with a 90-day warranty on the part we replace.'},
     battery:{t:'Battery Replacement',u:'battery-replacement.html',d:['iphone','samsung','pixel','android','ipad','watch'],
-      m:'Battery drains fast, phone shuts off, or battery is swollen. Battery swaps usually take 30&ndash;60 minutes.'},
-    charge:{t:'Charging Port Repair',u:'charging-port-repair.html',d:['iphone','samsung','pixel','android','ipad'],
-      m:'Not charging or loose cable? We clean or replace the charging port. 90-day warranty on the part we replace.'},
-    back:{t:'Back Glass Repair',u:'back-glass-repair.html',d:['iphone','samsung','pixel','android'],
+      m:'Battery drains fast, phone shuts off, or battery is swollen. Battery replacements usually take 30&ndash;60 minutes.'},
+    charge:{t:'Charging Port Repair & Replacement',u:'charging-port-repair.html',d:['iphone','samsung','pixel','android','ipad'],
+      m:'Not charging or loose cable? We try to fix your charging port first, and only replace it if we have to. 90-day warranty on the part we replace.'},
+    back:{t:'Back Glass Replacement',u:'back-glass-repair.html',d:['iphone','samsung','pixel','android'],
       m:'Cracked back glass on iPhone and other phones.'},
-    camera:{t:'Camera Lens Replacement',u:'services.html',d:['iphone'],
-      m:'Cracked or shattered camera lens glass, or blurry photos from a damaged lens. Front &amp; rear camera lens available. Done while you wait, 90-day warranty.'},
+    camera:{t:'Camera Replacement',u:'services.html',d:['iphone'],
+      m:'Camera not working, blurry photos or cracked lens glass? We put in a new front or back camera. Cracked lens glass can also be replaced on its own. Done while you wait, 90-day warranty.'},
     slow:{t:'Virus, Bug &amp; Slow Device Fix',u:'services.html',d:['iphone','samsung','pixel','android','ipad','laptop'],
       m:'Slow, freezing, pop-ups or a virus on your phone or computer.'},
     dead:{t:'Diagnostic Service',u:'diagnostic.html',d:'all',
@@ -1320,6 +1355,7 @@ document.querySelectorAll('a[data-sms]').forEach(function(a){if(window.peSms)a.h
 document.querySelectorAll('button[data-yt]').forEach(function(b){b.addEventListener('click',function(){var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+b.getAttribute('data-yt')+'?autoplay=1&mute=1';f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;f.title=b.getAttribute('aria-label');b.replaceWith(f)})});
 </script>
 <script id="v11pad">(function(){var hd=document.querySelector("header");if(!hd)return;var qb=document.getElementById("qbar");if(qb&&!hd.contains(qb))qb=null;var home=!!(qb&&document.getElementById("hbtns"));function fp(){var h=hd.offsetHeight;if(home)h-=qb.offsetHeight;document.body.style.paddingTop=h+"px";}fp();window.addEventListener("resize",fp);window.addEventListener("load",fp);if("ResizeObserver" in window)new ResizeObserver(fp).observe(hd);})();</script>
+<script src="site-search.js" defer></script>
 </body>
 </html>
 
