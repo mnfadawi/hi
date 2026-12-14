@@ -59,16 +59,26 @@
     if(!w.length) return null;
     /* a word nobody knows means we don't have a page for it */
     var hard=w.filter(function(x){return SOFT.indexOf(' '+x+' ')<0;});
-    if(!hard.length) return {known:true,r:IDX.filter(function(it){return /^(services|quote|brands|contact)\.html$/.test(it.e[2]);}).map(function(it){return {e:it.e};})};
+    if(!hard.length) return {known:true,r:IDX.filter(function(it){return /^(All Repair Services|All Brands We Fix|Get a Free Quote|Hours & Location)$/.test(it.e[0]);}).map(function(it){return {e:it.e};})};
     var known=hard.every(function(x){return IDX.some(function(it){return hit(it,x);});});
     var r=[];
-    IDX.forEach(function(it){var sc=0,n=0;
+    IDX.forEach(function(it){var sc=0,n=0,mw=[];
       w.forEach(function(x){var m=false;if(it.t.indexOf(' '+x)>-1){sc+=3;m=true;}
         if(it.h.indexOf(' '+x)>-1){sc+=2;m=true;}else if(x.length>3&&it.h.indexOf(x)>-1){sc+=1;m=true;}
-        if(m&&SOFT.indexOf(' '+x+' ')<0)n++;if(it.h.indexOf(' '+x+' ')>-1)sc+=1;if(it.e[4]&&(' '+it.e[4]+' ').indexOf(' '+x+' ')>-1)sc+=4;});
-      if(n>0)r.push({e:it.e,n:n,s:sc});});
+        if(m&&SOFT.indexOf(' '+x+' ')<0){n++;mw.push(x);}if(it.h.indexOf(' '+x+' ')>-1)sc+=1;if(it.e[4]&&(' '+it.e[4]+' ').indexOf(' '+x+' ')>-1)sc+=4;});
+      if(n>0)r.push({e:it.e,n:n,s:sc,mw:mw});});
     r.sort(function(a,b){return b.n-a.n||b.s-a.s;});
-    return {known:known&&r.length>0,r:r.slice(0,6)};
+    if(!known||!r.length) return {known:false,r:r.slice(0,3)};
+    /* if some results match every word, show those (names that match first) */
+    var inT=function(x,y){return (' '+norm(x.e[0])+' '+(x.e[4]||'')+' ').indexOf(' '+y)>-1;};
+    var full=r.filter(function(x){return x.n===hard.length;});
+    if(full.length){full.sort(function(a,b){var ta=hard.every(function(y){return inT(a,y);}),tb=hard.every(function(y){return inT(b,y);});return (tb-ta)||b.s-a.s;});return {known:true,r:full.slice(0,4)};}
+    /* otherwise the best result for each word */
+    var top=[];
+    hard.forEach(function(y){var c=r.filter(function(x){return x.mw.indexOf(y)>-1;});
+      var b=c.filter(function(x){return inT(x,y);})[0]||c[0];if(b&&top.indexOf(b)<0)top.push(b);});
+    top.sort(function(a,b){return b.n-a.n||b.s-a.s;});
+    return {known:true,r:top.slice(0,4)};
   }
   function esc(s){var d=document.createElement('div');d.textContent=s;return d.innerHTML;}
   var CTA='<div class="srch-cta"><a href="tel:3233486756">&#128222; Call (323) 348-6756</a><a href="sms:+13233486756">&#128172; Text Us</a><a href="contact.html">&#128205; Visit the Store</a></div>';
@@ -78,7 +88,7 @@
       if(f===null){out.innerHTML='';return;}
       var hits=function(L){return L.map(function(x){return '<a class="srch-hit" href="'+x.e[2]+'"><b>'+esc(x.e[0])+'</b><small>'+esc(x.e[1])+'</small><span>&rsaquo;</span></a>';}).join('');};
       if(!f.known){out.innerHTML='<div class="srch-none"><p><b>Sorry, we couldn’t find “'+esc(q)+'” on our website.</b></p><p>That doesn’t mean we can’t help. We can most likely do this repair or find what you’re looking for. Call or text us, or come to the store and ask us.</p>'+CTA+'</div>'+(f.r.length?'<p class="srch-more">These might also help:</p>'+hits(f.r.slice(0,3)):'');return;}
-      out.innerHTML=hits(f.r)+'<p class="srch-more">Don’t see what you need? We most likely can still help. <a href="tel:3233486756">Call</a>, <a href="sms:+13233486756">text us</a> or <a href="contact.html">come to the store</a> and ask us.</p>';
+      out.innerHTML=hits(f.r)+'<p class="srch-more">Don’t see it? We can most likely still help. <a href="tel:3233486756">Call</a>, <a href="sms:+13233486756">text</a> or <a href="contact.html">visit the store</a> and ask us.</p>';
     }
     inp.addEventListener('input',function(){clearTimeout(t);t=setTimeout(run,150);});
     box.addEventListener('submit',function(ev){ev.preventDefault();run();});
