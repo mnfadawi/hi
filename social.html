@@ -877,6 +877,35 @@ img{image-rendering:auto}
 .srch-cta a{flex:1 1 150px;text-align:center;padding:10px 12px;border-radius:12px;font-weight:800;text-decoration:none;border:1.5px solid #F26522;color:#c2410c;background:#fff}
 .srch-cta a:first-child{background:#F26522;color:#fff}
 .srch-cta a:first-child{flex-basis:100%;white-space:nowrap}
+
+/* round 29: models list (brands page), search in the menu, landing highlight */
+.mdl-sec{max-width:860px;margin:6px auto 22px;text-align:left}
+.mdl-sec h2{text-align:center;margin:0 0 6px}
+.mdl-sec h3{font-size:1.05rem;margin:16px 0 8px}
+.mdl-sub{text-align:center;color:#444;margin:0 auto 6px;max-width:640px}
+.mdl-tip{color:#666;font-size:.9rem;margin:-2px 0 8px}
+.mdl-rep{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:6px}
+.mdl-rep li a,.mdl-rep li span{display:block;background:#fff;border:1px solid #eaeaea;border-radius:10px;padding:9px 12px;font-size:.9rem;color:#1d1d1f;text-decoration:none;font-weight:600;height:100%;box-sizing:border-box}
+.mdl-rep li a{color:#C24E12}
+.mdl{background:#fff;border:1px solid #eaeaea;border-radius:12px;margin-bottom:8px}
+.mdl summary{cursor:pointer;padding:13px 14px;font-weight:800;font-size:.95rem;color:#1d1d1f;list-style:none;position:relative;padding-right:36px}
+.mdl summary::-webkit-details-marker{display:none}
+.mdl summary::after{content:"+";position:absolute;right:14px;top:10px;font-size:1.2rem;color:#F26522}
+.mdl[open] summary::after{content:"\2212"}
+.mdl-l{margin:0;padding:0 14px 10px;color:#333;font-size:.9rem;line-height:1.9}
+.mdl-l span{white-space:nowrap}
+.mdl-go{display:inline-block;margin:0 14px 13px;color:#C24E12;font-weight:700;font-size:.9rem}
+#navLinks li.nav-srch{grid-column:1/-1;list-style:none}
+#navLinks .srch-nav{margin:4px 0 6px;max-width:none}
+#navLinks .srch-nav .srch-l{font-size:.9rem}
+#navLinks .srch-nav .srch-out{max-height:55vh;overflow:auto}
+#navLinks .srch-nav a.srch-hit{display:grid;padding:10px 14px;margin:0;font-weight:400;border-radius:12px;background:#fff;color:#1d1d1f;border:1px solid #ececec}
+#navLinks .srch-nav a.srch-hit:hover{border-color:#F26522;background:#fffaf6}
+#navLinks .srch-nav .srch-more a{display:inline;padding:0!important;margin:0!important;background:none;border:0;color:#c2410c;font-weight:700;font-size:inherit}
+#navLinks .srch-nav .srch-cta a{display:block;padding:10px 12px;margin:0;border-radius:12px;font-weight:800;font-size:inherit}
+#navLinks .srch-nav .srch-cta a:first-child{background:#F26522;color:#fff}
+#navLinks .srch-nav .srch-cta a:not(:first-child){background:#fff;color:#c2410c;border:1.5px solid #F26522}
+.srch-flash{outline:3px solid #F26522;outline-offset:4px;border-radius:8px;transition:outline-color .6s}
 </style>
 </head>
 <body>
@@ -900,6 +929,7 @@ img{image-rendering:auto}
   <div class="qbar" id="qbar"><a href="tel:3233486756">&#128222; Call</a><a href="sms:+13233486756">&#128172; Text</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Phone+ElectriK+3025+Artesia+Blvd+Torrance+CA+90504" target="_blank" rel="noopener">&#128205; Directions</a><a href="quote.html" class="q-quote">&#9993;&#65039; <span class="ql">Free </span>Quote</a></div>
   <nav class="header-nav">
     <ul id="navLinks">
+      <li class="nav-srch"><form class="srch srch-nav" role="search" onsubmit="return false"><label for="srch-nav" class="srch-l">&#128269; Search our website</label><div class="srch-row"><input id="srch-nav" type="search" placeholder="Try: cracked screen, Samsung, hours" autocomplete="off" enterkeyhint="search"></div><div class="srch-out" aria-live="polite"></div></form></li>
       <li><a href="index.html">🏠 Home</a></li>
       <li><a href="services.html">🔧 Repair Services</a></li>
       <li><a href="accessories.html">🛍️ Accessories &amp; Phones</a></li>
@@ -1199,5 +1229,6 @@ document.querySelectorAll('a[data-sms]').forEach(function(a){if(window.peSms)a.h
 document.querySelectorAll('button[data-yt]').forEach(function(b){b.addEventListener('click',function(){var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+b.getAttribute('data-yt')+'?autoplay=1&mute=1';f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;f.title=b.getAttribute('aria-label');b.replaceWith(f)})});
 </script>
 <script id="v11pad">(function(){var hd=document.querySelector("header");if(!hd)return;var qb=document.getElementById("qbar");if(qb&&!hd.contains(qb))qb=null;var home=!!(qb&&document.getElementById("hbtns"));function fp(){var h=hd.offsetHeight;if(home)h-=qb.offsetHeight;document.body.style.paddingTop=h+"px";}fp();window.addEventListener("resize",fp);window.addEventListener("load",fp);if("ResizeObserver" in window)new ResizeObserver(fp).observe(hd);})();</script>
+<script src="site-search.js" defer></script>
 </body>
 </html>
