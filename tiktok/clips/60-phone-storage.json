@@ -1,0 +1,269 @@
+{
+ "id": "60-phone-storage",
+ "source": "raw/60-storage-clean.mov",
+ "layout": "top",
+ "smooth_cuts": true,
+ "punch_in": 1.0,
+ "crossfade": 0.2,
+ "denoise": 6,
+ "music": 0.08,
+ "speed": 1.08,
+ "end_seconds": 2.0,
+ "hook": "PHONE OUT OF *STORAGE?* | DO THESE *3 THINGS*",
+ "hook_seconds": "all",
+ "follow": [
+  [
+   15.09,
+   18.59
+  ],
+  [
+   47.99,
+   50.52
+  ]
+ ],
+ "follow_sub": "for more phone tips",
+ "_note": "Owner's counter-camera recording MOVI0009.avi (768x1080 MJPEG, 16 kHz mic). raw/60-storage.mov = mirrored image flipped back + the camera's burned-in date stamp removed (OpenCV inpaint of only the white digits, so the lips stay natural). raw/60-storage-clean.mov = audio high-passed at 100 Hz (room rumble) + RNNoise, with 10% of the original mixed back so pauses don't sound gated (speech 42 dB above background). Cuts: stumbles, repeats, long pauses and the repeated thank-yous removed; captions word-for-word (fillers left out). Word times from Parakeet TDT (sherpa-onnx).",
+ "segments": [
+  [
+   0.72,
+   2.5
+  ],
+  [
+   5.2,
+   8.25
+  ],
+  [
+   10.16,
+   19.01
+  ],
+  [
+   25.52,
+   27.73
+  ],
+  [
+   34.4,
+   40.18
+  ],
+  [
+   41.6,
+   45.24
+  ],
+  [
+   46.48,
+   49.38
+  ],
+  [
+   58.96,
+   68.75
+  ],
+  [
+   73.44,
+   83.87
+  ],
+  [
+   84.56,
+   86.12
+  ],
+  [
+   92.0,
+   94.53
+  ]
+ ],
+ "captions": [
+  [
+   0.72,
+   1.92,
+   "Is your phone running out"
+  ],
+  [
+   1.92,
+   2.5,
+   "of *storage?*"
+  ],
+  [
+   5.2,
+   6.48,
+   "Make sure you do these"
+  ],
+  [
+   6.48,
+   7.68,
+   "things to make it go"
+  ],
+  [
+   7.68,
+   8.25,
+   "*faster.*"
+  ],
+  [
+   10.16,
+   11.28,
+   "Make sure you always have"
+  ],
+  [
+   11.28,
+   14.64,
+   "*20%* of gigabytes free so"
+  ],
+  [
+   14.64,
+   15.84,
+   "your phone can breathe and"
+  ],
+  [
+   15.84,
+   17.04,
+   "so your phone doesn't *crash*"
+  ],
+  [
+   17.04,
+   18.0,
+   "on you."
+  ],
+  [
+   18.0,
+   19.01,
+   "*First,* delete any"
+  ],
+  [
+   25.52,
+   26.96,
+   "apps you don't use or"
+  ],
+  [
+   26.96,
+   27.73,
+   "you don't need."
+  ],
+  [
+   34.4,
+   36.08,
+   "*Second,* go to your photos"
+  ],
+  [
+   36.08,
+   37.52,
+   "and delete any photos that"
+  ],
+  [
+   37.52,
+   39.36,
+   "are *duplicate* or photos that"
+  ],
+  [
+   39.36,
+   40.18,
+   "you don't need,"
+  ],
+  [
+   41.6,
+   43.2,
+   "or *videos* that are long,"
+  ],
+  [
+   43.2,
+   44.32,
+   "because they take up a"
+  ],
+  [
+   44.32,
+   45.24,
+   "lot of space."
+  ],
+  [
+   46.48,
+   47.12,
+   "And *third,*"
+  ],
+  [
+   47.12,
+   48.56,
+   "check any messages,"
+  ],
+  [
+   48.56,
+   49.38,
+   "text messages,"
+  ],
+  [
+   58.96,
+   60.96,
+   "in an app like *WhatsApp,*"
+  ],
+  [
+   60.96,
+   63.44,
+   "delete the messages,"
+  ],
+  [
+   63.44,
+   64.88,
+   "or the long messages,"
+  ],
+  [
+   64.88,
+   66.0,
+   "or the videos in those"
+  ],
+  [
+   66.0,
+   67.6,
+   "message apps or those chats"
+  ],
+  [
+   67.6,
+   68.75,
+   "that you're not using."
+  ],
+  [
+   73.44,
+   74.8,
+   "And if you ever need"
+  ],
+  [
+   74.8,
+   76.24,
+   "help with this,"
+  ],
+  [
+   76.24,
+   77.68,
+   "or if your phone ever"
+  ],
+  [
+   77.68,
+   79.36,
+   "is broken or acting up,"
+  ],
+  [
+   79.36,
+   80.8,
+   "come see us at"
+  ],
+  [
+   80.8,
+   82.35,
+   "*Phone ElectriK* in *Torrance*"
+  ],
+  [
+   82.35,
+   83.87,
+   "on Artesia and Crenshaw."
+  ],
+  [
+   84.56,
+   86.12,
+   "*Walk-ins* are welcome."
+  ],
+  [
+   92.0,
+   93.44,
+   "*Follow us* for more repair"
+  ],
+  [
+   93.44,
+   94.53,
+   "videos and more tips."
+  ]
+ ]
+}

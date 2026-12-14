@@ -170,6 +170,10 @@ Modeled on what works on @om.aarr1 (14–39K-view hits), made better with real r
 - Use `"layout": "face"` in the clip JSON (talking_clip.py): captions smaller and low (box ends at y=1540, under the chin,
   above the apps' bottom text); the FOLLOW + SUBSCRIBE pill shows at the very top in place of the store tag.
 - Nothing may overlap: no pill on captions, no text over the mouth or eyes.
+- When the face sits low in the frame (the counter camera, e.g. MOVI files), use `"layout": "top"` instead: captions go
+  just under the headline, over the hair and wall. A `|` in the hook forces a line break.
+- Counter camera (MOVI*.avi): the picture is mirrored (flip it back) and has a burned-in date stamp over the mouth;
+  remove only the digits (OpenCV inpaint), never blur the area. Its mic is quiet with room rumble: high-pass 100 Hz + RNNoise.
 - Voice: gently compressed and levelled to about -12 LUFS so it sounds full and loud; music far under it and ducked.
 - Filming: the owner records with the free **Edits** app (by Instagram) teleprompter, text dragged right under the camera,
   for TikTok, Instagram and YouTube. Save the raw recording (no edits in the app) and upload to Drive.

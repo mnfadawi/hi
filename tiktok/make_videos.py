@@ -49,6 +49,11 @@ def wrap(words, fnt, max_w):
     lines, line = [], []
     space = fnt.getlength(" ")
     for w in words:
+        if w[0] == "|":  # forced line break, e.g. "PHONE STORAGE FULL? | DO THESE 3 THINGS"
+            if line:
+                lines.append(line)
+            line = []
+            continue
         trial = line + [w]
         width = sum(fnt.getlength(x[0]) for x in trial) + space * (len(trial) - 1)
         if line and width > max_w:

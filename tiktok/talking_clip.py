@@ -18,19 +18,21 @@ import make_videos as mv
 W, H, FPS = mv.W, mv.H, mv.FPS
 
 
-def caption_layer(text, label=None, low=False):
+def caption_layer(text, label=None, low=False, top_y=None):
     """A dark rounded box with big white text, orange for *starred* words, sitting at chest height.
     low=True (talking videos, from Dec 2026): a bit smaller and anchored low, ending at y=1540 (above the apps'
     bottom text), so it sits under the chin and never covers the face."""
     layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     words = mv.parse(text)
-    if low:
+    if top_y is not None:  # layout "top": the face sits low in the frame, so captions go just under the headline
+        fnt, lines, size = mv.fit(words, "ExtraBold", 62, W - 150, 230)
+    elif low:
         fnt, lines, size = mv.fit(words, "ExtraBold", 66, W - 150, 260)
     else:
         fnt, lines, size = mv.fit(words, "ExtraBold", 84, W - 220, 360)
     line_h = size * 1.15
     box_h = len(lines) * line_h + 60
-    top = 1540 - box_h if low else 1180
+    top = top_y if top_y is not None else (1540 - box_h if low else 1180)
     d = ImageDraw.Draw(layer)
     widths = [sum(fnt.getlength(w) for w, _ in ln) + fnt.getlength(" ") * (len(ln) - 1) for ln in lines]
     bw = max(widths) + 80
@@ -98,8 +100,13 @@ def main(cfg_path):
     os.makedirs(mv.OUT, exist_ok=True)
     out = os.path.join(mv.OUT, cfg["id"] + ".mp4")
     tag = top_tag()
-    face = cfg.get("layout") == "face"   # keep the face clear: captions low, follow pill at the very top
-    caps = [(c[0], c[1], caption_layer(c[2], c[3] if len(c) > 3 else None, low=face)) for c in cfg["captions"]]
+    # keep the face clear. "face": captions low (face high in frame). "top": captions just under the headline
+    # (face low in frame, e.g. the counter camera). Both put the follow pill at the very top.
+    face = cfg.get("layout") in ("face", "top")
+    top_y = None
+    if cfg.get("layout") == "top" and cfg.get("hook"):
+        top_y = hook_layer(cfg["hook"]).getbbox()[3] + 24
+    caps = [(c[0], c[1], caption_layer(c[2], c[3] if len(c) > 3 else None, low=face, top_y=top_y)) for c in cfg["captions"]]
 
     # 1) the talking part(s): each kept piece of the recording, with overlays and cleaned-up audio.
     #    "segments" lists the [start, end] pieces to keep (repeats and stumbles left out); captions use
@@ -152,7 +159,9 @@ def main(cfg_path):
                 break
             t = start + n / FPS  # time in the original recording
             img = Image.frombuffer("RGB", (W, H), buf).convert("RGBA")
-            showing_follow = follow is not None and any(a <= out_n / FPS < b for a, b in follow_at)
+            # time in the finished video: each crossfade so far overlaps the pieces by "crossfade" seconds
+            out_t = out_n / FPS - k * (cfg.get("crossfade") or 0)
+            showing_follow = follow is not None and any(a <= out_t < b for a, b in follow_at)
             if not (face and showing_follow):
                 img.alpha_composite(tag)
             if hook is not None and out_n / FPS < hook_secs:
@@ -162,7 +171,7 @@ def main(cfg_path):
                 if a <= t < b:
                     img.alpha_composite(layer)
                     cap_bottom = max(cap_bottom, layer.getbbox()[3] if layer.getbbox() else 0)
-            if follow is not None and any(a <= out_n / FPS < b for a, b in follow_at):
+            if showing_follow:
                 img.alpha_composite(top_follow if face else follow_at_top(cap_bottom + 24))
             out_n += 1
             writer.stdin.write(img.convert("RGB").tobytes())
