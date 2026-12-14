@@ -1,0 +1,92 @@
+{
+ "id": "62-iphone14plus-battery-instagram",
+ "headline": "*SWOLLEN BATTERY* CRACKED THIS IPHONE",
+ "music": 0.1,
+ "end_seconds": 2.0,
+ "_note": "Instagram Reel, longer version (~50 s).",
+ "parts": [
+  {
+   "from": 4,
+   "to": 9,
+   "x": 290,
+   "text": "iPhone 14 Plus, *opened*"
+  },
+  {
+   "from": 9.175,
+   "to": 39.175,
+   "speed": 6,
+   "x": 460,
+   "label": "STEP 1",
+   "text": "The *new back* housing"
+  },
+  {
+   "from": 129.175,
+   "to": 169.175,
+   "speed": 8,
+   "x": 400,
+   "label": "STEP 2",
+   "text": "Take the old body apart"
+  },
+  {
+   "from": 174.175,
+   "to": 181.175,
+   "speed": 1.5,
+   "x": 840,
+   "label": "STEP 2",
+   "text": "Old body vs *new back*"
+  },
+  {
+   "from": 189.175,
+   "to": 231.175,
+   "speed": 6,
+   "x": 300,
+   "label": "STEP 3",
+   "text": "Move every part over",
+   "follow": true
+  },
+  {
+   "from": 242.675,
+   "to": 246.175,
+   "x": 610,
+   "text": "Quick test: *it turns on*"
+  },
+  {
+   "from": 409.175,
+   "to": 529.175,
+   "speed": 15,
+   "x": 200,
+   "label": "STEP 4",
+   "text": "*New battery* in"
+  },
+  {
+   "from": 649.175,
+   "to": 714.175,
+   "speed": 8,
+   "x": 460,
+   "label": "STEP 5",
+   "text": "Close it up"
+  },
+  {
+   "from": 975.33,
+   "to": 982.33,
+   "x": 460,
+   "text": "Pressed & sealed. *Good as new.*",
+   "follow": true
+  }
+ ],
+ "sources": [
+  [
+   "raw/61/IMG_2852.MOV",
+   -80
+  ],
+  [
+   "raw/61/IMG_2853.MOV",
+   9.175
+  ],
+  [
+   "raw/61/IMG_2854.MOV",
+   968.33
+  ]
+ ],
+ "hdr": true
+}

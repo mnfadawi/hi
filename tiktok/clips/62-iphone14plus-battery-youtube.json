@@ -1,0 +1,169 @@
+{
+ "_note": "Full horizontal YouTube video, iPhone 14 Plus swollen battery + back housing. ASMR style, no voice. Avoids the lock-screen photos (C+228-232, D+2-6).",
+ "sources": [
+  [
+   "raw/61/IMG_2852.MOV",
+   -80
+  ],
+  [
+   "raw/61/IMG_2853.MOV",
+   9.175
+  ],
+  [
+   "raw/61/IMG_2854.MOV",
+   968.33
+  ]
+ ],
+ "hdr": true,
+ "videos": [
+  {
+   "id": "62-iphone14plus-battery-youtube",
+   "kind": "long",
+   "music": 0.1,
+   "crf": 18,
+   "end_card": false,
+   "parts": [
+    {
+     "from": 4,
+     "to": 9,
+     "speed": 1,
+     "label": "BEFORE",
+     "text": "A *swollen battery* cracked the back",
+     "ambient": 1.0
+    },
+    {
+     "from": 975.33,
+     "to": 981.33,
+     "speed": 1,
+     "label": "AFTER",
+     "text": "*Good as new*",
+     "ambient": 1.0
+    },
+    {
+     "clip": "assets/outro/ScreenRecording_08-28-2026 16-16-21_1.mov",
+     "from": 0,
+     "to": 5,
+     "audio": true,
+     "fade": 0.8,
+     "crop": "2098:1180",
+     "note": "owner's neon logo intro, first 5s with its music"
+    },
+    {
+     "card": true,
+     "seconds": 2.8,
+     "lines": [
+      [
+       "iPhone 14 Plus *Swollen Battery & Back Repair*",
+       "Black",
+       96,
+       "white"
+      ],
+      [
+       "Phone ElectriK · Torrance, CA",
+       "SemiBold",
+       48,
+       "muted"
+      ]
+     ]
+    },
+    {
+     "from": 9.175,
+     "to": 39.175,
+     "speed": 3,
+     "label": "STEP 1",
+     "text": "Take the *old body* apart",
+     "ambient": 0.45
+    },
+    {
+     "from": 129.175,
+     "to": 169.175,
+     "speed": 4,
+     "label": "STEP 1",
+     "text": "Take the *old body* apart",
+     "ambient": 0.45
+    },
+    {
+     "from": 174.175,
+     "to": 181.175,
+     "speed": 1.5,
+     "label": "STEP 2",
+     "text": "Old body vs the *new back*",
+     "ambient": 1.0
+    },
+    {
+     "from": 189.175,
+     "to": 231.175,
+     "speed": 4,
+     "label": "STEP 3",
+     "text": "Move every part over",
+     "ambient": 0.45
+    },
+    {
+     "from": 242.675,
+     "to": 246.175,
+     "speed": 1,
+     "label": "QUICK TEST",
+     "text": "It *turns on*",
+     "ambient": 1.0
+    },
+    {
+     "from": 409.175,
+     "to": 529.175,
+     "speed": 8,
+     "label": "STEP 4",
+     "text": "*New battery* in",
+     "ambient": 0.45
+    },
+    {
+     "from": 529.175,
+     "to": 649.175,
+     "speed": 10,
+     "label": "STEP 5",
+     "text": "Connect the screen & *close it up*",
+     "ambient": 0.45
+    },
+    {
+     "from": 649.175,
+     "to": 714.175,
+     "speed": 5,
+     "label": "STEP 5",
+     "text": "Connect the screen & *close it up*",
+     "ambient": 0.45
+    },
+    {
+     "from": 975.33,
+     "to": 982.33,
+     "speed": 1,
+     "label": "DONE",
+     "text": "Pressed & sealed. *Good as new*",
+     "ambient": 1.0
+    },
+    {
+     "card": true,
+     "seconds": 3.2,
+     "logo": false,
+     "lines": [
+      [
+       "*Subscribe* for more real repairs",
+       "Black",
+       96,
+       "white"
+      ],
+      [
+       "New repairs from our shop in Torrance, CA",
+       "SemiBold",
+       48,
+       "muted"
+      ]
+     ]
+    },
+    {
+     "clip": "assets/outro/youtube-outro-fixed.mp4",
+     "from": 0,
+     "to": 8,
+     "note": "animated outro with @PhoneElectrik handle"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "id": "62-iphone14plus-battery-tiktok",
+ "headline": "*SWOLLEN BATTERY* CRACKED THIS IPHONE",
+ "music": 0.1,
+ "end_seconds": 2.0,
+ "_note": "TikTok + YouTube Shorts. iPhone 14 Plus: swollen battery pushed out and cracked the back; we replaced the back (housing) and the battery. IMG_2852 (80 s on) + IMG_2853 + IMG_2854. Lock-screen photo parts left out.",
+ "parts": [
+  {
+   "from": 4,
+   "to": 8.5,
+   "x": 290,
+   "text": "iPhone 14 Plus, *opened*"
+  },
+  {
+   "from": 174.175,
+   "to": 181.175,
+   "speed": 2,
+   "x": 840,
+   "label": "STEP 1",
+   "text": "Old body vs *new back*"
+  },
+  {
+   "from": 189.175,
+   "to": 224.175,
+   "speed": 10,
+   "x": 300,
+   "label": "STEP 2",
+   "text": "Move the parts over"
+  },
+  {
+   "from": 242.675,
+   "to": 245.675,
+   "x": 610,
+   "text": "Quick test: *it turns on*"
+  },
+  {
+   "from": 504.175,
+   "to": 524.175,
+   "speed": 5,
+   "x": 200,
+   "label": "STEP 3",
+   "text": "*New battery* in",
+   "follow": true
+  },
+  {
+   "from": 649.175,
+   "to": 709.175,
+   "speed": 15,
+   "x": 460,
+   "label": "STEP 4",
+   "text": "Close it up"
+  },
+  {
+   "from": 975.33,
+   "to": 980.33,
+   "x": 460,
+   "text": "Pressed & sealed. *Good as new.*"
+  }
+ ],
+ "sources": [
+  [
+   "raw/61/IMG_2852.MOV",
+   -80
+  ],
+  [
+   "raw/61/IMG_2853.MOV",
+   9.175
+  ],
+  [
+   "raw/61/IMG_2854.MOV",
+   968.33
+  ]
+ ],
+ "hdr": true
+}

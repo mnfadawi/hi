@@ -1,0 +1,96 @@
+{
+ "id": "61-iphone14-back-instagram",
+ "headline": "CAN WE SAVE THIS *SHATTERED* IPHONE?",
+ "music": 0.1,
+ "end_seconds": 2.0,
+ "_note": "Instagram Reel, longer version (~50 s). Same source and look as the TikTok cut.",
+ "parts": [
+  {
+   "from": 0.8,
+   "to": 3.6,
+   "x": 610,
+   "text": "Back glass *shattered*"
+  },
+  {
+   "from": 8,
+   "to": 44,
+   "speed": 6,
+   "x": 700,
+   "label": "STEP 1",
+   "text": "Remove the screws & open the phone"
+  },
+  {
+   "from": 110,
+   "to": 150,
+   "speed": 8,
+   "x": 700,
+   "label": "STEP 1",
+   "text": "Open the phone"
+  },
+  {
+   "from": 170,
+   "to": 200,
+   "speed": 4,
+   "x": 530,
+   "label": "STEP 2",
+   "text": "Out of the *broken housing*"
+  },
+  {
+   "from": 236,
+   "to": 244,
+   "speed": 2,
+   "x": 200,
+   "label": "STEP 2",
+   "text": "Out of the *broken housing*"
+  },
+  {
+   "from": 365,
+   "to": 470,
+   "speed": 12,
+   "x": 560,
+   "label": "STEP 3",
+   "text": "Every part into the *new housing*",
+   "follow": true
+  },
+  {
+   "from": 470,
+   "to": 530,
+   "speed": 10,
+   "x": 560,
+   "label": "STEP 3",
+   "text": "Every part into the *new housing*"
+  },
+  {
+   "from": 547.03,
+   "to": 569.03,
+   "speed": 5,
+   "x": 790,
+   "label": "STEP 4",
+   "text": "Close it up & test"
+  },
+  {
+   "from": 588.03,
+   "to": 597.03,
+   "x": 730,
+   "text": "It turns on. *Good as new.*"
+  },
+  {
+   "from": 613.03,
+   "to": 617.03,
+   "x": 730,
+   "text": "Touch test: *works*",
+   "follow": true
+  }
+ ],
+ "sources": [
+  [
+   "raw/61/IMG_2851.MOV",
+   0
+  ],
+  [
+   "raw/61/IMG_2852.MOV",
+   547.03
+  ]
+ ],
+ "hdr": true
+}

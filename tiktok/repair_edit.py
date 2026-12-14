@@ -151,17 +151,18 @@ def piece(src, seg, W, H, wide, tmp, idx, tag):
     else:
         geo = None  # framed layout, built below
     amb = seg.get("ambient", 0.15)
+    tm = seg.get("_tm", "")  # HDR tone-map (iPhone HLG footage), see bench_short.TONEMAP
     out = os.path.join(tmp, f"p{idx:02d}.mp4")
     ff("-ss", str(a), "-to", str(b), "-i", src, "-i", ovl, "-i", tag, "-i", vwav,
        "-filter_complex",
-       (f"[0:v]setpts=PTS/{speed},fps={mv.FPS},{geo},setsar=1[v0];" if geo else
-        f"[0:v]setpts=PTS/{speed},fps={mv.FPS},split[s1][s2];"
+       (f"[0:v]setpts=PTS/{speed},fps={mv.FPS},{tm}{geo},setsar=1[v0];" if geo else
+        f"[0:v]setpts=PTS/{speed},fps={mv.FPS},{tm}split[s1][s2];"
         f"[s1]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},boxblur=40:3,eq=brightness=-0.18:saturation=0.8[bg];"
         f"[s2]scale={W}:-2:flags=lanczos[fg];[bg][fg]overlay=0:(H-h)/2,setsar=1[v0];")
        + "[v0][1:v]overlay=0:0[v1];[v1][2:v]overlay=0:0[v];"
        f"[0:a]{atempo(speed)},volume={amb},aresample={SR},apad[amb];[3:a]volume=1.6[vo];"
        f"[amb][vo]amix=inputs=2:duration=longest:normalize=0,atrim=0:{dur:.3f},aresample=44100[a]",
-       "-map", "[v]", "-map", "[a]", "-t", f"{dur:.3f}", "-c:v", "libx264", "-preset", "medium", "-crf", "21",
+       "-map", "[v]", "-map", "[a]", "-t", f"{dur:.3f}", "-c:v", "libx264", "-preset", "medium", "-crf", str(seg.get("_crf", 21)),
        "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-ac", "2", out)
     return out
 
@@ -209,7 +210,7 @@ def dur(p):
                                 capture_output=True, text=True).stdout)
 
 
-def join(parts, out, tmp, music_vol=0.16, quiet=()):
+def join(parts, out, tmp, music_vol=0.16, quiet=(), crf=23):
     """quiet: indexes of parts that carry their own music, so the bed is muted under them."""
     import music
     lst = os.path.join(tmp, "list.txt")
@@ -229,7 +230,7 @@ def join(parts, out, tmp, music_vol=0.16, quiet=()):
     ff("-f", "concat", "-safe", "0", "-i", lst, "-i", bed,
        "-filter_complex", f"[1:a]volume={vol}[m];[0:a][m]amix=inputs=2:duration=first:normalize=0,"
        "loudnorm=I=-14:TP=-1.5:LRA=11,aresample=44100[a]",
-       "-map", "0:v", "-map", "[a]", "-c:v", "libx264", "-preset", "medium", "-crf", "23",
+       "-map", "0:v", "-map", "[a]", "-c:v", "libx264", "-preset", "medium", "-crf", str(crf),
        "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", out)
 
 
@@ -252,7 +253,16 @@ def build(plan, video, src, wide):
                 card_png(png, W, H, spec, logo=item.get("logo", True))
                 parts.append(card_piece(png, item.get("seconds", 2.5), item.get("voice"), tmp, i))
             else:
-                parts.append(piece(src, dict(item, _headline=bool(video.get("headline"))), W, H, wide, tmp, i, tag))
+                seg = dict(item, _headline=bool(video.get("headline")), _crf=video.get("crf", 21))
+                psrc = src
+                if plan.get("sources"):      # several recordings on one timeline (see bench_short.locate)
+                    import bench_short
+                    psrc, a = bench_short.locate(plan, item["from"])
+                    seg["from"], seg["to"] = a, a + item["to"] - item["from"]
+                if plan.get("hdr"):
+                    import bench_short
+                    seg["_tm"] = bench_short.TONEMAP
+                parts.append(piece(psrc, seg, W, H, wide, tmp, i, tag))
         # the shop's end card
         png = os.path.join(tmp, "end.png")
         if wide:
@@ -266,14 +276,14 @@ def build(plan, video, src, wide):
             parts.append(card_piece(png, 3.5, None, tmp, 99))
         out = os.path.join(mv.OUT, video["id"] + ".mp4")
         quiet = [i for i, it in enumerate(video["parts"]) if it.get("clip") and it.get("audio")]
-        join(parts, out, tmp, video.get("music", 0.16), quiet)
+        join(parts, out, tmp, video.get("music", 0.16), quiet, video.get("crf", 23))
         print("made", os.path.relpath(out, mv.ROOT))
 
 
 if __name__ == "__main__":
     plan = json.load(open(sys.argv[1]))
     which = sys.argv[2] if len(sys.argv) > 2 else "all"
-    src = os.path.join(mv.HERE, plan["source"])
+    src = os.path.join(mv.HERE, plan["source"]) if plan.get("source") else None
     for v in plan["videos"]:
         if which == "all" or which == v.get("kind") or which == v["id"]:
             build(plan, v, src, v.get("kind") == "long")

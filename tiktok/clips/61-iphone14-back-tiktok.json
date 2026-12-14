@@ -1,0 +1,73 @@
+{
+ "id": "61-iphone14-back-tiktok",
+ "headline": "CAN WE SAVE THIS *SHATTERED* IPHONE?",
+ "music": 0.1,
+ "end_seconds": 2.0,
+ "_note": "TikTok + YouTube Shorts (same video). Owner's bench recording IMG_2851 + IMG_2852, HDR converted to normal video, customer ticket blurred. Square cut 1:1 from the 1080p shot (no zoom).",
+ "parts": [
+  {
+   "from": 0.8,
+   "to": 3.2,
+   "x": 610,
+   "text": "Back glass *shattered*"
+  },
+  {
+   "from": 8,
+   "to": 20,
+   "speed": 4,
+   "x": 700,
+   "label": "STEP 1",
+   "text": "Open the phone"
+  },
+  {
+   "from": 120,
+   "to": 135,
+   "speed": 4,
+   "x": 700,
+   "label": "STEP 1",
+   "text": "Open the phone"
+  },
+  {
+   "from": 186,
+   "to": 200,
+   "speed": 3,
+   "x": 530,
+   "label": "STEP 2",
+   "text": "Out of the *broken housing*"
+  },
+  {
+   "from": 395,
+   "to": 420,
+   "speed": 6,
+   "x": 560,
+   "label": "STEP 3",
+   "text": "Every part into the *new housing*",
+   "follow": true
+  },
+  {
+   "from": 550.03,
+   "to": 567.03,
+   "speed": 4,
+   "x": 790,
+   "label": "STEP 4",
+   "text": "Close it up"
+  },
+  {
+   "from": 589.53,
+   "to": 595.03,
+   "x": 730,
+   "text": "It turns on. *Good as new.*"
+  }
+ ],
+ "sources": [
+  [
+   "raw/61/IMG_2851.MOV",
+   0
+  ],
+  [
+   "raw/61/IMG_2852.MOV",
+   547.03
+  ]
+ ],
+ "hdr": true
+}

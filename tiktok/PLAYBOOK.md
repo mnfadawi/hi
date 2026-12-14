@@ -177,3 +177,8 @@ Modeled on what works on @om.aarr1 (14–39K-view hits), made better with real r
 - Voice: gently compressed and levelled to about -12 LUFS so it sounds full and loud; music far under it and ducked.
 - Filming: the owner records with the free **Edits** app (by Instagram) teleprompter, text dragged right under the camera,
   for TikTok, Instagram and YouTube. Save the raw recording (no edits in the app) and upload to Drive.
+
+## Bench repair videos from the iPhone (Dec 2026, videos 61–62)
+- Vertical (TikTok/Shorts + Instagram): `bench_short.py clips/<id>-tiktok.json`. A 1080x1080 square is cut 1:1 from the wide shot (no zoom, no quality loss) under the headline; pick each part's `x` so the hands and phone are in it. Keep the headline to 3 lines so it never covers the video.
+- Full YouTube: `repair_edit.py clips/<id>-youtube.json` with `"sources"` (several recordings on one timeline) and `"hdr": true` (iPhone HDR is tone-mapped per part), `"crf": 18` for quality. ASMR style: real repair sounds, no AI voice. Bench sound is very uneven, so check loudness after the render and level it to about -14 LUFS (compress gently, then loudnorm; video copied as is).
+- Skip any frame with the customer's lock-screen photo or ticket; skip idle minutes.

@@ -1,0 +1,165 @@
+{
+ "_note": "Full horizontal YouTube video, iPhone 14 back glass. ASMR style (real repair sounds, no voice). HDR footage tone-mapped per part.",
+ "sources": [
+  [
+   "raw/61/IMG_2851.MOV",
+   0
+  ],
+  [
+   "raw/61/IMG_2852.MOV",
+   547.03
+  ]
+ ],
+ "hdr": true,
+ "videos": [
+  {
+   "id": "61-iphone14-back-youtube",
+   "kind": "long",
+   "music": 0.1,
+   "crf": 18,
+   "end_card": false,
+   "parts": [
+    {
+     "from": 0.8,
+     "to": 4.0,
+     "speed": 1,
+     "label": "BEFORE",
+     "text": "iPhone 14 with a *shattered back*",
+     "ambient": 1.0
+    },
+    {
+     "from": 589.53,
+     "to": 595.03,
+     "speed": 1,
+     "label": "AFTER",
+     "text": "*Good as new*",
+     "ambient": 1.0
+    },
+    {
+     "clip": "assets/outro/ScreenRecording_08-28-2026 16-16-21_1.mov",
+     "from": 0,
+     "to": 5,
+     "audio": true,
+     "fade": 0.8,
+     "crop": "2098:1180",
+     "note": "owner's neon logo intro, first 5s with its music"
+    },
+    {
+     "card": true,
+     "seconds": 2.8,
+     "lines": [
+      [
+       "iPhone 14 *Back Glass Repair*",
+       "Black",
+       96,
+       "white"
+      ],
+      [
+       "Phone ElectriK · Torrance, CA",
+       "SemiBold",
+       48,
+       "muted"
+      ]
+     ]
+    },
+    {
+     "from": 8,
+     "to": 44,
+     "speed": 3,
+     "label": "STEP 1",
+     "text": "Remove the screws & *open the phone*",
+     "ambient": 0.45
+    },
+    {
+     "from": 110,
+     "to": 150,
+     "speed": 4,
+     "label": "STEP 1",
+     "text": "Remove the screws & *open the phone*",
+     "ambient": 0.45
+    },
+    {
+     "from": 170,
+     "to": 200,
+     "speed": 2,
+     "label": "STEP 2",
+     "text": "Take everything out of the *broken housing*",
+     "ambient": 0.45
+    },
+    {
+     "from": 365,
+     "to": 470,
+     "speed": 6,
+     "label": "STEP 3",
+     "text": "Move every part into the *new housing*",
+     "ambient": 0.45
+    },
+    {
+     "from": 470,
+     "to": 546,
+     "speed": 6,
+     "label": "STEP 3",
+     "text": "Move every part into the *new housing*",
+     "ambient": 0.45
+    },
+    {
+     "from": 547.03,
+     "to": 569.03,
+     "speed": 3,
+     "label": "STEP 4",
+     "text": "Connect the screen & *close it up*",
+     "ambient": 0.45
+    },
+    {
+     "from": 569.03,
+     "to": 588.03,
+     "speed": 3,
+     "label": "STEP 4",
+     "text": "Connect the screen & *close it up*",
+     "ambient": 0.45
+    },
+    {
+     "from": 588.03,
+     "to": 597.03,
+     "speed": 1,
+     "label": "IT'S ALIVE",
+     "text": "There's the *Apple logo*",
+     "ambient": 1.0
+    },
+    {
+     "from": 613.03,
+     "to": 619.03,
+     "speed": 1,
+     "label": "TESTING",
+     "text": "Touch test: *working*",
+     "ambient": 1.0
+    },
+    {
+     "card": true,
+     "seconds": 3.2,
+     "logo": false,
+     "lines": [
+      [
+       "*Subscribe* for more real repairs",
+       "Black",
+       96,
+       "white"
+      ],
+      [
+       "New repairs from our shop in Torrance, CA",
+       "SemiBold",
+       48,
+       "muted"
+      ]
+     ]
+    },
+    {
+     "clip": "assets/outro/youtube-outro-fixed.mp4",
+     "from": 0,
+     "to": 8,
+     "note": "animated outro with @PhoneElectrik handle"
+    }
+   ]
+  }
+ ]
+}
