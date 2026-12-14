@@ -849,6 +849,10 @@ section.rr{padding-top:14px!important}
  .rp-side:not(.rp-side-ico) .rp-side-t{margin:0 0 10px;align-self:end}
  .rp-side:not(.rp-side-ico) .rp-side-b{grid-template-columns:1fr;align-self:start}
 }
+/* round 12b: leftover empty space */
+@media(max-width:959px){.diag-inner{gap:18px!important}}
+@media(min-width:960px){.diag-inner{gap:36px!important}}
+#brands{padding-top:14px!important;padding-bottom:22px!important}
 </style>
 </head>
 <body>
@@ -1072,5 +1076,6 @@ document.addEventListener('click',function(e){
 document.querySelectorAll('a[data-sms]').forEach(function(a){if(window.peSms)a.href=window.peSms(a.getAttribute('data-sms'))});
 document.querySelectorAll('button[data-yt]').forEach(function(b){b.addEventListener('click',function(){var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+b.getAttribute('data-yt')+'?autoplay=1&mute=1';f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;f.title=b.getAttribute('aria-label');b.replaceWith(f)})});
 </script>
+<script id="v11pad">(function(){var hd=document.querySelector("header");if(!hd)return;var qb=document.getElementById("qbar");if(qb&&!hd.contains(qb))qb=null;var home=!!(qb&&document.getElementById("hbtns"));function fp(){var h=hd.offsetHeight;if(home)h-=qb.offsetHeight;document.body.style.paddingTop=h+"px";}fp();window.addEventListener("resize",fp);window.addEventListener("load",fp);if("ResizeObserver" in window)new ResizeObserver(fp).observe(hd);})();</script>
 </body>
 </html>
