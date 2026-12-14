@@ -19,7 +19,7 @@
   <meta name="theme-color" content="#F26522" />
   <title>Brands &amp; Devices We Fix | Phone ElectriK Torrance</title>
   <meta name="description" content="Apple, Samsung, Google, Motorola and more. Phones, tablets, laptops, watches and game consoles. Phone ElectriK, Torrance, CA." />
-  <meta name="keywords" content="phone repair Torrance CA, iPhone repair Torrance, Samsung repair Torrance, iPad repair Torrance, MacBook repair Torrance, screen repair Torrance, battery replacement Torrance, game console repair Torrance, virus removal Torrance, data transfer Torrance, slow phone repair Torrance, camera lens replacement Torrance, phone reset Torrance, charging port repair Torrance, Phone ElectriK Torrance" />
+  <meta name="keywords" content="phone repair Torrance CA, iPhone repair Torrance, Samsung repair Torrance, iPad repair Torrance, MacBook repair Torrance, screen repair Torrance, battery replacement Torrance, game console repair Torrance, virus removal Torrance, data transfer Torrance, slow phone repair Torrance, front and back camera replacement Torrance, phone reset Torrance, charging port repair Torrance, Phone ElectriK Torrance" />
   <meta name="author" content="Phone ElectriK" />
   <meta name="robots" content="index, follow" />
   <link rel="sitemap" type="application/xml" href="https://phoneelectrik.com/sitemap.xml" />
@@ -1057,6 +1057,71 @@ img{image-rendering:auto}
 
 /* round 31: speaker photo bigger so both parts are easy to see (whole photo, not cropped) */
 #speaker.card .card-icon.card-icon-pic{height:170px!important}
+
+/* round 32: home button photo bigger so both sides are easy to see (whole photo, not cropped) */
+#home-button.card .card-icon.card-icon-pic{height:170px!important}
+
+/* round 33: speaker and home button photos sit inside the details, next to the text, so the closed cards are all the same size (no empty space) */
+.pic-detail{display:grid;gap:12px;align-items:center}
+.pic-detail .pd-pic{display:flex;justify-content:center;background:#fff;border-radius:10px}
+.pic-detail .pd-pic img{display:block;width:100%;max-width:300px;height:auto;object-fit:contain}
+@media(min-width:700px){.acc-open .pic-detail{grid-template-columns:300px 1fr}}
+
+/* round 34: front+back camera photos and speaker photo in rows, the models list and the repair finder */
+.rp-ic.rp-ph.rp-ph-cam{max-width:130px!important;gap:4px}
+.rp-ic.rp-ph.rp-ph-spk{height:80px!important;max-width:90px!important;padding:0}
+.mdl-rep li a,.mdl-rep li span:not(.mr-pic):not(.mr-t){min-height:58px;display:flex!important;align-items:center;gap:8px}
+.mdl-rep .mr-pic{display:flex!important;gap:3px;flex:0 0 auto;padding:0!important;border:0!important;background:none!important;min-height:0!important}
+.mdl-rep .mr-pic img{height:42px;width:auto;display:block;object-fit:contain}
+.mdl-rep .mr-t{display:inline!important;padding:0!important;border:0!important;background:none!important;min-height:0!important;color:inherit}
+.f-pic{display:flex;gap:8px;margin:6px 0}
+.f-pic img{height:64px;width:auto;object-fit:contain;background:#fff;border-radius:8px}
+.mdl-rep a[href="services.html#speaker"] .mr-pic img{height:56px}
+
+/* round 35: photos big enough to see clearly (never bigger than the photo file allows, so they stay sharp) */
+.pic-detail .pd-pic img{max-width:420px}
+#home-button .pic-detail .pd-pic img{max-width:260px}
+.pic-detail.pd-two .pd-pic{gap:10px}
+.pic-detail.pd-two .pd-pic img{width:calc(50% - 5px);max-width:220px}
+@media(min-width:700px){.acc-open .pic-detail{grid-template-columns:420px 1fr}}
+.rp-ic.rp-ph.rp-ph-cam,.rp-ic.rp-ph.rp-ph-spk{height:150px!important;max-width:none!important;min-width:0!important;padding:4px!important}
+.rp-ic.rp-ph.rp-ph-cam img{height:100%;width:auto;max-width:none}
+.rp-ic.rp-ph.rp-ph-spk img{height:100%;width:auto;max-width:none}
+@media(max-width:480px){.rp-ic.rp-ph.rp-ph-cam,.rp-ic.rp-ph.rp-ph-spk{height:120px!important}}
+.mdl-rep{grid-auto-flow:row dense}
+.mdl-rep li:has(.mr-pic){grid-column:1/-1}
+.mdl-rep li:has(.mr-pic) a{min-height:0}
+.mdl-rep .mr-pic img,.mdl-rep a[href="services.html#speaker"] .mr-pic img{height:150px}
+@media(max-width:480px){.mdl-rep .mr-pic img,.mdl-rep a[href="services.html#speaker"] .mr-pic img{height:110px}}
+.f-pic img{height:150px}
+@media(max-width:480px){.f-pic img{height:120px}}
+/* round 35b: on phones the photo goes on top and the text underneath, so the text isn't squeezed */
+.mdl-rep li:has(.mr-pic) a{align-items:center!important}
+@media(max-width:600px){
+ .rp-card:has(.rp-ph-cam),.rp-card:has(.rp-ph-spk){flex-wrap:wrap}
+ .rp-card .rp-ic.rp-ph.rp-ph-cam,.rp-card .rp-ic.rp-ph.rp-ph-spk{flex:0 0 100%!important;justify-content:center;height:150px!important}
+ .rp-card:has(.rp-ph-cam) .rp-tx,.rp-card:has(.rp-ph-spk) .rp-tx{flex:1 1 0}
+ .mdl-rep li:has(.mr-pic) a{flex-direction:column;align-items:stretch!important}
+ .mdl-rep li:has(.mr-pic) .mr-pic{justify-content:center}
+ .mdl-rep .mr-pic img,.mdl-rep a[href="services.html#speaker"] .mr-pic img{height:140px}
+}
+/* round 35c: the 3 photo tiles get their own row: photo on top, text under, tiles grow to fill the row (no gaps) */
+ul.mdl-rep.mdl-rep-pics{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:6px}
+ul.mdl-rep.mdl-rep-pics li{flex:1 1 220px;grid-column:auto}
+ul.mdl-rep.mdl-rep-pics li a{flex-direction:column;align-items:stretch!important;text-align:center;gap:10px}
+ul.mdl-rep.mdl-rep-pics .mr-pic{justify-content:center}
+ul.mdl-rep.mdl-rep-pics .mr-pic img{height:140px!important}
+ul.mdl-rep.mdl-rep-pics li a{height:auto!important}
+ul.mdl-rep.mdl-rep-pics .mr-pic,ul.mdl-rep.mdl-rep-pics .mr-t{flex:none!important}
+.mdl-rep li:has(.mr-pic) .mr-t{flex:none!important}
+ul.mdl-rep.mdl-rep-pics li{display:flex}
+ul.mdl-rep.mdl-rep-pics li a{flex:1 1 auto;justify-content:center}
+ul.mdl-rep.mdl-rep-pics li{display:block}
+ul.mdl-rep.mdl-rep-pics li a{height:100%!important;flex:none;justify-content:flex-start}
+/* round 35d: photo rows take the whole width, so the box next to them doesn't get empty space */
+.rp-grid{grid-auto-flow:row dense}
+.rp-grid .rp-card:has(.rp-ph-cam),.rp-grid .rp-card:has(.rp-ph-spk){grid-column:1/-1}
+.mdl-rep .mr-pic,.mdl-rep .mr-t{height:auto!important}
 </style>
 </head>
 <body>
@@ -1142,7 +1207,8 @@ img{image-rendering:auto}
 <h2>Models We Fix</h2>
 <p class="mdl-sub">These are devices we fix often. <b>This is not everything we fix.</b> If your device or repair isn&rsquo;t listed, call or text us, or come by the store. We can most likely fix it.</p>
 <h3>Repairs we do</h3>
-<ul class="mdl-rep"><li><a href="screen-repair.html">Screen replacement</a></li><li><a href="battery-replacement.html">Battery replacement</a></li><li><a href="charging-port-repair.html">Charging port repair &amp; replacement</a></li><li><a href="back-glass-repair.html">Back glass replacement</a></li><li><a href="services.html#camera">Front and back camera replacement</a></li><li><a href="services.html#camera">Cracked camera lens glass</a></li><li><a href="services.html#speaker">Speaker replacement (top and bottom)</a></li><li><span>Home button replacement</span></li><li><span>Housing (phone frame) replacement</span></li><li><a href="ipad-repair.html">iPad glass and display (LCD)</a></li><li><a href="services.html#watch">Apple Watch screen and battery</a></li><li><a href="diagnostic.html">Won&rsquo;t turn on, frozen, black screen or stuck on the Apple logo</a></li><li><a href="services.html#liquid">Liquid damage</a></li><li><a href="services.html#reset">Factory reset for phones, laptops and computers</a></li><li><a href="playstation-repair.html">PS5 HDMI port</a></li></ul>
+<ul class="mdl-rep mdl-rep-pics"><li><a href="services.html#camera"><span class="mr-pic"><img src="images/devices/front-camera.jpg" alt="iPhone front camera part" loading="lazy"><img src="images/devices/back-camera.jpg" alt="iPhone back camera part" loading="lazy"></span><span class="mr-t">Front and back camera replacement</span></a></li><li><a href="services.html#speaker"><span class="mr-pic"><img src="images/devices/speakers.jpg" alt="iPhone top speaker (ear speaker) and bottom speaker parts" loading="lazy"></span><span class="mr-t">Top and bottom speaker replacement</span></a></li></ul>
+<ul class="mdl-rep"><li><a href="screen-repair.html">Screen replacement</a></li><li><a href="battery-replacement.html">Battery replacement</a></li><li><a href="charging-port-repair.html">Charging port repair &amp; replacement</a></li><li><a href="back-glass-repair.html">Back glass replacement</a></li><li><a href="services.html#camera">iPhone outside camera lens glass, replaced one lens at a time</a></li><li><a href="services.html#home-button">Home button replacement</a></li><li><span>Housing (phone frame) replacement</span></li><li><a href="ipad-repair.html">iPad glass and display (LCD)</a></li><li><a href="services.html#watch">Apple Watch screen and battery</a></li><li><a href="diagnostic.html">Won&rsquo;t turn on, frozen, black screen or stuck on the Apple logo</a></li><li><a href="services.html#liquid">Liquid damage</a></li><li><a href="services.html#reset">Factory reset for phones, laptops and computers</a></li><li><a href="playstation-repair.html">PS5 HDMI port</a></li></ul>
 <h3>Brands and models</h3>
 <p class="mdl-tip">Tap a brand to see the models.</p>
 <details class="mdl" id="models-iphone"><summary>Apple iPhone</summary><p class="mdl-l"><span>iPhone 18 Pro Max</span> &middot; <span>iPhone 18 Pro</span> &middot; <span>iPhone 17 Pro Max</span> &middot; <span>iPhone 17 Pro</span> &middot; <span>iPhone 17</span> &middot; <span>iPhone Air</span> &middot; <span>iPhone 17e</span> &middot; <span>iPhone 16 Pro Max</span> &middot; <span>iPhone 16 Pro</span> &middot; <span>iPhone 16 Plus</span> &middot; <span>iPhone 16</span> &middot; <span>iPhone 16e</span> &middot; <span>iPhone 15 Pro Max</span> &middot; <span>iPhone 15 Pro</span> &middot; <span>iPhone 15 Plus</span> &middot; <span>iPhone 15</span> &middot; <span>iPhone 14 Pro Max</span> &middot; <span>iPhone 14 Pro</span> &middot; <span>iPhone 14 Plus</span> &middot; <span>iPhone 14</span> &middot; <span>iPhone 13 Pro Max</span> &middot; <span>iPhone 13 Pro</span> &middot; <span>iPhone 13</span> &middot; <span>iPhone 13 mini</span> &middot; <span>iPhone 12 Pro Max</span> &middot; <span>iPhone 12 Pro</span> &middot; <span>iPhone 12</span> &middot; <span>iPhone 12 mini</span> &middot; <span>iPhone 11 Pro Max</span> &middot; <span>iPhone 11 Pro</span> &middot; <span>iPhone 11</span> &middot; <span>iPhone XS Max</span> &middot; <span>iPhone XS</span> &middot; <span>iPhone XR</span> &middot; <span>iPhone X</span> &middot; <span>iPhone 8 Plus</span> &middot; <span>iPhone 8</span> &middot; <span>iPhone SE (2nd gen)</span> &middot; <span>iPhone 7 Plus</span> &middot; <span>iPhone 7</span> &middot; <span>iPhone 6s Plus</span> &middot; <span>iPhone 6s</span> &middot; <span>iPhone 6 Plus</span> &middot; <span>iPhone 6</span> &middot; <span>iPhone 5s</span> &middot; <span>iPhone SE (1st gen)</span> &middot; <span>iPhone 5c</span> &middot; <span>iPhone 5</span> &middot; <span>iPhone 4s</span> &middot; <span>iPhone 4</span></p><a class="mdl-go" href="iphone-repair.html">See Apple iPhone repairs &rsaquo;</a></details>

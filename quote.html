@@ -947,6 +947,71 @@ img{image-rendering:auto}
 
 /* round 31: speaker photo bigger so both parts are easy to see (whole photo, not cropped) */
 #speaker.card .card-icon.card-icon-pic{height:170px!important}
+
+/* round 32: home button photo bigger so both sides are easy to see (whole photo, not cropped) */
+#home-button.card .card-icon.card-icon-pic{height:170px!important}
+
+/* round 33: speaker and home button photos sit inside the details, next to the text, so the closed cards are all the same size (no empty space) */
+.pic-detail{display:grid;gap:12px;align-items:center}
+.pic-detail .pd-pic{display:flex;justify-content:center;background:#fff;border-radius:10px}
+.pic-detail .pd-pic img{display:block;width:100%;max-width:300px;height:auto;object-fit:contain}
+@media(min-width:700px){.acc-open .pic-detail{grid-template-columns:300px 1fr}}
+
+/* round 34: front+back camera photos and speaker photo in rows, the models list and the repair finder */
+.rp-ic.rp-ph.rp-ph-cam{max-width:130px!important;gap:4px}
+.rp-ic.rp-ph.rp-ph-spk{height:80px!important;max-width:90px!important;padding:0}
+.mdl-rep li a,.mdl-rep li span:not(.mr-pic):not(.mr-t){min-height:58px;display:flex!important;align-items:center;gap:8px}
+.mdl-rep .mr-pic{display:flex!important;gap:3px;flex:0 0 auto;padding:0!important;border:0!important;background:none!important;min-height:0!important}
+.mdl-rep .mr-pic img{height:42px;width:auto;display:block;object-fit:contain}
+.mdl-rep .mr-t{display:inline!important;padding:0!important;border:0!important;background:none!important;min-height:0!important;color:inherit}
+.f-pic{display:flex;gap:8px;margin:6px 0}
+.f-pic img{height:64px;width:auto;object-fit:contain;background:#fff;border-radius:8px}
+.mdl-rep a[href="services.html#speaker"] .mr-pic img{height:56px}
+
+/* round 35: photos big enough to see clearly (never bigger than the photo file allows, so they stay sharp) */
+.pic-detail .pd-pic img{max-width:420px}
+#home-button .pic-detail .pd-pic img{max-width:260px}
+.pic-detail.pd-two .pd-pic{gap:10px}
+.pic-detail.pd-two .pd-pic img{width:calc(50% - 5px);max-width:220px}
+@media(min-width:700px){.acc-open .pic-detail{grid-template-columns:420px 1fr}}
+.rp-ic.rp-ph.rp-ph-cam,.rp-ic.rp-ph.rp-ph-spk{height:150px!important;max-width:none!important;min-width:0!important;padding:4px!important}
+.rp-ic.rp-ph.rp-ph-cam img{height:100%;width:auto;max-width:none}
+.rp-ic.rp-ph.rp-ph-spk img{height:100%;width:auto;max-width:none}
+@media(max-width:480px){.rp-ic.rp-ph.rp-ph-cam,.rp-ic.rp-ph.rp-ph-spk{height:120px!important}}
+.mdl-rep{grid-auto-flow:row dense}
+.mdl-rep li:has(.mr-pic){grid-column:1/-1}
+.mdl-rep li:has(.mr-pic) a{min-height:0}
+.mdl-rep .mr-pic img,.mdl-rep a[href="services.html#speaker"] .mr-pic img{height:150px}
+@media(max-width:480px){.mdl-rep .mr-pic img,.mdl-rep a[href="services.html#speaker"] .mr-pic img{height:110px}}
+.f-pic img{height:150px}
+@media(max-width:480px){.f-pic img{height:120px}}
+/* round 35b: on phones the photo goes on top and the text underneath, so the text isn't squeezed */
+.mdl-rep li:has(.mr-pic) a{align-items:center!important}
+@media(max-width:600px){
+ .rp-card:has(.rp-ph-cam),.rp-card:has(.rp-ph-spk){flex-wrap:wrap}
+ .rp-card .rp-ic.rp-ph.rp-ph-cam,.rp-card .rp-ic.rp-ph.rp-ph-spk{flex:0 0 100%!important;justify-content:center;height:150px!important}
+ .rp-card:has(.rp-ph-cam) .rp-tx,.rp-card:has(.rp-ph-spk) .rp-tx{flex:1 1 0}
+ .mdl-rep li:has(.mr-pic) a{flex-direction:column;align-items:stretch!important}
+ .mdl-rep li:has(.mr-pic) .mr-pic{justify-content:center}
+ .mdl-rep .mr-pic img,.mdl-rep a[href="services.html#speaker"] .mr-pic img{height:140px}
+}
+/* round 35c: the 3 photo tiles get their own row: photo on top, text under, tiles grow to fill the row (no gaps) */
+ul.mdl-rep.mdl-rep-pics{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:6px}
+ul.mdl-rep.mdl-rep-pics li{flex:1 1 220px;grid-column:auto}
+ul.mdl-rep.mdl-rep-pics li a{flex-direction:column;align-items:stretch!important;text-align:center;gap:10px}
+ul.mdl-rep.mdl-rep-pics .mr-pic{justify-content:center}
+ul.mdl-rep.mdl-rep-pics .mr-pic img{height:140px!important}
+ul.mdl-rep.mdl-rep-pics li a{height:auto!important}
+ul.mdl-rep.mdl-rep-pics .mr-pic,ul.mdl-rep.mdl-rep-pics .mr-t{flex:none!important}
+.mdl-rep li:has(.mr-pic) .mr-t{flex:none!important}
+ul.mdl-rep.mdl-rep-pics li{display:flex}
+ul.mdl-rep.mdl-rep-pics li a{flex:1 1 auto;justify-content:center}
+ul.mdl-rep.mdl-rep-pics li{display:block}
+ul.mdl-rep.mdl-rep-pics li a{height:100%!important;flex:none;justify-content:flex-start}
+/* round 35d: photo rows take the whole width, so the box next to them doesn't get empty space */
+.rp-grid{grid-auto-flow:row dense}
+.rp-grid .rp-card:has(.rp-ph-cam),.rp-grid .rp-card:has(.rp-ph-spk){grid-column:1/-1}
+.mdl-rep .mr-pic,.mdl-rep .mr-t{height:auto!important}
 </style>
 </head>
 <body>
