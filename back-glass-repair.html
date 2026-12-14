@@ -762,6 +762,11 @@ a.brand-chip{color:inherit;text-decoration:underline;text-decoration-color:#f3c9
 /* very narrow screens (watch): let the email address wrap */
 .contact-card a[href^="mailto:"]{overflow-wrap:anywhere;word-break:break-word}
 .contact-card{min-width:0}
+/* real device photos on device cards */
+.rp-ic.rp-ph{width:46px;height:46px;display:flex;align-items:center;justify-content:center;background:#fff;border-radius:10px;flex:0 0 46px}
+.rp-ic.rp-ph img{max-width:100%;max-height:100%;object-fit:contain}
+.hub-trio{height:74px;display:flex;align-items:center;justify-content:center;gap:4px}
+.hub-mini{height:62px;width:auto;max-width:31%;object-fit:contain}
 </style>
 </head>
 <body>
@@ -813,9 +818,9 @@ a.brand-chip{color:inherit;text-decoration:underline;text-decoration-color:#f3c9
 <div class="rp-main">
 <h2>Back Glass We Replace</h2>
 <div class="rp-grid">
-<a class="rp-card" href="iphone-repair.html"><span class="rp-ic">🍎</span><span class="rp-tx"><b>iPhone</b><small>All iPhone models</small></span><span class="rp-go">&rsaquo;</span></a>
-<a class="rp-card" href="samsung-repair.html"><span class="rp-ic">📱</span><span class="rp-tx"><b>Samsung</b><small></small></span><span class="rp-go">&rsaquo;</span></a>
-<a class="rp-card" href="pixel-repair.html"><span class="rp-ic">📱</span><span class="rp-tx"><b>Google Pixel</b><small></small></span><span class="rp-go">&rsaquo;</span></a>
+<a class="rp-card" href="iphone-repair.html"><span class="rp-ic rp-ph"><img src="IMG_0096.jpeg" alt="iPhone" loading="lazy" decoding="async" class=""></span><span class="rp-tx"><b>iPhone</b><small>All iPhone models</small></span><span class="rp-go">&rsaquo;</span></a>
+<a class="rp-card" href="samsung-repair.html"><span class="rp-ic rp-ph"><img src="IMG_0097.jpeg" alt="Samsung Galaxy" loading="lazy" decoding="async" class=""></span><span class="rp-tx"><b>Samsung</b><small></small></span><span class="rp-go">&rsaquo;</span></a>
+<a class="rp-card" href="pixel-repair.html"><span class="rp-ic rp-ph"><img src="IMG_0108.jpeg" alt="Google Pixel" loading="lazy" decoding="async" class=""></span><span class="rp-tx"><b>Google Pixel</b><small></small></span><span class="rp-go">&rsaquo;</span></a>
 <a class="rp-card" href="brands.html"><span class="rp-ic">📱</span><span class="rp-tx"><b>Any Other Phone</b><small>Any make or model — walk in and ask</small></span><span class="rp-go">&rsaquo;</span></a>
 </div>
 </div>

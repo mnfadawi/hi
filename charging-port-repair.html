@@ -762,6 +762,11 @@ a.brand-chip{color:inherit;text-decoration:underline;text-decoration-color:#f3c9
 /* very narrow screens (watch): let the email address wrap */
 .contact-card a[href^="mailto:"]{overflow-wrap:anywhere;word-break:break-word}
 .contact-card{min-width:0}
+/* real device photos on device cards */
+.rp-ic.rp-ph{width:46px;height:46px;display:flex;align-items:center;justify-content:center;background:#fff;border-radius:10px;flex:0 0 46px}
+.rp-ic.rp-ph img{max-width:100%;max-height:100%;object-fit:contain}
+.hub-trio{height:74px;display:flex;align-items:center;justify-content:center;gap:4px}
+.hub-mini{height:62px;width:auto;max-width:31%;object-fit:contain}
 </style>
 </head>
 <body>
@@ -816,10 +821,10 @@ a.brand-chip{color:inherit;text-decoration:underline;text-decoration-color:#f3c9
 <ul class="rp-signs"><li>Phone won't charge on any cable</li><li>Loose or damaged charging port</li></ul>
 <h2>Charging Ports We Fix</h2>
 <div class="rp-grid">
-<a class="rp-card" href="iphone-repair.html"><span class="rp-ic">🍎</span><span class="rp-tx"><b>iPhone</b><small></small></span><span class="rp-go">&rsaquo;</span></a>
-<a class="rp-card" href="samsung-repair.html"><span class="rp-ic">📱</span><span class="rp-tx"><b>Samsung & Android</b><small></small></span><span class="rp-go">&rsaquo;</span></a>
+<a class="rp-card" href="iphone-repair.html"><span class="rp-ic rp-ph"><img src="IMG_0096.jpeg" alt="iPhone" loading="lazy" decoding="async" class=""></span><span class="rp-tx"><b>iPhone</b><small></small></span><span class="rp-go">&rsaquo;</span></a>
+<a class="rp-card" href="samsung-repair.html"><span class="rp-ic rp-ph"><img src="IMG_0097.jpeg" alt="Samsung Galaxy" loading="lazy" decoding="async" class=""></span><span class="rp-tx"><b>Samsung & Android</b><small></small></span><span class="rp-go">&rsaquo;</span></a>
 <a class="rp-card" href="ipad-repair.html"><span class="rp-ic">📟</span><span class="rp-tx"><b>iPad</b><small></small></span><span class="rp-go">&rsaquo;</span></a>
-<a class="rp-card" href="playstation-repair.html"><span class="rp-ic">🎮</span><span class="rp-tx"><b>Game Consoles</b><small>HDMI ports on PlayStation & Xbox, Switch port</small></span><span class="rp-go">&rsaquo;</span></a>
+<a class="rp-card" href="playstation-repair.html"><span class="rp-ic rp-ph"><img src="IMG_0099.png" alt="PlayStation 5" loading="lazy" decoding="async" class=""></span><span class="rp-tx"><b>Game Consoles</b><small>HDMI ports on PlayStation & Xbox, Switch port</small></span><span class="rp-go">&rsaquo;</span></a>
 </div>
 <p class="rp-note">&#9432;&#65039; 90-day warranty on the port replaced. <a href="policies.html">Warranty &rarr;</a></p>
 </div>
