@@ -974,6 +974,28 @@ ul.mdl-rep.mdl-rep-pics li a{height:100%!important;flex:none;justify-content:fle
 .rp-grid{grid-auto-flow:row dense}
 .rp-grid .rp-card:has(.rp-ph-cam),.rp-grid .rp-card:has(.rp-ph-spk){grid-column:1/-1}
 .mdl-rep .mr-pic,.mdl-rep .mr-t{height:auto!important}
+/* round 38: owner's Google Sheet as tables: which repairs we do for each model (check marks only, no prices) */
+.sr-only{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.mdl-tw{margin:10px 0 6px}
+.mdl-t{width:100%;border-collapse:collapse;font-size:.88rem;background:#fff}
+.mdl-t th,.mdl-t td{border:1px solid #ececec;padding:7px 8px;text-align:center;vertical-align:middle}
+.mdl-t thead th{background:#fff4ec;color:#1d1d1f;font-weight:800;font-size:.8rem;line-height:1.25}
+.mdl-t tbody th{text-align:left;font-weight:700;color:#1d1d1f}
+.mdl-t tbody tr:nth-child(even){background:#fafafa}
+.mdl-t .mk{color:#1a7f37;font-weight:900;font-size:1.05rem}
+@media(max-width:699px){
+ .mdl-t thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ .mdl-t,.mdl-t tbody,.mdl-t tr{display:block;width:100%}
+ .mdl-t tbody tr{border:1px solid #ececec;border-radius:10px;padding:8px 10px;margin-bottom:6px;background:#fff!important}
+ .mdl-t tbody th{display:block;border:0;padding:0 0 6px}
+ .mdl-t td{display:inline-block;border:1px solid #cfe9d5;background:#eef8f0;border-radius:50px;padding:3px 10px;margin:0 6px 6px 0;font-size:.82rem;font-weight:700;color:#1d1d1f}
+ .mdl-t td.no{display:none}
+ .mdl-t td .mk{font-size:.85rem;margin-right:4px}
+ .mdl-t td::after{content:attr(data-l)}
+}
+.rp-models{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:14px 0 0;padding:14px 16px;border:1.5px solid #cfe9d5;background:#eef8f0;border-radius:14px;color:#1d1d1f;font-weight:800;text-decoration:none;line-height:1.35}
+.rp-models:hover{border-color:#1a7f37}
+.rp-models .rpm-go{color:#1a7f37;font-size:1.4rem;line-height:1}
 </style>
 </head>
 <body>
