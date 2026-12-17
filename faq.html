@@ -986,25 +986,81 @@ ul.mdl-rep.mdl-rep-pics li a{height:100%!important;flex:none;justify-content:fle
 .rp-grid{grid-auto-flow:row dense}
 .rp-grid .rp-card:has(.rp-ph-cam),.rp-grid .rp-card:has(.rp-ph-spk){grid-column:1/-1}
 .mdl-rep .mr-pic,.mdl-rep .mr-t{height:auto!important}
-/* round 38: owner's Google Sheet as tables: which repairs we do for each model (check marks only, no prices) */
-.sr-only{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.mdl-tw{margin:10px 0 6px}
-.mdl-t{width:100%;border-collapse:collapse;font-size:.88rem;background:#fff}
-.mdl-t th,.mdl-t td{border:1px solid #ececec;padding:7px 8px;text-align:center;vertical-align:middle}
-.mdl-t thead th{background:#fff4ec;color:#1d1d1f;font-weight:800;font-size:.8rem;line-height:1.25}
-.mdl-t tbody th{text-align:left;font-weight:700;color:#1d1d1f}
-.mdl-t tbody tr:nth-child(even){background:#fafafa}
-.mdl-t .mk{color:#1a7f37;font-weight:900;font-size:1.05rem}
-@media(max-width:699px){
- .mdl-t thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
- .mdl-t,.mdl-t tbody,.mdl-t tr{display:block;width:100%}
- .mdl-t tbody tr{border:1px solid #ececec;border-radius:10px;padding:8px 10px;margin-bottom:6px;background:#fff!important}
- .mdl-t tbody th{display:block;border:0;padding:0 0 6px}
- .mdl-t td{display:inline-block;border:1px solid #cfe9d5;background:#eef8f0;border-radius:50px;padding:3px 10px;margin:0 6px 6px 0;font-size:.82rem;font-weight:700;color:#1d1d1f}
- .mdl-t td.no{display:none}
- .mdl-t td .mk{font-size:.85rem;margin-right:4px}
- .mdl-t td::after{content:attr(data-l)}
-}
+/* round 40: Find Your Device (owner's sheet: brand -> model -> repairs we do; no prices) */
+.fd-sec{padding:30px 0;background:#fff}
+.fd{max-width:980px;margin:0 auto}
+.fd-search{background:#fff4ec;border:1.5px solid #f8c3a3;border-radius:16px;padding:14px 16px}
+.fd-search label{display:block;font-weight:800;color:#1d1d1f;margin-bottom:8px}
+.fd-search input{width:100%;box-sizing:border-box;font-size:16px;padding:12px 14px;border:1.5px solid #e2c2ad;border-radius:12px;background:#fff;color:#1d1d1f}
+.fd-search input:focus{outline:3px solid rgba(242,101,34,.35);border-color:#F26522}
+.fd-or{font-weight:800;color:#1d1d1f;margin:16px 0 8px}
+.fd-brands{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+@media(min-width:700px){.fd-brands{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:1000px){.fd-brands{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.fd-b{display:flex;align-items:center;justify-content:center;text-align:center;min-height:52px;padding:8px 10px;border:1.5px solid #e6e6e6;border-radius:12px;background:#fff;color:#1d1d1f;font-weight:800;text-decoration:none;line-height:1.25;font-size:.95rem}
+.fd-b:hover{border-color:#F26522}
+.fd-b[aria-pressed="true"]{background:#F26522;border-color:#F26522;color:#fff}
+.fd-p{margin-top:18px}
+.fd-js .fd-p{display:none}
+.fd-js .fd-p.on{display:block}
+.fd-js.fd-searching .fd-p{display:none!important}
+.fd-js.fd-searching .fd-p.hit{display:block!important}
+.fd-p h3{margin:0 0 2px;font-size:1.15rem;color:#1d1d1f}
+.fd-hint{margin:0 0 10px;color:#555;font-size:.92rem}
+.fd-searching .fd-hint{display:none}
+.fd-list{display:grid;grid-template-columns:1fr;gap:8px}
+@media(min-width:700px){.fd-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1000px){.fd-list{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.fd-m{border:1.5px solid #ececec;border-radius:12px;background:#fff}
+.fd-m[open]{grid-column:1/-1;border-color:#F26522;box-shadow:0 4px 16px rgba(0,0,0,.06)}
+.fd-m[hidden]{display:none}
+.fd-m summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:12px 14px;font-weight:800;color:#1d1d1f;line-height:1.3}
+.fd-m summary::-webkit-details-marker{display:none}
+.fd-m summary::after{content:"\203A";color:#F26522;font-size:1.4rem;line-height:1;transition:transform .15s}
+.fd-m[open] summary::after{transform:rotate(90deg)}
+.fd-x{padding:0 14px 14px}
+.fd-r{margin:0;color:#333;font-size:.92rem}
+.fd-rt{margin:0 0 10px;font-weight:800;color:#1a7f37}
+.fd-ex{margin:-6px 0 10px;color:#555;font-size:.85rem}
+.fd-ts{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+@media(min-width:700px){.fd-ts{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:1000px){.fd-ts{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.fd-t{display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px;height:100%;box-sizing:border-box;padding:10px 8px;border:1.5px solid #cfe9d5;background:#f4fbf5;border-radius:12px;color:#1d1d1f;text-decoration:none}
+a.fd-t:hover{border-color:#1a7f37}
+.fd-ti{display:flex;align-items:center;justify-content:center;width:100%;height:140px;font-size:2.4rem;line-height:1}
+.fd-ti img{max-width:100%;max-height:140px;width:auto;height:auto;object-fit:contain;border-radius:8px;background:#fff}
+.fd-t b{font-size:.92rem;line-height:1.3}
+.fd-t small{font-size:.8rem;color:#444;line-height:1.3}
+.fd-more{margin:12px 0 4px;color:#333;font-size:.92rem}
+.fd-x .fixall-b{justify-content:flex-start}
+.fd-go{display:inline-block;margin-top:10px;font-weight:800;color:#C24E12;text-decoration:none}
+.fd-none{margin-top:16px;background:#fff4ec;border:1.5px solid #f8c3a3;border-radius:16px;padding:14px 16px;text-align:center}
+.fd-none p{margin:0 0 6px}
+.fd-foot{margin:18px 0 0;color:#333;font-size:.95rem;text-align:center}
+.fd-nohit .fd-foot{display:none}
+.fd-n{flex:1}
+.fd-bd{font-size:.78rem;font-weight:800;border-radius:50px;padding:3px 9px;white-space:normal;text-align:right}
+.fd-bd:empty{display:none}
+.fd-bd.y{background:#eef8f0;color:#1a7f37;border:1px solid #cfe9d5}
+.fd-bd.n{background:#fff4ec;color:#C24E12;border:1px solid #f8c3a3}
+.fd-t.hl{border-color:#1a7f37;border-width:2.5px;background:#e3f5e7}
+.fd-lens.hl{background:#e3f5e7;border:2px solid #1a7f37}
+.fd-miss{margin:12px 0 4px;padding:10px 12px;background:#fff4ec;border:1.5px solid #f8c3a3;border-radius:10px;color:#333;font-size:.92rem}
+.fd-tip{margin-top:16px;padding:12px 14px;background:#f7f7f7;border-radius:12px;color:#333;text-align:center;font-weight:700}
+.fd-svc{margin-top:22px}
+.fd-g{margin:16px 0 8px;font-size:.95rem;font-weight:800;color:#C24E12;text-transform:none}
+.fd-p h3+.fd-hint+.fd-g{margin-top:4px}
+.fd-na{margin:12px 0 0;padding:10px 12px;background:#f7f7f7;border-radius:10px;color:#333;font-size:.92rem}
+.fd-list+.fd-g{margin-top:18px}
+.fd-svc h3{margin:0 0 8px;font-size:1.15rem;color:#1d1d1f}
+.fd-sl{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr;gap:8px}
+@media(min-width:700px){.fd-sl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.fd-sl a{display:flex;align-items:center;justify-content:space-between;gap:10px;height:100%;box-sizing:border-box;padding:12px 14px;border:1.5px solid #ececec;border-radius:12px;background:#fff;color:#1d1d1f;font-weight:700;text-decoration:none;line-height:1.35}
+.fd-sl a:hover{border-color:#F26522}
+.fd-sl a span{color:#F26522;font-size:1.4rem;line-height:1}
+.fd-ti.fd-ic{height:56px;font-size:2.2rem}
+.fd-lens{margin:12px 0 0;padding:10px 12px;background:#f7f7f7;border-radius:10px;color:#333;font-size:.92rem}
+@media(max-width:699px){.fd-x .fixall-b a{max-width:none;flex-basis:100%}}
 .rp-models{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:14px 0 0;padding:14px 16px;border:1.5px solid #cfe9d5;background:#eef8f0;border-radius:14px;color:#1d1d1f;font-weight:800;text-decoration:none;line-height:1.35}
 .rp-models:hover{border-color:#1a7f37}
 .rp-models .rpm-go{color:#1a7f37;font-size:1.4rem;line-height:1}
@@ -1035,6 +1091,7 @@ ul.mdl-rep.mdl-rep-pics li a{height:100%!important;flex:none;justify-content:fle
       <li class="nav-srch"><form class="srch srch-nav" role="search" onsubmit="return false"><label for="srch-nav" class="srch-l">&#128269; Search our website</label><div class="srch-row"><input id="srch-nav" type="search" placeholder="Try: cracked screen, Samsung, hours" autocomplete="off" enterkeyhint="search"></div><div class="srch-out" aria-live="polite"></div></form></li>
       <li><a href="index.html">🏠 Home</a></li>
       <li><a href="services.html">🔧 Repair Services</a></li>
+      <li><a href="brands.html#models">📱 Find Your Device</a></li>
       <li><a href="accessories.html">🛍️ Accessories &amp; Phones</a></li>
       <li><a href="review.html">⭐ Reviews</a></li>
       <li><a href="social.html">📲 Follow Us</a></li>
