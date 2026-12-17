@@ -1129,6 +1129,30 @@ a.fd-t:hover{border-color:#1a7f37}
 .rp-models{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:14px 0 0;padding:14px 16px;border:1.5px solid #cfe9d5;background:#eef8f0;border-radius:14px;color:#1d1d1f;font-weight:800;text-decoration:none;line-height:1.35}
 .rp-models:hover{border-color:#1a7f37}
 .rp-models .rpm-go{color:#1a7f37;font-size:1.4rem;line-height:1}
+/* round 41: one search bar at the top of every page (owner) */
+.srch-top{position:relative;max-width:none;margin:0;padding:6px 12px 4px;box-sizing:border-box;background:#fff}
+.srch-top .srch-row{max-width:736px;margin:0 auto}
+.srch-top .srch-l{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.srch-top .srch-row{display:flex;align-items:center;gap:0;border:2px solid #F26522;border-radius:12px;background:#fff;overflow:hidden}
+.srch-top .srch-ic{padding:0 4px 0 12px;font-size:1.05rem;line-height:1}
+.srch-top input{flex:1;min-width:0;border:0!important;outline:0;box-shadow:none!important;font-size:16px;padding:11px 8px;background:transparent;color:#1d1d1f;margin:0}
+.srch-top .srch-go{border:0;background:#F26522;color:#fff;font-weight:800;font-size:.95rem;padding:0 16px;align-self:stretch;cursor:pointer;border-radius:0}
+.srch-top .srch-go:hover{background:#d9541a}
+.srch-top:focus-within .srch-row{box-shadow:0 0 0 3px rgba(242,101,34,.25)}
+.srch-top .srch-out{display:none;position:absolute;left:max(12px,calc(50% - 368px));right:max(12px,calc(50% - 368px));top:100%;z-index:1200;background:#fff;border:1.5px solid #ececec;border-radius:12px;box-shadow:0 12px 32px rgba(0,0,0,.18);max-height:calc(100vh - 200px);overflow:auto;padding:8px;text-align:left}
+.srch-top.open .srch-out:not(:empty){display:block}
+
+/* round 42: live open / closed sign under the top search bar */
+.oc-top{display:flex;align-items:center;justify-content:center;gap:7px;margin:0;padding:3px 12px 6px;background:#fff;font-size:.82rem;line-height:1.3;color:#444!important;text-decoration:none!important;text-align:center}
+.oc-top b{font-weight:800}
+.oc-dot{width:9px;height:9px;border-radius:50%;background:#bbb;flex:0 0 auto}
+.oc-top.is-open b{color:#1a7f37}.oc-top.is-open .oc-dot{background:#1fa34a;box-shadow:0 0 0 3px rgba(31,163,74,.18)}
+.oc-top.is-closed b{color:#b42318}.oc-top.is-closed .oc-dot{background:#d92d20;box-shadow:0 0 0 3px rgba(217,45,32,.15)}
+.oc-top:hover .oc-t{text-decoration:underline}
+
+/* round 42: the header height is already added by scroll-padding, so sections only need a small gap */
+[id]{scroll-margin-top:12px}
+.srch-top .srch-tip{margin:4px 6px;font-size:.92rem;color:#333}
 </style>
 </head>
 <body>
@@ -1158,10 +1182,10 @@ a.fd-t:hover{border-color:#1a7f37}
       <span class="ham-label">Menu</span>
     </button>
   </div>
-  <div class="qbar" id="qbar"><a href="tel:3233486756">&#128222; Call</a><a href="sms:+13233486756">&#128172; Text</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Phone+ElectriK+3025+Artesia+Blvd+Torrance+CA+90504" target="_blank" rel="noopener">&#128205; Directions</a><a href="quote.html" class="q-quote">&#9993;&#65039; <span class="ql">Free </span>Quote</a></div>
+  <form class="srch srch-top" role="search" onsubmit="return false"><div class="srch-row"><span class="srch-ic" aria-hidden="true">&#128269;</span><input id="srch-top" type="search" aria-label="Search our website" placeholder="Search anything on our site" autocomplete="off" enterkeyhint="search"><button type="submit" class="srch-go">Search</button></div><div class="srch-out" aria-live="polite"></div></form><a class="oc-top" id="oc-top" href="contact.html"><span class="oc-dot" aria-hidden="true"></span><span class="oc-t">Hours: Mon&ndash;Sat 9AM&ndash;8PM &middot; Sun 10AM&ndash;6PM</span></a>
+<div class="qbar" id="qbar"><a href="tel:3233486756">&#128222; Call</a><a href="sms:+13233486756">&#128172; Text</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Phone+ElectriK+3025+Artesia+Blvd+Torrance+CA+90504" target="_blank" rel="noopener">&#128205; Directions</a><a href="quote.html" class="q-quote">&#9993;&#65039; <span class="ql">Free </span>Quote</a></div>
   <nav class="header-nav">
     <ul id="navLinks">
-      <li class="nav-srch"><form class="srch srch-nav" role="search" onsubmit="return false"><label for="srch-nav" class="srch-l">&#128269; Search our website</label><div class="srch-row"><input id="srch-nav" type="search" placeholder="Try: cracked screen, Samsung, hours" autocomplete="off" enterkeyhint="search"></div><div class="srch-out" aria-live="polite"></div></form></li>
       <li><a href="index.html">🏠 Home</a></li>
       <li><a href="services.html">🔧 Repair Services</a></li>
       <li><a href="brands.html#models">📱 Find Your Device</a></li>
@@ -1391,6 +1415,16 @@ document.querySelectorAll('a[data-sms]').forEach(function(a){if(window.peSms)a.h
 document.querySelectorAll('button[data-yt]').forEach(function(b){b.addEventListener('click',function(){var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+b.getAttribute('data-yt')+'?autoplay=1&mute=1';f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;f.title=b.getAttribute('aria-label');b.replaceWith(f)})});
 </script>
 <script id="v11pad">(function(){var hd=document.querySelector("header");if(!hd)return;var qb=document.getElementById("qbar");if(qb&&!hd.contains(qb))qb=null;var home=!!(qb&&document.getElementById("hbtns"));function fp(){var h=hd.offsetHeight;if(home)h-=qb.offsetHeight;document.body.style.paddingTop=h+"px";}fp();window.addEventListener("resize",fp);window.addEventListener("load",fp);if("ResizeObserver" in window)new ResizeObserver(fp).observe(hd);})();</script>
+<script id="pe-oc">
+(function(){var H={0:[10,18],1:[9,20],2:[9,20],3:[9,20],4:[9,20],5:[9,20],6:[9,20]},W=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+function ap(h){return (h%12||12)+' '+(h<12?'AM':'PM')}
+function now(){var p=new Intl.DateTimeFormat('en-US',{timeZone:'America/Los_Angeles',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date()),g=function(t){for(var i=0;i<p.length;i++)if(p[i].type==t)return p[i].value};return {d:W.indexOf(g('weekday')),h:(+g('hour'))%24+(+g('minute'))/60}}
+function st(){var n=now(),t=H[n.d];if(n.h>=t[0]&&n.h<t[1])return {open:1,s:'Open now',m:'Closes at '+ap(t[1])+' today'};
+if(n.h<t[0])return {open:0,s:'Closed now',m:'Opens today at '+ap(t[0])};var nx=H[(n.d+1)%7];return {open:0,s:'Closed now',m:'Opens tomorrow at '+ap(nx[0])}}
+function run(){try{var r=st(),e=document.getElementById('oc-top');if(e){e.className='oc-top '+(r.open?'is-open':'is-closed');e.querySelector('.oc-t').innerHTML='<b>'+r.s+'</b> &middot; '+r.m}
+var q=document.querySelector('#qinfo .oh');if(q)q.innerHTML='<span class="'+(r.open?'oh-open':'oh-closed')+'">'+r.s+'</span> &middot; '+r.m}catch(x){}}
+run();setInterval(run,30000);document.addEventListener('visibilitychange',function(){if(!document.hidden)run()});})();
+</script>
 <script src="site-search.js" defer></script>
 </body>
 </html>

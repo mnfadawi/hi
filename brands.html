@@ -1200,6 +1200,30 @@ a.fd-t:hover{border-color:#1a7f37}
 .rp-models{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:14px 0 0;padding:14px 16px;border:1.5px solid #cfe9d5;background:#eef8f0;border-radius:14px;color:#1d1d1f;font-weight:800;text-decoration:none;line-height:1.35}
 .rp-models:hover{border-color:#1a7f37}
 .rp-models .rpm-go{color:#1a7f37;font-size:1.4rem;line-height:1}
+/* round 41: one search bar at the top of every page (owner) */
+.srch-top{position:relative;max-width:none;margin:0;padding:6px 12px 4px;box-sizing:border-box;background:#fff}
+.srch-top .srch-row{max-width:736px;margin:0 auto}
+.srch-top .srch-l{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.srch-top .srch-row{display:flex;align-items:center;gap:0;border:2px solid #F26522;border-radius:12px;background:#fff;overflow:hidden}
+.srch-top .srch-ic{padding:0 4px 0 12px;font-size:1.05rem;line-height:1}
+.srch-top input{flex:1;min-width:0;border:0!important;outline:0;box-shadow:none!important;font-size:16px;padding:11px 8px;background:transparent;color:#1d1d1f;margin:0}
+.srch-top .srch-go{border:0;background:#F26522;color:#fff;font-weight:800;font-size:.95rem;padding:0 16px;align-self:stretch;cursor:pointer;border-radius:0}
+.srch-top .srch-go:hover{background:#d9541a}
+.srch-top:focus-within .srch-row{box-shadow:0 0 0 3px rgba(242,101,34,.25)}
+.srch-top .srch-out{display:none;position:absolute;left:max(12px,calc(50% - 368px));right:max(12px,calc(50% - 368px));top:100%;z-index:1200;background:#fff;border:1.5px solid #ececec;border-radius:12px;box-shadow:0 12px 32px rgba(0,0,0,.18);max-height:calc(100vh - 200px);overflow:auto;padding:8px;text-align:left}
+.srch-top.open .srch-out:not(:empty){display:block}
+
+/* round 42: live open / closed sign under the top search bar */
+.oc-top{display:flex;align-items:center;justify-content:center;gap:7px;margin:0;padding:3px 12px 6px;background:#fff;font-size:.82rem;line-height:1.3;color:#444!important;text-decoration:none!important;text-align:center}
+.oc-top b{font-weight:800}
+.oc-dot{width:9px;height:9px;border-radius:50%;background:#bbb;flex:0 0 auto}
+.oc-top.is-open b{color:#1a7f37}.oc-top.is-open .oc-dot{background:#1fa34a;box-shadow:0 0 0 3px rgba(31,163,74,.18)}
+.oc-top.is-closed b{color:#b42318}.oc-top.is-closed .oc-dot{background:#d92d20;box-shadow:0 0 0 3px rgba(217,45,32,.15)}
+.oc-top:hover .oc-t{text-decoration:underline}
+
+/* round 42: the header height is already added by scroll-padding, so sections only need a small gap */
+[id]{scroll-margin-top:12px}
+.srch-top .srch-tip{margin:4px 6px;font-size:.92rem;color:#333}
 </style>
 </head>
 <body>
@@ -1230,10 +1254,10 @@ a.fd-t:hover{border-color:#1a7f37}
       <span class="ham-label">Menu</span>
     </button>
   </div>
-  <div class="qbar" id="qbar"><a href="tel:3233486756">&#128222; Call</a><a href="sms:+13233486756">&#128172; Text</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Phone+ElectriK+3025+Artesia+Blvd+Torrance+CA+90504" target="_blank" rel="noopener">&#128205; Directions</a><a href="quote.html" class="q-quote">&#9993;&#65039; <span class="ql">Free </span>Quote</a></div>
+  <form class="srch srch-top" role="search" onsubmit="return false"><div class="srch-row"><span class="srch-ic" aria-hidden="true">&#128269;</span><input id="srch-top" type="search" aria-label="Search our website" placeholder="Search anything on our site" autocomplete="off" enterkeyhint="search"><button type="submit" class="srch-go">Search</button></div><div class="srch-out" aria-live="polite"></div></form><a class="oc-top" id="oc-top" href="contact.html"><span class="oc-dot" aria-hidden="true"></span><span class="oc-t">Hours: Mon&ndash;Sat 9AM&ndash;8PM &middot; Sun 10AM&ndash;6PM</span></a>
+<div class="qbar" id="qbar"><a href="tel:3233486756">&#128222; Call</a><a href="sms:+13233486756">&#128172; Text</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Phone+ElectriK+3025+Artesia+Blvd+Torrance+CA+90504" target="_blank" rel="noopener">&#128205; Directions</a><a href="quote.html" class="q-quote">&#9993;&#65039; <span class="ql">Free </span>Quote</a></div>
   <nav class="header-nav">
     <ul id="navLinks">
-      <li class="nav-srch"><form class="srch srch-nav" role="search" onsubmit="return false"><label for="srch-nav" class="srch-l">&#128269; Search our website</label><div class="srch-row"><input id="srch-nav" type="search" placeholder="Try: cracked screen, Samsung, hours" autocomplete="off" enterkeyhint="search"></div><div class="srch-out" aria-live="polite"></div></form></li>
       <li><a href="index.html">🏠 Home</a></li>
       <li><a href="services.html" class="active">🔧 Repair Services</a></li>
       <li><a href="brands.html#models">📱 Find Your Device</a></li>
@@ -1688,8 +1712,8 @@ a.fd-t:hover{border-color:#1a7f37}
 <div class="fd-svc"><h3>More repairs on our list</h3><ul class="fd-sl"><li><a href="diagnostic.html">Diagnosis: phone stuck on the Apple logo (looping), frozen screen, black screen or liquid damage<span aria-hidden="true">&rsaquo;</span></a></li><li><a href="diagnostic.html">Diagnosis: laptop, iPad or tablet that is black, frozen or won&rsquo;t turn on<span aria-hidden="true">&rsaquo;</span></a></li><li><a href="laptop-repair.html">Laptop diagnosis<span aria-hidden="true">&rsaquo;</span></a></li><li><a href="services.html#reset">Phone reset (all information will be deleted)<span aria-hidden="true">&rsaquo;</span></a></li><li><a href="services.html#reset">Laptop and desktop factory reset (wipes everything)<span aria-hidden="true">&rsaquo;</span></a></li><li><a href="charging-port-repair.html">Charging port repair and cleaning, without replacing the port<span aria-hidden="true">&rsaquo;</span></a></li><li><a href="services.html#camera">iPhone camera lens glass, one lens at a time (iPhone 6, 7, 8, X, 11, 12 and newer)<span aria-hidden="true">&rsaquo;</span></a></li><li><a href="playstation-repair.html">PS5 HDMI port<span aria-hidden="true">&rsaquo;</span></a></li></ul></div>
 <p class="fd-foot"><b>This is not a full list.</b> It shows the devices and repairs we do most and have on record. Don&rsquo;t see your device or repair? Give us a call or stop by our store. We&rsquo;ll check if we can repair it, if we have the part, or if we can order it for you. We will be more than happy to assist you.</p>
 </div></div></section>
-<script>(function(){var FDW={"screen": "S", "screens": "S", "cracked": "S", "crack": "S", "touch": "S", "digitizer": "S", "display": "L", "lcd": "L", "battery": "1", "batteries": "1", "drains": "1", "draining": "1", "charging": "2", "charge": "2", "charger": "2", "charges": "2", "port": "2", "housing": "4", "frame": "4", "body": "4", "speaker": "7", "speakers": "7", "sound": "7", "audio": "7", "earpiece": "7", "ear": "7", "loudspeaker": "7", "hear": "7", "home": "8", "button": "8", "camera": "C", "cameras": "C", "cam": "C", "lens": "a", "back": "B", "rear": "R", "front": "F", "selfie": "F", "glass": "G"},FDS=["repair", "repairs", "replace", "replacement", "replaced", "fix", "fixed", "fixing", "broken", "broke", "my", "the", "a", "an", "for", "not", "working", "work", "wont", "won", "t", "doesn", "does", "do", "you", "is", "it", "on", "of", "and", "need", "change", "new", "issue", "problem", "problems", "can", "with", "have", "has", "get", "done", "phone", "phones", "cell", "cellphone"],FDL={"0": "Screen replacement", "1": "Battery replacement", "2": "Charging port", "3": "Back glass replacement", "4": "Housing (frame) replacement", "5": "Back camera replacement", "6": "Front camera replacement", "7": "Top or bottom speaker replacement", "8": "Home button replacement", "9": "LCD (display) replacement", "a": "Camera lens glass (one lens at a time)"};
-function fdNrm(s){return (s||'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim()}
+<script>(function(){var FDW={"screen": "S", "screens": "S", "cracked": "S", "crack": "S", "touch": "S", "digitizer": "S", "display": "L", "lcd": "L", "battery": "1", "batteries": "1", "drains": "1", "draining": "1", "charging": "2", "charge": "2", "charger": "2", "charges": "2", "port": "2", "housing": "4", "frame": "4", "body": "4", "speaker": "7", "speakers": "7", "sound": "7", "audio": "7", "earpiece": "7", "ear": "7", "loudspeaker": "7", "hear": "7", "home": "8", "button": "8", "camera": "C", "cameras": "C", "cam": "C", "lens": "a", "back": "B", "rear": "R", "front": "F", "selfie": "F", "glass": "G"},FDS=["repair", "repairs", "replace", "replacement", "replaced", "fix", "fixed", "fixing", "broken", "broke", "my", "the", "a", "an", "for", "not", "working", "work", "wont", "won", "t", "doesn", "does", "do", "you", "is", "it", "on", "of", "and", "need", "change", "new", "issue", "problem", "problems", "can", "with", "have", "has", "get", "done", "phone", "phones", "cell", "cellphone", "gen", "generation"],FDL={"0": "Screen replacement", "1": "Battery replacement", "2": "Charging port", "3": "Back glass replacement", "4": "Housing (frame) replacement", "5": "Back camera replacement", "6": "Front camera replacement", "7": "Top or bottom speaker replacement", "8": "Home button replacement", "9": "LCD (display) replacement", "a": "Camera lens glass (one lens at a time)"};
+function fdNrm(s){return (s||'').toLowerCase().replace(/(\d)\.(\d)/g,function(m,x,y){return x+'p'+y}).replace(/[^a-z0-9]+/g,' ').replace(/\b(\d+)(?:st|nd|rd|th)\b/g,function(m,d){return d}).trim()}
 function fdParse(q){var t=fdNrm(q).split(' ').filter(Boolean),k={},d=[],g=[];
  t.forEach(function(w){var c=FDW[w];if(c)k[c]=1;else if(FDS.indexOf(w)<0)d.push(w)});
  if(k.a)g.push('a');
@@ -1699,7 +1723,7 @@ function fdParse(q){var t=fdNrm(q).split(' ').filter(Boolean),k={},d=[],g=[];
  return {d:d,g:g}}
 function fdHas(r,grp){for(var i=0;i<grp.length;i++)if(r.indexOf(grp.charAt(i))>=0)return true;return false}
 function fdLab(r,grp){for(var i=0;i<grp.length;i++){var c=grp.charAt(i);if(r.indexOf(c)>=0)return FDL[c]}return FDL[grp.charAt(0)]}
-function fdDev(d,txt){var s=' '+txt+' ';return d.length>0&&d.every(function(w){var i=-1,n;while((i=s.indexOf(' '+w,i+1))>=0){n=s.charAt(i+1+w.length);if(!(/\d$/.test(w)&&/\d/.test(n)))return true}return false})}var fd=document.getElementById('fd');if(!fd)return;fd.classList.add('fd-js');
+function fdDev(d,txt,st){var s=' '+txt+' ';return d.length>0&&d.every(function(w){var i=-1,n;while((i=s.indexOf(' '+w,i+1))>=0){n=s.charAt(i+1+w.length);if(/\d$/.test(w)?(st?n==' ':!/\d/.test(n)):true)return true}return false})}var fd=document.getElementById('fd');if(!fd)return;fd.classList.add('fd-js');
 var REP=[["Screen replacement", "screen-repair.html", "&#128241;", "images/devices/screen-replacement.jpg"], ["Battery replacement", "battery-replacement.html", "&#128267;", "images/devices/battery.webp"], ["Charging port", "charging-port-repair.html", "&#128268;", "images/devices/charging-port.jpg"], ["Back glass replacement", "back-glass-repair.html", "&#128306;", "images/devices/back-glass.webp"], ["Housing (frame) replacement", "", "&#128736;&#65039;", ""], ["Back camera replacement", "services.html#camera", "&#128247;", "images/devices/back-camera.jpg"], ["Front camera replacement", "services.html#camera", "&#129331;", "images/devices/front-camera.jpg"], ["Top or bottom speaker replacement", "services.html#speaker", "&#128266;", "images/devices/speakers.jpg"], ["Home button replacement", "services.html#home-button", "&#128280;", "images/devices/home-button.jpg"], ["LCD (display) replacement", "ipad-repair.html", "&#128421;&#65039;", ""]],LENS="Only the outside camera lens glass cracked and the camera still works? We don&rsquo;t replace the camera. We replace just the cracked lens, one lens at a time.",NAL={"1": "Battery", "2": "Charging port", "3": "Back glass", "4": "Housing", "5": "Back camera", "6": "Front camera", "7": "Speaker", "8": "Home button"},q=document.getElementById('fd-q'),none=fd.querySelector('.fd-none'),tip=fd.querySelector('.fd-tip'),bs=fd.querySelectorAll('.fd-b'),ps=fd.querySelectorAll('.fd-p'),cur='',P={d:[],g:[]};
 function esc(s){return s.replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function pick(k,scroll){cur=k;q.value='';filter();
@@ -1918,6 +1942,16 @@ document.querySelectorAll('a[data-sms]').forEach(function(a){if(window.peSms)a.h
 document.querySelectorAll('button[data-yt]').forEach(function(b){b.addEventListener('click',function(){var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+b.getAttribute('data-yt')+'?autoplay=1&mute=1';f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;f.title=b.getAttribute('aria-label');b.replaceWith(f)})});
 </script>
 <script id="v11pad">(function(){var hd=document.querySelector("header");if(!hd)return;var qb=document.getElementById("qbar");if(qb&&!hd.contains(qb))qb=null;var home=!!(qb&&document.getElementById("hbtns"));function fp(){var h=hd.offsetHeight;if(home)h-=qb.offsetHeight;document.body.style.paddingTop=h+"px";}fp();window.addEventListener("resize",fp);window.addEventListener("load",fp);if("ResizeObserver" in window)new ResizeObserver(fp).observe(hd);})();</script>
+<script id="pe-oc">
+(function(){var H={0:[10,18],1:[9,20],2:[9,20],3:[9,20],4:[9,20],5:[9,20],6:[9,20]},W=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+function ap(h){return (h%12||12)+' '+(h<12?'AM':'PM')}
+function now(){var p=new Intl.DateTimeFormat('en-US',{timeZone:'America/Los_Angeles',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date()),g=function(t){for(var i=0;i<p.length;i++)if(p[i].type==t)return p[i].value};return {d:W.indexOf(g('weekday')),h:(+g('hour'))%24+(+g('minute'))/60}}
+function st(){var n=now(),t=H[n.d];if(n.h>=t[0]&&n.h<t[1])return {open:1,s:'Open now',m:'Closes at '+ap(t[1])+' today'};
+if(n.h<t[0])return {open:0,s:'Closed now',m:'Opens today at '+ap(t[0])};var nx=H[(n.d+1)%7];return {open:0,s:'Closed now',m:'Opens tomorrow at '+ap(nx[0])}}
+function run(){try{var r=st(),e=document.getElementById('oc-top');if(e){e.className='oc-top '+(r.open?'is-open':'is-closed');e.querySelector('.oc-t').innerHTML='<b>'+r.s+'</b> &middot; '+r.m}
+var q=document.querySelector('#qinfo .oh');if(q)q.innerHTML='<span class="'+(r.open?'oh-open':'oh-closed')+'">'+r.s+'</span> &middot; '+r.m}catch(x){}}
+run();setInterval(run,30000);document.addEventListener('visibilitychange',function(){if(!document.hidden)run()});})();
+</script>
 <script src="site-search.js" defer></script>
 </body>
 </html>
