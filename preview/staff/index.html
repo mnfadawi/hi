@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phone ElectriK staff page preview</title>
+<meta name="claude:search" content="A preview of a view-only staff page for a phone repair shop app with sample data. Shows customers who could not be reached, devices ready and waiting with amount due and notification status, devices still in the shop with private staff notes, and a notification log. Orange and black branding, like an admin dashboard or front-desk board.">
+<style>
+:root{color-scheme:light dark;--o:#F26522;--o2:#E05818;--dk:#111111;
+--bg:light-dark(#f4f4f4,#0b0b0b);--card:light-dark(#fff,#1a1a1a);--ink:light-dark(#111,#f2f2f2);
+--mut:light-dark(#555,#a9a9a9);--line:light-dark(#e3e3e3,#2c2c2c);--soft:light-dark(#fff3e0,#2a1a10);
+--ok:light-dark(#1b7a3a,#5fd38a);--okbg:light-dark(#e6f5ec,#12301d);--bad:light-dark(#b42318,#ff8a80);--badbg:light-dark(#fdecea,#3a1512);--warn:light-dark(#8a5a00,#ffcf6b);--warnbg:light-dark(#fff6dc,#33270a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 'Segoe UI',system-ui,-apple-system,sans-serif;overflow-x:clip}
+.pv{background:#2b2b2b;color:#ddd;font-size:13px;padding:6px 16px}.pv b{color:var(--o)}
+header{background:var(--dk);color:#fff;padding:10px 16px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header img{height:40px;width:auto}
+header .t{font-weight:800;font-size:20px;flex:1}
+header .who{font-size:14px;color:#ccc}
+header button{font:inherit;font-size:14px;background:none;color:#fff;border:1px solid #555;border-radius:10px;min-height:40px;padding:0 12px;cursor:pointer}
+.wrap{max-width:1240px;margin:0 auto;padding:16px;display:flex;flex-direction:column;gap:16px}
+.health{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px;color:var(--mut)}
+.health span::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:#3ad16b;margin-right:6px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}
+.kpi{background:var(--card);border-radius:16px;padding:16px;box-shadow:0 0 0 1px var(--line)}
+.kpi b{display:block;font-size:40px;line-height:1;font-weight:800}
+.kpi span{font-size:15px;color:var(--mut)}
+.kpi.alert{background:var(--badbg);box-shadow:0 0 0 1.5px var(--bad)}.kpi.alert b{color:var(--bad)}
+.kpi.rd b{color:var(--ok)}
+.search{display:flex;gap:10px}
+.search input{flex:1;font:inherit;font-size:16px;padding:12px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);min-height:48px}
+.search input:focus{outline:3px solid var(--o);outline-offset:1px}
+section{background:var(--card);border-radius:16px;box-shadow:0 0 0 1px var(--line);overflow:hidden}
+section h2{margin:0;padding:14px 16px;font-size:18px;display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--line)}
+section h2 small{font-weight:600;font-size:14px;color:var(--mut)}
+section.alert h2{background:var(--badbg);color:var(--bad)}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:start;font-size:13px;color:var(--mut);font-weight:600;padding:10px 16px;border-bottom:1px solid var(--line);white-space:nowrap}
+td{padding:12px 16px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+tbody tr{cursor:pointer}tbody tr:hover{background:var(--soft)}
+td b{display:block}td .s{display:block;font-size:13px;color:var(--mut)}
+[hidden]{display:none!important}
+@media(max-width:600px){header .who{display:none}}
+.pill{display:inline-block;font-size:13px;font-weight:700;padding:2px 10px;border-radius:99px;white-space:nowrap}
+.ok{background:var(--okbg);color:var(--ok)}.no{background:var(--warnbg);color:var(--warn)}.bad{background:var(--badbg);color:var(--bad)}
+.note{font-size:14px;background:var(--soft);border-radius:8px;padding:6px 10px;margin-top:6px}
+.note::before{content:"Staff only · ";font-weight:700;color:var(--o2)}
+.empty{padding:16px;color:var(--mut)}
+dialog{border:0;border-radius:18px;padding:0;max-width:560px;width:calc(100% - 24px);background:var(--card);color:var(--ink);box-shadow:0 20px 60px #0006}
+dialog::backdrop{background:#0008}
+dialog .h{background:var(--dk);color:#fff;padding:14px 16px;display:flex;justify-content:space-between;align-items:center}
+dialog .h b{font-size:18px}
+dialog .h button{font:inherit;background:none;border:1px solid #555;color:#fff;border-radius:10px;min-height:40px;padding:0 12px;cursor:pointer}
+dialog .b{padding:16px;display:flex;flex-direction:column;gap:12px;max-height:75vh;overflow:auto}
+dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:6px 16px}dt{color:var(--mut);font-size:14px}dd{margin:0;font-weight:600;text-align:end}
+h3{margin:4px 0 0;font-size:16px}
+.ro{font-size:13px;color:var(--mut);text-align:center}
+button:focus-visible,tr:focus-visible{outline:3px solid var(--o);outline-offset:-3px}
+.signin{max-width:420px;margin:40px auto;background:var(--card);border-radius:18px;padding:20px;box-shadow:0 0 0 1px var(--line);display:flex;flex-direction:column;gap:12px}
+.signin input{font:inherit;font-size:18px;padding:12px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink)}
+.btn{font:inherit;font-weight:700;font-size:17px;min-height:52px;border-radius:14px;border:0;background:var(--o);color:#fff;cursor:pointer}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 16px;padding-inline-start:calc(16px + 8em);text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut);font-size:13px}.stack td:empty{display:none}.stack tr{border-bottom:1px solid var(--line)}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head>
+<body>
+<div class="pv"><b>Preview</b> · sample data, not real customers · view only: staff still make every change in RepairDesk</div>
+<header><img src="icon-192.png" alt="" width="40" height="40"><span class="t">Phone ElectriK · Staff</span><span class="who" id="who">Signed in as info@phoneelectrik.com</span><button id="out">Sign out</button></header>
+<div id="signin" class="signin" hidden>
+  <h2 style="margin:0">Staff sign-in</h2><p style="margin:0;color:var(--mut)">Only info@phoneelectrik.com can sign in. We email a 6-digit code.</p>
+  <label for="sem" style="font-weight:600">Email</label><input id="sem" type="email" value="info@phoneelectrik.com" autocomplete="email">
+  <button class="btn" id="sbtn">Email me a code</button><p class="ro">Preview: tap to sign back in.</p>
+</div>
+<div class="wrap" id="main">
+  <div class="health" aria-label="App health"><span>RepairDesk checked 1 min ago</span><span>Email working</span><span>Push working</span></div>
+  <div class="kpis" id="kpis"></div>
+  <div class="search"><input id="q" type="search" placeholder="Search name, phone, email or ticket #" aria-label="Search"></div>
+  <section class="alert"><h2>Not reached: please call or text <small id="nrC"></small></h2><div class="scroll"><table class="stack"><thead><tr><th>Customer</th><th>Phone</th><th>Device</th><th>Ready since</th><th>Why</th></tr></thead><tbody id="nr"></tbody></table></div></section>
+  <section><h2>Ready and waiting <small id="rdC"></small></h2><div class="scroll"><table class="stack"><thead><tr><th>Customer</th><th>Device</th><th>Ready since</th><th>Payment</th><th>Told by</th><th>2-day reminder</th></tr></thead><tbody id="rd"></tbody></table></div></section>
+  <section><h2>In the shop, not ready <small id="ipC"></small></h2><div class="scroll"><table class="stack"><thead><tr><th>Customer</th><th>Device / repair</th><th>RepairDesk status</th><th>Checked in</th></tr></thead><tbody id="ip"></tbody></table></div></section>
+  <section><h2>Notifications sent today</h2><div class="scroll"><table class="stack"><thead><tr><th>Time</th><th>Customer</th><th>Message</th><th>Sent by</th></tr></thead><tbody id="lg"></tbody></table></div></section>
+  <p class="ro">View only. To change a ticket, use RepairDesk. Staff notes show only on this staff page, never to customers.</p>
+</div>
+<dialog id="dlg"><div class="h"><b id="dT"></b><button id="dX">Close</button></div><div class="b" id="dB"></div></dialog>
+<script>
+{
+const C=[
+ {tk:'T-10482',n:'Maria Garcia',ph:'(310) 555-1234',em:'maria@example.com',dev:'iPhone 14 Pro',rep:'Screen replacement',st:'Ready - Not Paid',due:244.98,total:244.98,ready:'Today 10:42 AM',readyD:0,email:true,push:true,inAt:'Dec 18, 3:42 PM',note:'Gave 10% off. Back camera ring slightly bent before repair.',ck:[['Turns on','Yes'],['Charges','Yes'],['Screen cracked','Yes'],['Back cracked','No'],['Water damage','No'],['Is this phone on the device?','Yes']]},
+ {tk:'T-10477',n:'Kevin Tran',ph:'(424) 555-0199',em:'',dev:'Galaxy S23 Ultra',rep:'Back glass replacement',st:'Ready - Paid',due:0,total:129.99,ready:'Today 11:15 AM',readyD:0,email:false,push:false,inAt:'Dec 19, 1:10 PM',note:'Paid in full at drop-off.',ck:[['Turns on','Yes'],['Charges','Yes'],['Screen cracked','No'],['Back cracked','Yes'],['Water damage','No'],['Is this phone on the device?','No']]},
+ {tk:'T-10466',n:'Ana Núñez',ph:'(310) 555-7777',em:'',dev:'iPad 9th gen',rep:'Glass replacement',st:'Ready - Not Paid',due:119.99,total:119.99,ready:'Dec 19, 4:30 PM',readyD:2,email:false,push:false,inAt:'Dec 17, 11:02 AM',note:'',ck:[['Turns on','Yes'],['Charges','Yes'],['Screen cracked','Yes'],['Back cracked','No'],['Water damage','No'],['Is this phone on the device?','No phone number']]},
+ {tk:'T-10459',n:'James O’Neil',ph:'(424) 555-9876',em:'james@example.com',dev:'iPhone 13',rep:'Battery replacement',st:'Ready - Paid',due:0,total:89.99,ready:'Dec 18, 5:05 PM',readyD:3,email:true,push:false,inAt:'Dec 18, 2:15 PM',reminder:'Sent Dec 20, 9:01 AM',note:'',ck:[['Turns on','Yes'],['Charges','Yes'],['Screen cracked','No'],['Back cracked','No'],['Water damage','No'],['Is this phone on the device?','No']]},
+ {tk:'T-10490',n:'Sofia Reyes',ph:'(310) 555-4410',em:'sofia@example.com',dev:'Pixel 8',rep:'Charging port repair',st:'Paid - Waiting for Part',due:0,total:79.99,inAt:'Dec 20, 10:20 AM',note:'Part ordered from supplier, arriving Wed.',ck:[['Turns on','Yes'],['Charges','No'],['Screen cracked','No'],['Back cracked','No'],['Water damage','No'],['Is this phone on the device?','Yes']]},
+ {tk:'T-10493',n:'David Kim',ph:'(310) 555-3021',em:'david@example.com',dev:'MacBook Air M1',rep:'Keyboard replacement',st:'In Progress',due:249,total:249,inAt:'Dec 21, 9:40 AM',note:'Customer will pay at pickup. Check trackpad too.',ck:[['Turns on','Yes'],['Charges','Yes'],['Screen cracked','No'],['Back cracked','No'],['Water damage','Yes'],['Is this phone on the device?','No phone number']]}];
+const LOG=[['11:15 AM','T-10477','Kevin Tran','Ready','Not reached (no email, no app)'],['10:42 AM','T-10482','Maria Garcia','Ready','Email + push']];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id),money=n=>'$'+n.toFixed(2);
+const ready=c=>/^Ready/.test(c.st),reached=c=>c.email||c.push;
+const pay=c=>c.due?`<span class="pill no">Due ${money(c.due)}</span>`:'<span class="pill ok">Paid</span>';
+const told=c=>reached(c)?[c.email&&'Email',c.push&&'Push'].filter(Boolean).join(' + '):'<span class="pill bad">Not reached</span>';
+const who=c=>`<b>${esc(c.n)}</b><span class="s">${esc(c.tk)}</span>`;
+function draw(){
+  const q=$('q').value.trim().toLowerCase().replace(/[^a-z0-9@.]/g,'');
+  const L=C.filter(c=>!q||[c.n,c.ph,c.em,c.tk].join(' ').toLowerCase().replace(/[^a-z0-9@.]/g,'').includes(q));
+  const R=L.filter(ready),NR=R.filter(c=>!reached(c)),IP=L.filter(c=>!ready(c));
+  $('kpis').innerHTML=`<div class="kpi alert"><b>${C.filter(c=>ready(c)&&!reached(c)).length}</b><span>Not reached: call or text</span></div><div class="kpi rd"><b>${C.filter(ready).length}</b><span>Ready and waiting</span></div><div class="kpi"><b>${C.filter(c=>!ready(c)).length}</b><span>In the shop, not ready</span></div><div class="kpi"><b>${LOG.length}</b><span>Notifications today</span></div>`;
+  const row=(c,cells)=>`<tr tabindex="0" data-tk="${esc(c.tk)}">${cells.map(x=>`<td>${x}</td>`).join('')}</tr>`;
+  $('nr').innerHTML=NR.map(c=>row(c,[who(c),`<b>${esc(c.ph)}</b>`,esc(c.dev),esc(c.ready),'No email on file and no app'])).join('')||'<tr><td colspan="5" class="empty">Everyone was reached.</td></tr>';
+  $('rd').innerHTML=R.map(c=>row(c,[who(c),`<b>${esc(c.dev)}</b><span class="s">${esc(c.rep)}</span>`,`${esc(c.ready)}<span class="s">${c.readyD?c.readyD+' day'+(c.readyD>1?'s':'')+' waiting':'Today'}</span>`,pay(c),told(c),c.reminder?esc(c.reminder):reached(c)?(c.readyD>=2?'Goes out next open hour':`In ${2-c.readyD} day${2-c.readyD>1?'s':''}`):'—'])).join('')||'<tr><td colspan="6" class="empty">None.</td></tr>';
+  $('ip').innerHTML=IP.map(c=>row(c,[who(c),`<b>${esc(c.dev)}</b><span class="s">${esc(c.rep)}</span>${c.note?`<div class="note">${esc(c.note)}</div>`:''}`,esc(c.st),esc(c.inAt)])).join('')||'<tr><td colspan="4" class="empty">None.</td></tr>';
+  $('lg').innerHTML=LOG.map(l=>`<tr data-tk="${l[1]}" tabindex="0"><td>${l[0]}</td><td><b>${esc(l[2])}</b><span class="s">${l[1]}</span></td><td>${l[3]}</td><td>${/Not/.test(l[4])?`<span class="pill bad">${l[4]}</span>`:l[4]}</td></tr>`).join('');
+  $('nrC').textContent=`(${NR.length})`;$('rdC').textContent=`(${R.length})`;$('ipC').textContent=`(${IP.length})`;
+}
+function open(tk){const c=C.find(x=>x.tk===tk);if(!c)return;
+  $('dT').textContent=`${c.tk} · ${c.n}`;
+  $('dB').innerHTML=`<dl><dt>Phone</dt><dd>${esc(c.ph)}</dd><dt>Email</dt><dd>${esc(c.em||'None on file')}</dd><dt>Device</dt><dd>${esc(c.dev)}</dd><dt>Repair</dt><dd>${esc(c.rep)}</dd><dt>RepairDesk status</dt><dd>${esc(c.st)}</dd><dt>Checked in</dt><dd>${esc(c.inAt)}</dd><dt>Total</dt><dd>${money(c.total)}</dd><dt>Balance due</dt><dd>${c.due?money(c.due):'$0.00 (paid)'}</dd>${ready(c)?`<dt>Told by</dt><dd>${told(c)}</dd>`:''}</dl>
+   ${c.note?`<div class="note">${esc(c.note)}</div>`:''}
+   <h3>Check-in answers</h3><dl>${c.ck.map(a=>`<dt>${esc(a[0])}</dt><dd>${esc(a[1])}</dd>`).join('')}</dl>
+   <p class="ro">View only. To change anything, open ticket ${esc(c.tk)} in RepairDesk.</p>`;
+  $('dlg').showModal();}
+document.addEventListener('click',e=>{const r=e.target.closest('tr[data-tk]');if(r)open(r.dataset.tk)});
+document.addEventListener('keydown',e=>{const r=e.target.closest?.('tr[data-tk]');if(r&&(e.key==='Enter'||e.key===' ')){e.preventDefault();open(r.dataset.tk)}});
+$('dX').addEventListener('click',()=>$('dlg').close());
+$('q').addEventListener('input',draw);
+$('out').addEventListener('click',()=>{$('main').hidden=true;$('signin').hidden=false;$('who').hidden=true;$('out').hidden=true});
+$('sbtn').addEventListener('click',()=>{$('main').hidden=false;$('signin').hidden=true;$('who').hidden=false;$('out').hidden=false});
+draw();
+}
+</script>
+</body>
+</html>
