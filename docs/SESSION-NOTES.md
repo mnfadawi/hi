@@ -3,7 +3,7 @@
 ## 2026-12-21: Phone ElectriK customer app
 
 **Done**
-- Repo: app project lives in mnfadawi/Moe (public; owner wants private). Upload is blocked until the Claude GitHub App has access to Moe.
+- Repo: app project saved in mnfadawi/hi on branch `claude/phone-electrik-app` (public repo, own branch; the website main branch is untouched). Moe and claude-memory are blocked until the Claude GitHub App has access.
 - Brand: matches phoneelectrik.com.
   - Colors: #F26522 and #111111. Fonts: built-in system font. Name: "Phone ElectriK".
   - Banner: IMG_0311. Icon: orange PE on black.
