@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phone ElectriK app preview</title>
+<meta name="claude:search" content="A clickable phone-sized preview of a repair shop customer app with sample data. Tap through the home screen, repair status check, one-time-code sign-in, account with current repairs, history, receipts and check-in answers, plus a sample ready-for-pickup push notification and email. Orange and black branding, like a repair tracker or order status app.">
+<meta name="theme-color" content="#111111">
+<style>
+:root{color-scheme:light dark;--o:#F26522;--o2:#E05818;--dk:#111111;
+--bg:light-dark(#f4f4f4,#0b0b0b);--card:light-dark(#fff,#1a1a1a);--ink:light-dark(#111,#f2f2f2);
+--mut:light-dark(#555,#a9a9a9);--line:light-dark(#e3e3e3,#2c2c2c);--soft:light-dark(#fff3e0,#2a1a10);
+--ok:light-dark(#1b7a3a,#5fd38a);--okbg:light-dark(#e6f5ec,#12301d);--warn:light-dark(#8a5a00,#ffcf6b);--warnbg:light-dark(#fff6dc,#33270a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 'Segoe UI',system-ui,-apple-system,sans-serif;overflow-x:clip}
+.app{max-width:480px;margin:0 auto;min-height:100vh;background:var(--bg);display:flex;flex-direction:column}
+@media(min-width:520px){body{background:light-dark(#d9d9d9,#000)}.app{box-shadow:0 0 0 1px var(--line),0 10px 40px #0003}}
+.pv{background:#2b2b2b;color:#ddd;font-size:13px;padding:6px 12px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.pv b{color:var(--o)}
+.pv select{font:inherit;font-size:13px;background:#111;color:#fff;border:1px solid #555;border-radius:6px;padding:4px 6px;margin-inline-start:auto}
+header{background:var(--dk);color:#fff;display:flex;align-items:center;gap:8px;padding:10px 12px;min-height:56px;position:sticky;top:0;z-index:5}
+header button{background:none;border:0;color:#fff;font:inherit;font-size:16px;min-height:44px;padding:0 8px;cursor:pointer;border-radius:8px}
+header .t{font-weight:700;font-size:18px;flex:1}
+header img{height:36px;width:auto}
+main{flex:1;padding:16px;display:flex;flex-direction:column;gap:14px}
+.hero{background:#000;margin:-16px -16px 0;display:flex;flex-direction:column;align-items:center;padding:0 0 16px}
+.hero .bn{width:100%;max-width:420px;aspect-ratio:531/290;overflow:hidden}.hero .bn img{width:100%;height:100%;object-fit:cover;object-position:center 46%;transform:scale(1.08)}
+.sign{display:inline-flex;align-items:center;gap:8px;color:#fff;font-size:15px}
+.dot{width:10px;height:10px;border-radius:50%;background:#3ad16b;box-shadow:0 0 0 4px #3ad16b33}
+.dot.c{background:#e5484d;box-shadow:0 0 0 4px #e5484d33}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.big{display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;gap:6px;min-height:112px;padding:16px;border-radius:16px;border:0;font:inherit;text-align:start;cursor:pointer;background:var(--card);color:var(--ink);box-shadow:0 1px 0 var(--line),0 0 0 1px var(--line);text-decoration:none}
+.big svg{width:30px;height:30px;color:var(--o)}
+.big b{font-size:18px;line-height:1.2}
+.big span{font-size:14px;color:var(--mut)}
+.big.wide{grid-column:1/-1;min-height:88px}.big.pri{grid-column:1/-1;background:var(--o);color:#fff;min-height:120px;box-shadow:none}
+.big.pri svg,.big.pri span{color:#fff}
+.card{background:var(--card);border-radius:16px;padding:16px;box-shadow:0 0 0 1px var(--line)}
+.card h2,.card h3{margin:0 0 8px;font-size:18px;line-height:1.25}
+h1{font-size:26px;line-height:1.15;margin:4px 0 0}
+p{margin:0}
+.mut{color:var(--mut);font-size:14px}
+label{font-weight:600;font-size:15px;display:block;margin-bottom:6px}
+input{width:100%;font:inherit;font-size:18px;padding:12px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);min-height:52px}
+input:focus{outline:3px solid var(--o);outline-offset:1px;border-color:var(--o)}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:54px;border-radius:14px;border:0;font:inherit;font-weight:700;font-size:17px;cursor:pointer;background:var(--o);color:#fff;text-decoration:none}
+.btn:hover{background:var(--o2)}
+.btn.sec{background:var(--card);color:var(--ink);box-shadow:0 0 0 1.5px var(--line)}
+.btn:focus-visible,.big:focus-visible,.seg button:focus-visible,.row:focus-visible{outline:3px solid var(--o);outline-offset:2px}
+.row2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.seg{display:grid;grid-template-columns:1fr 1fr;background:var(--line);border-radius:12px;padding:4px;gap:4px}
+.seg button{min-height:44px;border:0;border-radius:9px;font:inherit;font-size:15px;font-weight:600;background:none;color:var(--mut);cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--card);color:var(--ink);box-shadow:0 1px 3px #0002}
+.err{color:#d92d20;font-size:14px;font-weight:600;min-height:20px}
+.status{border-radius:16px;padding:18px;color:#fff;background:var(--dk)}
+.status.ready{background:#1b7a3a}.status.wait{background:#8a5a00}.status.prog{background:var(--o)}.status.done{background:#444}
+.status .k{font-size:13px;opacity:.85}.status .v{font-size:26px;font-weight:800;line-height:1.15;margin-top:2px}
+.pill{display:inline-block;font-size:13px;font-weight:700;padding:3px 10px;border-radius:99px}
+.pill.ok{background:var(--okbg);color:var(--ok)}.pill.no{background:var(--warnbg);color:var(--warn)}
+.status .pill{background:#ffffff26;color:#fff;margin-top:10px}
+dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:8px 16px}
+dt{color:var(--mut);font-size:14px}dd{margin:0;font-weight:600;text-align:end}
+.steps{display:flex;flex-direction:column;gap:0;margin-top:4px}
+.st{display:grid;grid-template-columns:28px 1fr;gap:10px;align-items:start;position:relative;padding-bottom:14px}
+.st:not(:last-child)::after{content:"";position:absolute;left:13px;top:26px;bottom:0;width:2px;background:var(--line)}
+.st.on:not(:last-child)::after{background:var(--o)}
+.st i{width:28px;height:28px;border-radius:50%;border:2px solid var(--line);background:var(--card);display:grid;place-items:center;font-style:normal;font-size:14px;font-weight:800;color:#fff}
+.st.on i{background:var(--o);border-color:var(--o)}
+.st.cur b{color:var(--o)}
+.st b{font-size:15px;display:block;line-height:28px}
+.st span{font-size:13px;color:var(--mut)}
+.list{display:flex;flex-direction:column}
+.row{display:grid;grid-template-columns:1fr auto;gap:2px 12px;padding:12px 0;border:0;border-top:1px solid var(--line);background:none;color:var(--ink);font:inherit;text-align:start;cursor:pointer;width:100%}
+.row:first-child{border-top:0}
+.row b{font-size:16px}.row .r{text-align:end;font-weight:700}
+.row .s{font-size:13px;color:var(--mut)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips button{font:inherit;font-size:13px;min-height:36px;padding:0 12px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--dk);color:#fff;border-color:var(--dk)}
+.note{background:var(--soft);border-radius:12px;padding:12px 14px;font-size:14px}
+.lock{position:relative;border-radius:28px;overflow:hidden;background:linear-gradient(160deg,#2a1206,#111 45%,#3a1a08);padding:28px 14px 22px;color:#fff;text-align:center}
+.lock .tm{font-size:64px;font-weight:300;line-height:1}.lock .dt{font-size:16px;opacity:.85;margin-bottom:22px}
+.push{display:grid;grid-template-columns:38px 1fr;gap:10px;text-align:start;background:#ffffffd9;color:#111;border-radius:18px;padding:12px;backdrop-filter:blur(8px)}
+.push img{width:38px;height:38px;border-radius:9px}
+.push .h{display:flex;justify-content:space-between;font-size:13px;color:#555}
+.push b{display:block;font-size:15px}.push p{font-size:14px;line-height:1.35}
+.mail{background:#fff;color:#111;border-radius:14px;overflow:hidden;box-shadow:0 0 0 1px #ddd}
+.mail .mh{padding:12px 14px;border-bottom:1px solid #eee;font-size:13px;color:#555}
+.mail .mh b{color:#111;font-size:15px}
+.mail .bar{background:#000;height:120px;overflow:hidden;display:flex;justify-content:center}.mail .bar img{width:240px;height:150px;object-fit:cover;transform:scale(1.08);margin-top:-15px}
+.mail .mb{padding:18px 16px;display:flex;flex-direction:column;gap:12px;font-size:15px}
+.mail .mb h3{margin:0;font-size:22px;line-height:1.2}
+.mail .mb .btn{min-height:48px;font-size:16px}
+.mail .ft{font-size:12px;color:#777;padding:12px 16px;border-top:1px solid #eee}
+.hrs{width:100%;border-collapse:collapse;font-size:15px}.hrs td{padding:6px 0;border-top:1px solid var(--line)}.hrs td+td{text-align:end}
+.hrs tr.today td{font-weight:800;color:var(--o)}
+.otp{letter-spacing:.5em;text-align:center;font-size:26px;font-weight:700}
+details summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+.terms{font-size:13px;color:var(--mut);display:flex;flex-direction:column;gap:6px}
+.sample{font-size:12px;color:var(--mut);text-align:center}
+footer{padding:14px 16px 24px;text-align:center;font-size:13px;color:var(--mut)}
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:no-preference){main{animation:in .18s ease-out}@keyframes in{from{opacity:.4;transform:translateY(6px)}}}
+</style>
+</head>
+<body>
+<div class="app">
+  <div class="pv"><span><b>Preview</b> · sample data, not real customers</span>
+    <select id="jump" aria-label="Jump to screen">
+      <option value="home">Home</option><option value="check">Check My Repair</option><option value="status">Status result</option>
+      <option value="signin">Sign in</option><option value="code">Enter code</option><option value="account">My Account</option>
+      <option value="repair">Current repair</option><option value="receipt">Past repair & receipt</option><option value="store">Call / Text / Directions</option>
+      <option value="notify">Ready notification & email</option>
+    </select></div>
+  <header id="hdr"><button id="back" aria-label="Back">‹ Back</button><span class="t" id="ttl"></span><img src="icon-192.png" alt="" width="36" height="36"></header>
+  <main id="view"><p class="mut">Loading preview…</p></main>
+  <footer>Phone ElectriK · 3025 Artesia Blvd STE 101, Torrance, CA 90504 · (323) 348-6756</footer>
+</div>
+<script>
+{
+const SHOP={phone:'(323) 348-6756',tel:'tel:+13233486756',sms:'sms:+13233486756',
+  maps:'https://www.google.com/maps/dir/?api=1&destination=3025+Artesia+Blvd+STE+101,+Torrance,+CA+90504',
+  hours:[['Sunday','10 AM – 6 PM',10,18],['Monday','9 AM – 8 PM',9,20],['Tuesday','9 AM – 8 PM',9,20],['Wednesday','9 AM – 8 PM',9,20],['Thursday','9 AM – 8 PM',9,20],['Friday','9 AM – 8 PM',9,20],['Saturday','9 AM – 8 PM',9,20]]};
+const STAT={
+  prog:{label:'In Progress',big:'We’re working on it',cls:'prog',step:1,paid:false},
+  wait:{label:'Paid - Waiting for Part',big:'Waiting for a part',cls:'wait',step:1,paid:true},
+  rp:{label:'Ready - Paid',big:'Ready for pickup',cls:'ready',step:2,paid:true},
+  rn:{label:'Ready - Not Paid',big:'Ready for pickup',cls:'ready',step:2,paid:false},
+  done:{label:'Picked Up',big:'Picked up',cls:'done',step:3,paid:true}};
+const S={st:'rn',by:'last',name:'Maria'};
+const CUR={tk:'T-10482',dev:'iPhone 14 Pro',rep:'Screen replacement',in:'Dec 18, 2026 · 3:42 PM',
+  ck:[['Turns on','Yes'],['Charges','Yes'],['Screen cracked','Yes'],['Back cracked','No'],['Water damage','No'],['Is this phone on the device?','Yes']],
+  items:[['iPhone 14 Pro screen replacement',229.99],['Tempered glass screen protector',14.99]],paidAmt:0};
+const HIST=[
+  {tk:'T-09876',dev:'iPhone 14 Pro',rep:'Battery replacement',date:'Aug 2, 2026',total:89.99,warr:'Oct 31, 2026',kind:'Repair'},
+  {tk:'INV-5521',dev:'USB-C fast charger + cable',rep:'Accessory purchase',date:'Aug 2, 2026',total:34.98,warr:'',kind:'Purchase'},
+  {tk:'T-08710',dev:'iPad 9th gen',rep:'Charging port repair',date:'Mar 14, 2026',total:79.99,warr:'Jun 12, 2026',kind:'Repair'}];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+const money=n=>'$'+n.toFixed(2);
+const ic={
+  search:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>',
+  user:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4.5 4.5-6.5 8-6.5s7 2 8 6.5"/></svg>',
+  phone:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>',
+  pin:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>'};
+function openNow(){const d=new Date(),h=SHOP.hours[d.getDay()],t=d.getHours()+d.getMinutes()/60;return {open:t>=h[2]&&t<h[3],h}}
+function sign(){const o=openNow();return `<span class="sign"><span class="dot${o.open?'':' c'}"></span>${o.open?'Open now · until '+(o.h[3]-12)+' PM':'Closed now · opens '+esc(SHOP.hours[(new Date().getDay()+(new Date().getHours()>=o.h[3]?1:0))%7][1].split(' – ')[0])}</span>`}
+function statusCard(k){const s=STAT[k];return `<div class="status ${s.cls}"><div class="k">Status</div><div class="v">${s.big}</div><div class="k" style="margin-top:4px">${esc(s.label)}</div><span class="pill">${s.paid?'✓ Paid':'Not paid'}</span></div>`}
+function steps(k){const n=STAT[k].step,L=[['Checked in','Dec 18, 3:42 PM'],[k==='wait'?'Waiting for part':'Repair in progress',k==='wait'?'We’ll email you when it’s ready':'Our tech is on it'],['Ready for pickup','We’ll notify you by email and app'],['Picked up','Thanks for choosing us!']];
+  return `<div class="steps">${L.map((x,i)=>`<div class="st${i<=n?' on':''}${i===n?' cur':''}"><i>${i<n||k==='done'?'✓':''}</i><div><b>${x[0]}</b><span>${x[1]}</span></div></div>`).join('')}</div>`}
+function chips(){return `<div class="card"><p class="mut" style="margin-bottom:8px">Preview only: tap to see each status</p><div class="chips">${Object.entries(STAT).map(([k,s])=>`<button data-st="${k}" aria-pressed="${S.st===k}">${esc(s.label)}</button>`).join('')}</div></div>`}
+const balance=()=>CUR.items.reduce((a,b)=>a+b[1],0);
+const V={
+home:['',()=>`<div class="hero"><div class="bn"><img src="banner.png" alt="Phone ElectriK: cell phone and tablet repair and accessories"></div>${sign()}</div>
+  <div class="grid">
+   <a class="big pri" href="#check">${ic.search}<b>Check My Repair</b><span>Ticket number + last name</span></a>
+   <a class="big wide" href="#signin">${ic.user}<b>My Account</b><span>Repairs, receipts, warranty</span></a>
+   <a class="big" href="#store">${ic.phone}<b>Call / Text</b><span>${SHOP.phone}</span></a>
+   <a class="big" href="${SHOP.maps}" target="_blank" rel="noopener">${ic.pin}<b>Directions</b><span>3025 Artesia Blvd, Torrance</span></a>
+  </div>
+  <div class="card"><h3>Get notified when it’s ready</h3><p class="mut">Add this app to your home screen and allow notifications. We’ll also email you.</p><button class="btn sec" style="margin-top:12px" data-go="install">How to add to home screen</button></div>
+  <div class="card" id="install" hidden><h3>Add to home screen</h3><p class="mut"><b>iPhone:</b> tap Share ⬆︎, then “Add to Home Screen”.<br><b>Android / Samsung:</b> tap ⋮ menu, then “Install app”.</p></div>`],
+check:['Check My Repair',()=>`<h1>Check your repair</h1><p class="mut">No sign-in needed. Works from any phone or computer, even if your phone is with us.</p>
+  <form id="f" class="card" novalidate style="display:flex;flex-direction:column;gap:14px">
+   <div><label for="tk">Ticket number</label><input id="tk" inputmode="text" autocomplete="off" placeholder="On your receipt, e.g. T-10482"></div>
+   <div class="seg" role="group" aria-label="Verify with"><button type="button" data-by="last" aria-pressed="${S.by==='last'}">Last name</button><button type="button" data-by="ph" aria-pressed="${S.by==='ph'}">Last 4 of phone</button></div>
+   <div><label for="vf">${S.by==='last'?'Last name':'Last 4 digits of phone'}</label><input id="vf" ${S.by==='ph'?'inputmode="numeric" maxlength="4"':'autocomplete="family-name"'} placeholder="${S.by==='last'?'e.g. Garcia':'e.g. 6756'}"></div>
+   <div class="err" id="e" role="alert"></div>
+   <button class="btn">Check status</button></form>
+  <p class="sample">Preview: type anything in both boxes to see a sample result.</p>`],
+status:['Repair status',()=>`${statusCard(S.st)}
+  <div class="card"><dl><dt>Ticket</dt><dd>${CUR.tk}</dd><dt>Device</dt><dd>${CUR.dev}</dd><dt>Repair</dt><dd>${CUR.rep}</dd><dt>Payment</dt><dd><span class="pill ${STAT[S.st].paid?'ok':'no'}">${STAT[S.st].paid?'Paid':'Not paid'}</span></dd></dl></div>
+  <div class="card"><h3>Progress</h3>${steps(S.st)}</div>
+  ${S.st.startsWith('r')?`<div class="note"><b>Pick up today:</b> ${esc(openNow().h[1])} at 3025 Artesia Blvd STE 101. Bring your receipt or ID.</div>`:''}
+  <div class="row2"><a class="btn sec" href="${SHOP.tel}">Call</a><a class="btn sec" href="${SHOP.sms}">Text</a></div>
+  <a class="btn" href="#signin">Sign in for details and receipts</a>
+  ${chips()}`],
+signin:['My Account',()=>`<h1>Sign in</h1><p class="mut">No password. We’ll email you a 6-digit code. Use the email you gave us at check-in.</p>
+  <form id="f2" class="card" novalidate style="display:flex;flex-direction:column;gap:14px">
+   <div><label for="em">Email</label><input id="em" type="email" autocomplete="email" inputmode="email" placeholder="you@example.com"></div>
+   <div class="err" id="e2" role="alert"></div><button class="btn">Email me a code</button>
+   <p class="mut">Sign in with a text-message code is coming later.</p></form>
+  <p class="sample">Preview: any email works.</p>`],
+code:['Enter code',()=>`<h1>Check your email</h1><p class="mut">If that email is on file, we sent a 6-digit code. It expires in 10 minutes.</p>
+  <form id="f3" class="card" novalidate style="display:flex;flex-direction:column;gap:14px">
+   <div><label for="otp">6-digit code</label><input id="otp" class="otp" inputmode="numeric" autocomplete="one-time-code" maxlength="6" placeholder="••••••"></div>
+   <div class="err" id="e3" role="alert"></div><button class="btn">Sign in</button>
+   <button type="button" class="btn sec" data-go="signin">Use a different email</button></form>
+  <p class="sample">Preview: type any 6 digits.</p>`],
+account:['My Account',()=>`<h1>Hi, ${esc(S.name)}</h1><p class="mut">Everything here is view only. To change anything, call or text us.</p>
+  <div class="card"><h2>Current repair</h2><button class="row" data-go="repair"><b>${CUR.dev}</b><span class="r"><span class="pill ${STAT[S.st].paid?'ok':'no'}">${STAT[S.st].paid?'Paid':'Not paid'}</span></span><span class="s">${CUR.rep} · ${CUR.tk}</span><span class="s" style="text-align:end;color:var(--o);font-weight:700">${STAT[S.st].big}</span></button></div>
+  <div class="card"><h2>History</h2><div class="list">${HIST.map((h,i)=>`<button class="row" data-h="${i}"><b>${esc(h.dev)}</b><span class="r">${money(h.total)}</span><span class="s">${esc(h.kind)} · ${esc(h.rep)}</span><span class="s" style="text-align:end">${esc(h.date)}</span></button>`).join('')}</div></div>
+  <div class="card"><h3>Notifications</h3><p class="mut">Ready alerts go to your email. Turn on app notifications on this device too:</p><button class="btn sec" style="margin-top:10px" id="pn">Turn on notifications</button></div>
+  <button class="btn sec" data-go="home">Sign out</button>`],
+repair:['Current repair',()=>`${statusCard(S.st)}
+  <div class="card"><dl><dt>Ticket</dt><dd>${CUR.tk}</dd><dt>Device</dt><dd>${CUR.dev}</dd><dt>Repair</dt><dd>${CUR.rep}</dd><dt>Checked in</dt><dd>${CUR.in}</dd><dt>Warranty</dt><dd>${S.st==='done'?'90 days from pickup':'Starts at pickup (90 days)'}</dd></dl></div>
+  <div class="card"><h3>Receipt</h3><div class="list">${CUR.items.map(i=>`<div class="row" style="cursor:default"><span>${esc(i[0])}</span><span class="r">${money(i[1])}</span></div>`).join('')}
+   <div class="row" style="cursor:default"><b>Total</b><b class="r">${money(balance())}</b></div>
+   <div class="row" style="cursor:default"><b>Balance due</b><b class="r" style="color:${STAT[S.st].paid?'var(--ok)':'var(--o)'}">${STAT[S.st].paid?'$0.00':money(balance())}</b></div></div></div>
+  <div class="card"><h3>What you told us at check-in</h3><dl>${CUR.ck.map(c=>`<dt>${esc(c[0])}</dt><dd>${esc(c[1])}</dd>`).join('')}</dl>
+   <p class="mut" style="margin-top:10px">Problem described: “Screen cracked after a drop, touch still works.”</p></div>
+  <div class="card"><h3>Terms you signed</h3><p><b>Signed Dec 18, 2026 at 3:42 PM</b></p>
+   <details><summary>View terms</summary><div class="terms"><p>90-day warranty on the part we replaced. Keep your receipt.</p><p>Warranty is voided by physical or liquid damage.</p><p>We are not responsible for data loss. Please back up your device.</p><p>Devices left more than 30 days may no longer be held.</p><p class="sample">Sample text. The app will show your real signed terms from RepairDesk.</p></div></details></div>
+  <p class="mut" style="text-align:center">View only. Staff notes are never shown here.</p>
+  ${chips()}`],
+receipt:['Past repair',()=>{const h=HIST[S.h||0];return `<div class="status done"><div class="k">${esc(h.kind)}</div><div class="v">${h.kind==='Repair'?'Picked up':'Purchased'}</div><span class="pill">✓ Paid</span></div>
+  <div class="card"><dl><dt>${h.kind==='Repair'?'Ticket':'Invoice'}</dt><dd>${esc(h.tk)}</dd><dt>Item</dt><dd>${esc(h.dev)}</dd><dt>Details</dt><dd>${esc(h.rep)}</dd><dt>Date</dt><dd>${esc(h.date)}</dd>${h.warr?`<dt>Warranty until</dt><dd>${esc(h.warr)}</dd>`:''}</dl></div>
+  <div class="card"><h3>Receipt</h3><div class="list"><div class="row" style="cursor:default"><span>${esc(h.rep)}</span><span class="r">${money(h.total)}</span></div><div class="row" style="cursor:default"><b>Total paid</b><b class="r">${money(h.total)}</b></div></div></div>
+  ${h.warr?`<div class="note">Warranty covers the replaced part for 90 days. Bring this receipt and the device to claim.</div>`:''}`}],
+store:['Call / Text / Directions',()=>`<div class="hero" style="padding-bottom:12px"><div class="bn"><img src="banner.png" alt="Phone ElectriK"></div>${sign()}</div>
+  <div class="row2"><a class="btn" href="${SHOP.tel}">${'Call'}</a><a class="btn" href="${SHOP.sms}">Text</a></div>
+  <p class="mut" style="text-align:center">${SHOP.phone}</p>
+  <a class="btn sec" href="${SHOP.maps}" target="_blank" rel="noopener">Get directions</a>
+  <div class="card"><h3>Address</h3><p>3025 Artesia Blvd STE 101<br>Torrance, CA 90504</p></div>
+  <div class="card"><h3>Hours</h3><table class="hrs">${[1,2,3,4,5,6,0].map(i=>`<tr class="${i===new Date().getDay()?'today':''}"><td>${SHOP.hours[i][0]}</td><td>${SHOP.hours[i][1]}</td></tr>`).join('')}</table></div>
+  <div class="card"><h3>Email</h3><p>info@phoneelectrik.com</p></div>`],
+notify:['Ready notification',()=>`<div class="chips" role="group" aria-label="Message type">${[['ready','Ready'],['rem','2-day reminder'],['with','Phone is with us']].map(([k,l])=>`<button data-nt="${k}" aria-pressed="${(S.nt||'ready')===k}">${l}</button>`).join('')}</div>
+  ${(()=>{const t=S.nt||'ready',title=t==='rem'?'Reminder: your iPhone 14 Pro is ready':'Your iPhone 14 Pro is ready!',
+   extra=t==='with'?' We couldn’t text you because your phone is with us.':'';
+   const body=t==='rem'?'It’s been 2 days. Pick it up today at 3025 Artesia Blvd STE 101, open until 8 PM.':'Pick it up at 3025 Artesia Blvd STE 101, Torrance. Open today until 8 PM.'+extra;
+   return `<h2 style="margin:4px 0 0;font-size:18px">Push notification</h2>
+  <div class="lock"><div class="tm">2:15</div><div class="dt">Monday, December 21</div>
+   <div class="push"><img src="icon-192.png" alt=""><div><div class="h"><span>PHONE ELECTRIK</span><span>now</span></div><b>${title}</b><p>${body}</p></div></div></div>
+  <h2 style="margin:8px 0 0;font-size:18px">Email</h2>
+  <div class="mail"><div class="mh"><b>${title}</b><br>From: Phone ElectriK &lt;info@phoneelectrik.com&gt;<br>To: Maria</div>
+   <div class="bar"><img src="banner.png" alt="Phone ElectriK"></div>
+   <div class="mb"><h3>${t==='rem'?'Your device is still waiting for you':'Your device is ready to pick up'}</h3>
+    <p>Hi Maria,</p><p>${t==='rem'?'Just a reminder: your':'Good news! Your'} <b>iPhone 14 Pro</b> (${CUR.rep}, ticket ${CUR.tk}) is ready.${extra}</p>
+    ${t==='with'?'':''}
+    <p><b>Balance due:</b> ${money(balance())}<br><b>Hours today:</b> 9 AM – 8 PM<br><b>Address:</b> 3025 Artesia Blvd STE 101, Torrance, CA 90504</p>
+    <a class="btn" href="#status">Check status</a><a class="btn sec" style="color:#111;background:#fff;box-shadow:0 0 0 1.5px #ddd" href="${SHOP.maps}" target="_blank" rel="noopener">Directions</a>
+    <p>Questions? Call or text us at ${SHOP.phone}.</p><p>Thank you,<br>Phone ElectriK</p></div>
+   <div class="ft">You got this email because you checked in a device at Phone ElectriK. 90-day warranty on replaced parts. Devices left more than 30 days may no longer be held.</div></div>`})()}
+  <p class="sample">Sample message. The real one uses the customer’s device, ticket and today’s hours.</p>`]
+};
+function show(){
+  let k=location.hash.slice(1);if(!V[k])k='home';
+  const [t,f]=V[k];$('ttl').textContent=t;$('back').hidden=k==='home';$('hdr').hidden=k==='home';
+  $('view').innerHTML=f();$('jump').value=k;window.scrollTo(0,0);
+}
+function go(k){if(location.hash==='#'+k)show();else location.hash=k}
+addEventListener('hashchange',show);
+$('back').addEventListener('click',()=>{const k=location.hash.slice(1);go({status:'check',code:'signin',repair:'account',receipt:'account',account:'home'}[k]||'home')});
+$('jump').addEventListener('change',e=>go(e.target.value));
+document.addEventListener('click',e=>{
+  const b=e.target.closest('button,a');if(!b)return;
+  if(b.dataset.st){S.st=b.dataset.st;show();return}
+  if(b.dataset.by){S.by=b.dataset.by;const t=$('tk')?.value||'';show();$('tk').value=t;return}
+  if(b.dataset.nt){S.nt=b.dataset.nt;show();return}
+  if(b.dataset.h){S.h=+b.dataset.h;go('receipt');return}
+  if(b.dataset.go==='install'){$('install').hidden=!$('install').hidden;return}
+  if(b.dataset.go){go(b.dataset.go);return}
+  if(b.id==='pn'){b.textContent='✓ Notifications on (preview)';b.disabled=true}
+});
+document.addEventListener('submit',e=>{e.preventDefault();const f=e.target;
+  if(f.id==='f'){const a=$('tk').value.trim(),v=$('vf').value.trim();
+    if(!a||!v){$('e').textContent='Please fill in both boxes.';return}
+    if(S.by==='ph'&&!/^\d{4}$/.test(v)){$('e').textContent='Enter exactly 4 digits.';return}
+    go('status')}
+  if(f.id==='f2'){const v=$('em').value.trim();if(!/^\S+@\S+\.\S+$/.test(v)){$('e2').textContent='Please enter a valid email.';return}go('code')}
+  if(f.id==='f3'){if(!/^\d{6}$/.test($('otp').value.trim())){$('e3').textContent='Enter the 6-digit code.';return}go('account')}
+});
+show();
+}
+</script>
+</body>
+</html>
