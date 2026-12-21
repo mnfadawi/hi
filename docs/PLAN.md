@@ -29,15 +29,22 @@ _Last updated: 2026-12-21_
 
 | # | Step | Status |
 |---|---|---|
-| 0 | Project setup (this repo, `.gitignore`, plan) | Done (waiting for GitHub access to upload) |
+| 0 | Project setup (this repo, `.gitignore`, plan) | Done (saved locally + backup; GitHub upload waiting) |
 | 1 | Read-only RepairDesk test calls using the Test Customer only. Report which fields come back. | Waiting for owner OK |
-| 2 | Clickable preview with fake data | — |
-| 3 | Server plus Quick Status check | — |
-| 4 | My Account: sign in with a one-time email code | — |
-| 5 | Automatic "Ready" notifications (email and push) | — |
+| 2 | Clickable preview with fake data | Done, approved with 3 fixes (applied) |
+| 3 | Server plus Quick Status check | Built and tested with fake data (26 tests pass) |
+| 4 | My Account: sign in with a one-time email code | Built and tested with fake data |
+| 5 | Automatic "Ready" notifications (email and push) | Logic built and tested with fake data; real email service not chosen yet |
 | 6 | Installable app, store info, go live at app.phoneelectrik.com (GoDaddy walkthrough) | — |
 | 7 | QR codes, "Get our app" button on the website, "Track your repair" message | — |
 | Later | Twilio texts (paid), App Store and Google Play (paid) | Not in Version 1 |
+
+## Open question: look up without a ticket number
+
+The owner asked that customers be able to check without the ticket number.
+Built as **Mode B**: the **full phone number + last name together** (never one alone).
+It shows only open repairs (device, repair, status, paid or not), and the ticket number.
+It is **OFF** (`PHONE_NAME_LOOKUP = "off"`) until the owner confirms.
 
 ## Quick Status (no sign-in)
 

@@ -1,0 +1,32 @@
+# Cloudflare Workers settings (free plan). NOT DEPLOYED.
+# Deploying needs the owner's Cloudflare account and OK.
+# Secrets are NOT in this file. They are added with `wrangler secret put NAME`.
+name = "phone-electrik-app"
+main = "src/worker.js"
+compatibility_date = "2026-12-01"
+
+# The customer app (website + installable app) is served from ../app
+[assets]
+directory = "../app"
+binding = "ASSETS"
+
+# Check RepairDesk every minute (free plan allows this).
+[triggers]
+crons = ["* * * * *"]
+
+# Small free database for "who was notified" (see schema.sql).
+# database_id is filled in when the owner's Cloudflare account is connected.
+[[d1_databases]]
+binding = "DB"
+database_name = "phone-electrik"
+database_id = "TO-BE-CREATED"
+
+[vars]
+REPAIRDESK_MODE = "fake"           # becomes "live" only after Step 1 is approved
+REPAIRDESK_BASE_URL = "https://api.repairdesk.co/api/web/v1"
+APP_URL = "https://app.phoneelectrik.com"
+EMAIL_FROM = "Phone ElectriK <info@phoneelectrik.com>"
+DAILY_SUMMARY_TO = "info@phoneelectrik.com"
+ALLOWED_ORIGINS = "https://app.phoneelectrik.com,capacitor://localhost,https://localhost"
+PHONE_NAME_LOOKUP = "off"          # waiting for the owner's decision
+VAPID_PUBLIC_KEY = ""

@@ -1,0 +1,11 @@
+{
+  "name": "phone-electrik-server",
+  "private": true,
+  "type": "module",
+  "description": "Small read-only server between the Phone ElectriK app and RepairDesk",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "dev": "node src/dev.js"
+  },
+  "engines": { "node": ">=20" }
+}

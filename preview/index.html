@@ -165,7 +165,7 @@ check:['Check My Repair',()=>`<h1>Check your repair</h1><p class="mut">No sign-i
   <form id="f" class="card" novalidate style="display:flex;flex-direction:column;gap:14px">
    <div><label for="tk">Ticket number</label><input id="tk" inputmode="text" autocomplete="off" placeholder="On your receipt, e.g. T-10482"></div>
    <div class="seg" role="group" aria-label="Verify with"><button type="button" data-by="last" aria-pressed="${S.by==='last'}">Last name</button><button type="button" data-by="ph" aria-pressed="${S.by==='ph'}">Last 4 of phone</button></div>
-   <div><label for="vf">${S.by==='last'?'Last name':'Last 4 digits of phone'}</label><input id="vf" ${S.by==='ph'?'inputmode="numeric" maxlength="4"':'autocomplete="family-name"'} placeholder="${S.by==='last'?'e.g. Garcia':'e.g. 6756'}"></div>
+   <div><label for="vf">${S.by==='last'?'Last name':'Last 4 digits of phone'}</label><input id="vf" ${S.by==='ph'?'inputmode="numeric" maxlength="4"':'autocomplete="family-name"'} placeholder="${S.by==='last'?'e.g. Garcia':'e.g. 1234'}"></div>
    <div class="err" id="e" role="alert"></div>
    <button class="btn">Check status</button></form>
   <p class="sample">Preview: type anything in both boxes to see a sample result.</p>`],
@@ -216,9 +216,10 @@ store:['Call / Text / Directions',()=>`<div class="hero" style="padding-bottom:1
   <div class="card"><h3>Hours</h3><table class="hrs">${[1,2,3,4,5,6,0].map(i=>`<tr class="${i===new Date().getDay()?'today':''}"><td>${SHOP.hours[i][0]}</td><td>${SHOP.hours[i][1]}</td></tr>`).join('')}</table></div>
   <div class="card"><h3>Email</h3><p>info@phoneelectrik.com</p></div>`],
 notify:['Ready notification',()=>`<div class="chips" role="group" aria-label="Message type">${[['ready','Ready'],['rem','2-day reminder'],['with','Phone is with us']].map(([k,l])=>`<button data-nt="${k}" aria-pressed="${(S.nt||'ready')===k}">${l}</button>`).join('')}</div>
+  <div class="chips" role="group" aria-label="Payment">${[['unpaid','Ready - Not Paid'],['paid','Ready - Paid']].map(([k,l])=>`<button data-np="${k}" aria-pressed="${(S.np||'unpaid')===k}">${l}</button>`).join('')}</div>
   ${(()=>{const t=S.nt||'ready',title=t==='rem'?'Reminder: your iPhone 14 Pro is ready':'Your iPhone 14 Pro is ready!',
-   extra=t==='with'?' We couldn’t text you because your phone is with us.':'';
-   const body=t==='rem'?'It’s been 2 days. Pick it up today at 3025 Artesia Blvd STE 101, open until 8 PM.':'Pick it up at 3025 Artesia Blvd STE 101, Torrance. Open today until 8 PM.'+extra;
+   extra=t==='with'?' Since your phone is with us, we sent this to your email.':'',pd=S.np==='paid';
+   const body=t==='rem'?'It’s been 2 days. Pick it up today at 3025 Artesia Blvd STE 101, open until 8 PM.':'Pick it up at 3025 Artesia Blvd STE 101, Torrance. Open today until 8 PM.';
    return `<h2 style="margin:4px 0 0;font-size:18px">Push notification</h2>
   <div class="lock"><div class="tm">2:15</div><div class="dt">Monday, December 21</div>
    <div class="push"><img src="icon-192.png" alt=""><div><div class="h"><span>PHONE ELECTRIK</span><span>now</span></div><b>${title}</b><p>${body}</p></div></div></div>
@@ -228,7 +229,7 @@ notify:['Ready notification',()=>`<div class="chips" role="group" aria-label="Me
    <div class="mb"><h3>${t==='rem'?'Your device is still waiting for you':'Your device is ready to pick up'}</h3>
     <p>Hi Maria,</p><p>${t==='rem'?'Just a reminder: your':'Good news! Your'} <b>iPhone 14 Pro</b> (${CUR.rep}, ticket ${CUR.tk}) is ready.${extra}</p>
     ${t==='with'?'':''}
-    <p><b>Balance due:</b> ${money(balance())}<br><b>Hours today:</b> 9 AM – 8 PM<br><b>Address:</b> 3025 Artesia Blvd STE 101, Torrance, CA 90504</p>
+    <p>${pd?'<b>Payment:</b> <span style="color:#1b7a3a;font-weight:700">✓ Paid</span> · Balance due: $0.00':'<b>Balance due:</b> '+money(balance())}<br><b>Hours today:</b> 9 AM – 8 PM<br><b>Address:</b> 3025 Artesia Blvd STE 101, Torrance, CA 90504</p>
     <a class="btn" href="#status">Check status</a><a class="btn sec" style="color:#111;background:#fff;box-shadow:0 0 0 1.5px #ddd" href="${SHOP.maps}" target="_blank" rel="noopener">Directions</a>
     <p>Questions? Call or text us at ${SHOP.phone}.</p><p>Thank you,<br>Phone ElectriK</p></div>
    <div class="ft">You got this email because you checked in a device at Phone ElectriK. 90-day warranty on replaced parts. Devices left more than 30 days may no longer be held.</div></div>`})()}
@@ -248,6 +249,7 @@ document.addEventListener('click',e=>{
   if(b.dataset.st){S.st=b.dataset.st;show();return}
   if(b.dataset.by){S.by=b.dataset.by;const t=$('tk')?.value||'';show();$('tk').value=t;return}
   if(b.dataset.nt){S.nt=b.dataset.nt;show();return}
+  if(b.dataset.np){S.np=b.dataset.np;show();return}
   if(b.dataset.h){S.h=+b.dataset.h;go('receipt');return}
   if(b.dataset.go==='install'){$('install').hidden=!$('install').hidden;return}
   if(b.dataset.go){go(b.dataset.go);return}
