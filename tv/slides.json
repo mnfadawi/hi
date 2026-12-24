@@ -1,6 +1,6 @@
 {
   "slides": [
-    {"name": "welcome", "title": "Welcome", "page": "welcome", "seconds": 10, "on": true, "glow": false, "v": "409414ab"},
+    {"name": "welcome", "title": "Welcome", "page": "welcome", "seconds": 10, "on": true, "glow": false, "v": "acc30906"},
     {"name": "holiday", "title": "Holiday Hours", "page": "slide-holiday.html", "seconds": 10, "on": true, "until": "2027-01-02T00:00:00-08:00", "glow": false, "v": "c1b5bde9"},
     {"name": "cases", "title": "New Drops", "page": "slide-cases.html", "seconds": 8, "on": true, "glow": true, "v": "d8fce2eb"},
     {"name": "repairs", "title": "Cracked Screen?", "page": "slide-fix.html", "seconds": 10, "on": true, "glow": false, "v": "d75c15f9"},
