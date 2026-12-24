@@ -1,11 +1,11 @@
 {
   "slides": [
+    {"name": "welcome", "page": "welcome", "seconds": 10, "on": true, "glow": false, "v": "409414ab"},
     {"name": "holiday", "page": "slide-holiday.html", "seconds": 8, "on": true, "until": "2026-12-26T00:00:00-08:00", "glow": false, "v": "c4a98736"},
     {"name": "cases", "page": "slide-cases.html", "seconds": 8, "on": true, "glow": true, "v": "35aef752"},
-    {"name": "repairs", "page": "slide-fix.html", "seconds": 8, "on": true, "glow": false, "v": "d75c15f9"},
-    {"name": "phones", "page": "slide-phones.html", "seconds": 8, "on": true, "glow": true, "v": "b6a60ea4"},
-    {"name": "welcome", "page": "welcome", "seconds": 8, "on": false, "glow": false, "v": "409414ab"},
-    {"name": "services", "page": "slide-services.html", "seconds": 12, "on": false, "glow": false, "v": "37170ad2"},
-    {"name": "links", "page": "slide-links.html", "seconds": 12, "on": false, "glow": true, "v": "baffec6e"}
+    {"name": "repairs", "page": "slide-fix.html", "seconds": 10, "on": true, "glow": false, "v": "d75c15f9"},
+    {"name": "services", "page": "slide-services.html", "seconds": 12, "on": true, "glow": false, "v": "37170ad2"},
+    {"name": "phones", "page": "slide-phones.html", "seconds": 10, "on": true, "glow": true, "v": "b6a60ea4"},
+    {"name": "links", "page": "slide-links.html", "seconds": 12, "on": true, "glow": true, "v": "baffec6e"}
   ]
 }

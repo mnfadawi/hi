@@ -17,11 +17,11 @@ the TV or a USB stick. Press OK on the remote once for full screen.
 **Add or change a slide:** make or edit a `slide-*.html` here, list it in
 `../tv/slides.json`, and run `python3 usb-sign/build.py web`.
 
-Keep it to 3 or 4 slides of about 8 seconds so customers see all of them.
+All slides stay on unless the owner asks to turn one off.
 To look at it on a phone or computer: `phoneelectrik.com/tv/?upright`.
 
 **USB backup:** `python3 usb-sign/build.py tv` also makes
-`TV-READY/PhoneElectriK-TV.mp4` (not kept in git, about 87 MB). It holds the
+`TV-READY/PhoneElectriK-TV.mp4` (not kept in git). It holds the
 slides that are on, minus any with dates.
 
 Everything below is about the older videos and general TV setup.
