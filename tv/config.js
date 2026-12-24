@@ -1,1 +1,1 @@
-var TV_SWITCHBOARD='';  // address of switchboard/worker.js once it is deployed
+var TV_SWITCHBOARD='https://tv-slides.phoneelectrik.workers.dev/';  // switchboard/worker.js on Cloudflare (worker: tv-slides)

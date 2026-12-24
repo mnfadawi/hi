@@ -10,7 +10,12 @@ The TV's web browser opens that page and plays the slides. It re-reads
 `../tv/slides.json` every 2 minutes, so slides go on and off without touching
 the TV or a USB stick. Press OK on the remote once for full screen.
 
-**Turn a slide on or off:** set `"on"` to `true` or `false` in
+**On/off switches on a phone:** `/tv/remote/`, opened from the owner's private
+link (the key is after the `#`; never commit it). The switches are remembered by
+`../tv/switchboard/worker.js`, a Cloudflare Worker named `tv-slides` with a KV
+store `SLIDES` and a secret `KEY`. A switch set there wins over `"on"` below.
+
+**Default for a slide:** set `"on"` to `true` or `false` in
 `../tv/slides.json` on `main`. No rebuild needed.
 **Show it only for certain days:** add `"from"` and/or `"until"`, for example
 `"until": "2026-12-26T00:00:00-08:00"`. It then comes off by itself.
