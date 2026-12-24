@@ -66,7 +66,7 @@ button[aria-checked=false] img{opacity:.35}
         const r=await fetch(TV_SWITCHBOARD,{method:'POST',headers:{Authorization:'Bearer '+key,'Content-Type':'application/json'},body:JSON.stringify({name:s.name,on})});
         if(r.status===403) msg('This link is not allowed to change slides.',true);
         else if(!r.ok) throw 0;
-        else{state[s.name]=on;msg('Saved. The TV changes in about a minute.')}
+        else{state[s.name]=on;msg('Saved. The TV changes in a few seconds.')}
       }catch(e){msg('Not saved. Try again.',true)}
       b.disabled=false;draw();
     };
