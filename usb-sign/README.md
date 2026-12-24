@@ -15,6 +15,9 @@ link (the key is after the `#`; never commit it). The switches are remembered by
 `../tv/switchboard/worker.js`, a Cloudflare Worker named `tv-slides` with a
 Durable Object `BOARD` (class `Board`) and a secret `KEY`. A switch set there wins over `"on"` below.
 
+**QR scan counter:** the TV's QR code opens `/links?tv`. `links.html` reports that to
+the same Worker, which keeps one number per day. The phone page shows the counts.
+
 **Default for a slide:** set `"on"` to `true` or `false` in
 `../tv/slides.json` on `main`. No rebuild needed.
 **Show it only for certain days:** add `"from"` and/or `"until"`, for example

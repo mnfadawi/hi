@@ -6,6 +6,6 @@
     {"name": "repairs", "title": "Cracked Screen?", "page": "slide-fix.html", "seconds": 10, "on": true, "glow": false, "v": "d75c15f9"},
     {"name": "services", "title": "Repair Services", "page": "slide-services.html", "seconds": 12, "on": true, "glow": false, "v": "37170ad2"},
     {"name": "phones", "title": "Need a Phone?", "page": "slide-phones.html", "seconds": 10, "on": true, "glow": true, "v": "b6a60ea4"},
-    {"name": "links", "title": "All Our Links (QR)", "page": "slide-links.html", "seconds": 12, "on": true, "glow": true, "v": "baffec6e"}
+    {"name": "links", "title": "All Our Links (QR)", "page": "slide-links.html", "seconds": 12, "on": true, "glow": true, "v": "537be6d0"}
   ]
 }
