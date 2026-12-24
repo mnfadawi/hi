@@ -18,6 +18,7 @@ Run:    python3 usb-sign/build.py          (everything)
         python3 usb-sign/build.py loop     (only the 5-slide loop)
         python3 usb-sign/build.py web      (pictures for phoneelectrik.com/tv)
         python3 usb-sign/build.py tv       (the same, plus the USB backup video)
+        python3 usb-sign/build.py holiday  (USB video that also has the dated slides)
 Needs Pillow, numpy, ffmpeg, node + playwright.
 """
 import hashlib, json, os, shutil, subprocess, sys, tempfile
@@ -238,7 +239,7 @@ def build_loop(tmp):
         print("built 5-slide loop", name)
 
 
-def build_tv(tmp, video=True):
+def build_tv(tmp, video=True, dated=False):
     """Everything the shop uses now, from ../tv/slides.json:
       ../tv/img/*.jpg             pictures for the phoneelectrik.com/tv page (all slides,
                                   so any of them can be switched on without a rebuild)
@@ -265,7 +266,7 @@ def build_tv(tmp, video=True):
                          "JPEG", quality=92, progressive=False, optimize=True)
         s["glow"] = lit is not None
         s["v"] = h.hexdigest()[:8]      # changes when the picture does: the TV reloads it
-        if s["on"] and not s.get("from") and not s.get("until"):
+        if s["on"] and (dated or not (s.get("from") or s.get("until"))):
             usb.append((img, s["seconds"], lit, box))
     with open(list_path, "w") as fh:
         fh.write('{\n  "slides": [\n    '
@@ -277,16 +278,16 @@ def build_tv(tmp, video=True):
     os.makedirs(out_dir, exist_ok=True)
     starts = [sum(s[1] for s in usb[:k]) for k in range(len(usb))]
     encode(loop_frames(usb), VARIANTS["TV-turned-COUNTERCLOCKWISE"],  # how the shop's TV hangs
-           os.path.join(out_dir, "PhoneElectriK-TV.mp4"), tmp,
+           os.path.join(out_dir, "PhoneElectriK-TV-HOLIDAY.mp4" if dated else "PhoneElectriK-TV.mp4"), tmp,
            gop=FPS * max(s[1] for s in usb), duration=DURATION_TV_S, keyframes=starts)
     print(f"built USB video ({len(usb)} slides, {sum(s[1] for s in usb)} s loop)")
 
 
 def main():
     tmp = tempfile.mkdtemp()
-    if sys.argv[1:] in (["tv"], ["web"]):
+    if sys.argv[1:] in (["tv"], ["web"], ["holiday"]):
         try:
-            build_tv(tmp, video=sys.argv[1] == "tv")
+            build_tv(tmp, video=sys.argv[1] != "web", dated=sys.argv[1] == "holiday")
         finally:
             shutil.rmtree(tmp)
         return
