@@ -15,23 +15,30 @@
 <style>
 html,body{margin:0;padding:0;width:100%;height:100%;overflow:hidden;background:#000;cursor:none}
 #stage{position:absolute;left:50%;top:50%;width:1080px;height:1920px;margin:-960px 0 0 -540px;overflow:hidden;background:#000}
-.s{position:absolute;left:0;top:0;width:1080px;height:1920px;visibility:hidden}
-.s.show{visibility:visible}
+.s{position:absolute;left:0;top:0;width:1080px;height:1920px;visibility:hidden;will-change:transform,opacity}
+.s.show{visibility:visible;z-index:1}
+/* Next slide, drawn for real but too faint to see, so a slow TV has it ready before the change. */
+.s.ready{visibility:visible;opacity:.01;z-index:2}
 .s img{position:absolute;left:0;top:0;width:1080px;height:1920px}
 .s .lit{opacity:0}
 .s.show .lit{-webkit-animation:glow 1.6s ease-in-out infinite;animation:glow 1.6s ease-in-out infinite}
 @-webkit-keyframes glow{0%,100%{opacity:0}50%{opacity:1}}
 @keyframes glow{0%,100%{opacity:0}50%{opacity:1}}
-#band{position:absolute;left:0;top:0;width:1080px;height:1920px;background:#F26522;visibility:hidden;z-index:9}
+/* The change: slanted orange panel with white edges, the logo popping in on it. */
+#band{position:absolute;left:-460px;top:-460px;width:2000px;height:2840px;z-index:9;will-change:transform;-webkit-transform:translateY(-3000px);transform:translateY(-3000px)}
+#band div{position:absolute;left:0;top:0;right:0;bottom:0;background:#fff}
+#band div div{top:46px;bottom:46px;background:#F26522}
+#mark{position:absolute;left:190px;top:712px;width:700px;height:493px;z-index:10;opacity:0;will-change:transform,opacity;-webkit-transform:scale(.92);transform:scale(.92)}
 #awake{position:absolute;left:0;top:0;width:2px;height:2px;opacity:.01}
 </style>
 </head>
 <body>
 <video id="awake" src="awake.mp4" muted loop autoplay playsinline></video>
-<div id="stage"><div id="band"></div></div>
+<div id="stage"><div id="band"><div><div></div></div></div><img id="mark" src="img/mark.png" alt=""></div>
 <script src="config.js"></script>
 <script>
 (function(){
+  var APP='2';  // raise this when this file changes: open TVs then reload themselves
   var stage=document.getElementById('stage'), band=document.getElementById('band');
   var upright=location.search.indexOf('upright')>=0;
   var all=[], state={}, cache={}, current=null, offset=0, timer=null;
@@ -82,21 +89,29 @@ html,body{margin:0;padding:0;width:100%;height:100%;overflow:hidden;background:#
     for(i=0;i<files.length;i++) add(files[i],i===1);
   }
 
-  // The orange band sweeps down; the slide changes while it covers the screen.
+  // The change, slow and always the same: the panel slides down over the old slide, the
+  // logo fades in on it, the slide changes only while the panel covers the whole screen,
+  // then the panel slides on down off the new one. After that nothing moves, so people
+  // can read. The new slide is drawn (invisibly) beforehand, or a slow TV would flash.
+  var busy=false, mark=document.getElementById('mark'), SMOOTH='cubic-bezier(.45,.05,.35,1)';
+  function put(e,t,ms){
+    var tr=ms?'transform '+ms+'ms '+SMOOTH+',opacity '+ms+'ms linear':'none';
+    e.style.webkitTransition=ms?'-webkit-'+tr:tr; e.style.transition=tr;
+    e.style.webkitTransform=t; e.style.transform=t;
+  }
+  function panel(y,ms){put(band,'translateY('+y+'px) skewY(-9deg)',ms)}
   function swap(el){
+    if(busy){setTimeout(function(){swap(el)},200);return}
     if(el===current) return;
     var old=current; current=el;
-    function flip(){if(old) old.className='s'; el.className='s show'}
-    if(!old){flip();return}
-    var t0=new Date().getTime(), flipped=false;
-    band.style.visibility='visible';
-    var iv=setInterval(function(){
-      var p=(new Date().getTime()-t0)/700;
-      if(p>=.5 && !flipped){flipped=true;flip()}
-      if(p>=1){clearInterval(iv);band.style.visibility='hidden';return}
-      var y='translateY('+Math.round(-1920+p*3840)+'px)';
-      band.style.webkitTransform=y; band.style.transform=y;
-    },33);
+    if(!old){el.className='s show';return}
+    busy=true; el.className='s ready'; panel(-3000,0); put(mark,'scale(.92)',0);
+    setTimeout(function(){panel(0,1300)},700);
+    setTimeout(function(){put(mark,'scale(1)',600); mark.style.opacity=1},1800);
+    setTimeout(function(){el.className='s show'; old.className='s'},2400);
+    setTimeout(function(){put(mark,'scale(1)',400); mark.style.opacity=0},3300);
+    setTimeout(function(){panel(3000,1300)},3600);
+    setTimeout(function(){busy=false},5000);
   }
 
   var last=null;
@@ -109,7 +124,7 @@ html,body{margin:0;padding:0;width:100%;height:100%;overflow:hidden;background:#
     make(s,function(el){
       if(el) swap(el);
       clearTimeout(timer);
-      timer=setTimeout(next, el?s.seconds*1000:2000);
+      timer=setTimeout(next, el?s.seconds*1000+4400:2000);
     });
   }
 
@@ -144,6 +159,20 @@ html,body{margin:0;padding:0;width:100%;height:100%;overflow:hidden;background:#
     x.onerror=go; setTimeout(go,4000);
     x.send();
   }
+  // When this page itself has been updated, load it again (once per update).
+  function update(){
+    var x=new XMLHttpRequest();
+    x.open('GET','./?t='+new Date().getTime(),true);
+    x.onload=function(){
+      var m=/APP='(\w+)'/.exec(x.responseText);
+      if(x.status!==200 || !m || m[1]===APP) return;
+      try{if(localStorage.tvApp===m[1]) return; localStorage.tvApp=m[1]}catch(e){return}
+      location.reload(true);
+    };
+    x.send();
+  }
+  setInterval(update,120000);
+
   switches(load); setInterval(load,120000); setInterval(switches,5000);
 
   // OK/Enter on the remote (or a click) fills the whole screen.
