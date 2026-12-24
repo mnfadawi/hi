@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>TV Slides</title>
+<!-- Phone page with an on/off switch per TV slide. Works only from the private
+     link (the key is after the # and is never sent to the website). -->
+<style>
+*{box-sizing:border-box;margin:0}
+body{background:#0d0d0d;color:#fff;font:600 18px/1.35 -apple-system,system-ui,"Segoe UI",sans-serif;padding:24px 16px 48px;max-width:560px;margin:0 auto}
+h1{font-size:30px;font-weight:900}h1 span{color:#F26522}
+#msg{color:#c9c9c9;font-weight:500;margin:6px 0 20px;min-height:25px}
+#msg.bad{color:#ff9a6b}
+button{display:flex;align-items:center;gap:16px;width:100%;margin-bottom:12px;padding:12px;border:2px solid #333;border-radius:18px;background:#1a1a1a;color:#fff;font:inherit;text-align:left;cursor:pointer}
+button[aria-checked=true]{border-color:#F26522}
+button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+button:disabled{opacity:.6}
+img{width:63px;height:112px;border-radius:8px;flex:none}
+button[aria-checked=false] img{opacity:.35}
+.t{flex:1;font-size:20px;font-weight:800}
+.t small{display:block;font-size:15px;font-weight:500;color:#c9c9c9;margin-top:2px}
+.sw{flex:none;width:68px;height:40px;border-radius:20px;background:#555;position:relative;transition:background .15s}
+.sw:after{content:"";position:absolute;left:4px;top:4px;width:32px;height:32px;border-radius:50%;background:#fff;transition:left .15s}
+[aria-checked=true] .sw{background:#F26522}[aria-checked=true] .sw:after{left:32px}
+</style>
+</head>
+<body>
+<h1>TV <span>Slides</span></h1>
+<p id="msg" role="status">Loading…</p>
+<div id="list"></div>
+<script src="../config.js"></script>
+<script>
+(async()=>{
+  const msg=(t,bad)=>{const m=document.getElementById('msg');m.textContent=t;m.className=bad?'bad':''};
+  let key=location.hash.slice(1);
+  try{ if(key) localStorage.tvKey=key; else key=localStorage.tvKey||'' }catch(e){}
+  if(!key) return msg('Open this page from your private link.',true);
+  let slides,state;
+  try{
+    [slides,state]=await Promise.all(['../slides.json?t='+Date.now(),TV_SWITCHBOARD].map(u=>fetch(u).then(r=>{if(!r.ok)throw 0;return r.json()})));
+    slides=slides.slides;
+  }catch(e){return msg('Could not load. Check your internet and open this again.',true)}
+  const isOn=s=>s.name in state?state[s.name]:s.on;
+  const over=s=>s.until&&Date.now()>=Date.parse(s.until);
+  const ready='Tap a slide to turn it on or off.';
+  msg(ready);
+  for(const s of slides){
+    const b=document.createElement('button');b.type='button';b.setAttribute('role','switch');
+    const i=new Image();i.src='../img/'+s.name+'.jpg?v='+s.v;i.alt='';
+    const t=document.createElement('span');t.className='t';t.textContent=s.title||s.name;
+    const n=document.createElement('small');t.append(n);
+    const w=document.createElement('span');w.className='sw';b.append(i,t,w);
+    const draw=()=>{b.setAttribute('aria-checked',isOn(s));n.textContent=over(s)?'Dates have passed, not showing':isOn(s)?'On':'Off'};
+    draw();
+    b.onclick=async()=>{
+      const on=!isOn(s);
+      if(!on&&!slides.some(x=>x!==s&&isOn(x)&&!over(x))) return msg('Keep at least one slide on.',true);
+      b.disabled=true;msg('Saving…');
+      try{
+        const r=await fetch(TV_SWITCHBOARD,{method:'POST',headers:{Authorization:'Bearer '+key,'Content-Type':'application/json'},body:JSON.stringify({name:s.name,on})});
+        if(r.status===403) msg('This link is not allowed to change slides.',true);
+        else if(!r.ok) throw 0;
+        else{state[s.name]=on;msg('Saved. The TV changes in about a minute.')}
+      }catch(e){msg('Not saved. Try again.',true)}
+      b.disabled=false;draw();
+    };
+    document.getElementById('list').append(b);
+  }
+})();
+</script>
+</body>
+</html>
