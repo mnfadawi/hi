@@ -8,7 +8,7 @@
 <!-- In-store TV slideshow, opened in the TV's web browser at phoneelectrik.com/tv
      Which slides play: slides.json ("on", optional "from"/"until" times).
      The page re-reads that list every 2 minutes, and the on/off switches from the
-     phone page (/tv/remote) every 20 seconds, so nobody touches the TV.
+     phone page (/tv/remote) every 5 seconds, so nobody touches the TV.
      The TV hangs sideways (turned counterclockwise), so the 1080x1920 slides are
      drawn sideways here. /tv/?upright shows them normally, for phones and computers.
      Plain old-style JavaScript on purpose: TV browsers are often years behind. -->
@@ -126,17 +126,25 @@ html,body{margin:0;padding:0;width:100%;height:100%;overflow:hidden;background:#
     };
     x.send();
   }
+  // The slide on screen was just switched off: move on now, not when its time is up.
+  function skip(){
+    if(!current) return;
+    var list=playing(), i;
+    for(i=0;i<list.length;i++) if(list[i].name===last) return;
+    if(list.length) next();
+  }
+
   // Switches set from the phone page win over "on" in slides.json.
   function switches(done){
     var ran=false; function go(){if(!ran){ran=true;if(done) done()}}
     if(!window.TV_SWITCHBOARD){go();return}
     var x=new XMLHttpRequest();
     x.open('GET',window.TV_SWITCHBOARD+'?t='+new Date().getTime(),true);
-    x.onload=function(){try{if(x.status===200) state=JSON.parse(x.responseText)}catch(e){} go()};
+    x.onload=function(){try{if(x.status===200) state=JSON.parse(x.responseText)}catch(e){} go(); skip()};
     x.onerror=go; setTimeout(go,4000);
     x.send();
   }
-  switches(load); setInterval(load,120000); setInterval(switches,20000);
+  switches(load); setInterval(load,120000); setInterval(switches,5000);
 
   // OK/Enter on the remote (or a click) fills the whole screen.
   function full(){
