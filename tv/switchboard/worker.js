@@ -33,7 +33,7 @@ export class Board extends DurableObject {
     await this.ctx.storage.put(name, on);
     return { ...state, [name]: on };
   }
-  // Scans live in their own Board ("scans"): one number per day, shop time.
+  // Scans live in their own Board ("tv-scans"): one number per day, shop time.
   async scan() {
     const n = (await this.ctx.storage.get(day(0))) || 0;
     if (n < 5000) await this.ctx.storage.put(day(0), n + 1);
@@ -48,7 +48,7 @@ export class Board extends DurableObject {
 export default {
   async fetch(req, env) {
     if (req.method === 'OPTIONS') return new Response(null, { headers: HEADERS });
-    const path = new URL(req.url).pathname, scans = env.BOARD.get(env.BOARD.idFromName('scans'));
+    const path = new URL(req.url).pathname, scans = env.BOARD.get(env.BOARD.idFromName('tv-scans'));
     if (path === '/scan') {
       if (req.method === 'POST') await scans.scan();
       return new Response(null, { status: 204, headers: HEADERS });

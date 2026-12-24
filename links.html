@@ -1029,7 +1029,8 @@
 <!-- The QR code on the shop's TV opens /links?tv. Count that scan (a number per day, nothing about the visitor). -->
 <script>
 if(/[?&]tv\b/.test(location.search)){
-  try{navigator.sendBeacon('https://tv-slides.phoneelectrik.workers.dev/scan')}catch(e){}
+  // Automated test browsers are not customers.
+  try{if(!navigator.webdriver) navigator.sendBeacon('https://tv-slides.phoneelectrik.workers.dev/scan')}catch(e){}
   try{history.replaceState(null,'',location.pathname+location.hash)}catch(e){}
 }
 </script>
