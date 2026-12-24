@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Phone ElectriK TV</title>
+<!-- In-store TV slideshow, opened in the TV's web browser at phoneelectrik.com/tv
+     Which slides play: slides.json ("on", optional "from"/"until" times).
+     The page re-reads that list every 2 minutes, so nobody touches the TV.
+     The TV hangs sideways (turned counterclockwise), so the 1080x1920 slides are
+     drawn sideways here. /tv/?upright shows them normally, for phones and computers.
+     Plain old-style JavaScript on purpose: TV browsers are often years behind. -->
+<style>
+html,body{margin:0;padding:0;width:100%;height:100%;overflow:hidden;background:#000;cursor:none}
+#stage{position:absolute;left:50%;top:50%;width:1080px;height:1920px;margin:-960px 0 0 -540px;overflow:hidden;background:#000}
+.s{position:absolute;left:0;top:0;width:1080px;height:1920px;visibility:hidden}
+.s.show{visibility:visible}
+.s img{position:absolute;left:0;top:0;width:1080px;height:1920px}
+.s .lit{opacity:0}
+.s.show .lit{-webkit-animation:glow 1.6s ease-in-out infinite;animation:glow 1.6s ease-in-out infinite}
+@-webkit-keyframes glow{0%,100%{opacity:0}50%{opacity:1}}
+@keyframes glow{0%,100%{opacity:0}50%{opacity:1}}
+#band{position:absolute;left:0;top:0;width:1080px;height:1920px;background:#F26522;visibility:hidden;z-index:9}
+#awake{position:absolute;left:0;top:0;width:2px;height:2px;opacity:.01}
+</style>
+</head>
+<body>
+<video id="awake" src="awake.mp4" muted loop autoplay playsinline></video>
+<div id="stage"><div id="band"></div></div>
+<script>
+(function(){
+  var stage=document.getElementById('stage'), band=document.getElementById('band');
+  var upright=location.search.indexOf('upright')>=0;
+  var all=[], cache={}, current=null, offset=0, timer=null;
+
+  function fit(){
+    var w=window.innerWidth, h=window.innerHeight;
+    var k=upright?Math.min(w/1080,h/1920):Math.min(w/1920,h/1080);
+    var t=(upright?'':'rotate(90deg) ')+'scale('+k+')';
+    stage.style.webkitTransform=t; stage.style.transform=t;
+  }
+  window.onresize=fit; fit();
+
+  // Offset comes from the web server's clock, in case the TV's own clock is wrong.
+  function now(){return new Date().getTime()+offset}
+  function playing(){
+    var out=[],i,s;
+    for(i=0;i<all.length;i++){
+      s=all[i];
+      if(s.on!==true) continue;
+      if(s.from && now()<Date.parse(s.from)) continue;
+      if(s.until && now()>=Date.parse(s.until)) continue;
+      out.push(s);
+    }
+    return out;
+  }
+
+  // Builds a slide off screen; done() runs only once its pictures have loaded.
+  function make(s,done){
+    var c=cache[s.name];
+    if(c && c.v===s.v){done(c.el);return}
+    var el=document.createElement('div'), files=[s.name+'.jpg'], left, failed=false, i;
+    el.className='s';
+    if(s.glow) files.push(s.name+'-lit.jpg');
+    left=files.length;
+    function add(f,lit){
+      var im=new Image();
+      if(lit) im.className='lit';
+      im.onload=function(){
+        if(--left===0 && !failed){
+          if(c && c.el!==current) stage.removeChild(c.el);
+          stage.insertBefore(el,band); cache[s.name]={v:s.v,el:el}; done(el);
+        }
+      };
+      im.onerror=function(){if(!failed){failed=true;done(c?c.el:null)}};
+      im.src='img/'+f+'?v='+s.v;
+      el.appendChild(im);
+    }
+    for(i=0;i<files.length;i++) add(files[i],i===1);
+  }
+
+  // The orange band sweeps down; the slide changes while it covers the screen.
+  function swap(el){
+    if(el===current) return;
+    var old=current; current=el;
+    function flip(){if(old) old.className='s'; el.className='s show'}
+    if(!old){flip();return}
+    var t0=new Date().getTime(), flipped=false;
+    band.style.visibility='visible';
+    var iv=setInterval(function(){
+      var p=(new Date().getTime()-t0)/700;
+      if(p>=.5 && !flipped){flipped=true;flip()}
+      if(p>=1){clearInterval(iv);band.style.visibility='hidden';return}
+      var y='translateY('+Math.round(-1920+p*3840)+'px)';
+      band.style.webkitTransform=y; band.style.transform=y;
+    },33);
+  }
+
+  var last=null;
+  function next(){
+    clearTimeout(timer);
+    var list=playing(), i, at=-1, s;
+    if(!list.length){timer=setTimeout(next,5000);return}
+    for(i=0;i<list.length;i++) if(list[i].name===last) at=i;
+    s=list[(at+1)%list.length]; last=s.name;
+    make(s,function(el){
+      if(el) swap(el);
+      clearTimeout(timer);
+      timer=setTimeout(next, el?s.seconds*1000:2000);
+    });
+  }
+
+  // If the Wi-Fi drops, the slides already loaded just keep playing.
+  function load(){
+    var x=new XMLHttpRequest();
+    x.open('GET','slides.json?t='+new Date().getTime(),true);
+    x.onload=function(){
+      try{
+        var d=JSON.parse(x.responseText).slides, first=!all.length, srv=Date.parse(x.getResponseHeader('Date'));
+        if(srv) offset=srv-new Date().getTime();
+        if(d && d.length){all=d; if(first) next()}
+      }catch(e){}
+    };
+    x.send();
+  }
+  load(); setInterval(load,120000);
+
+  // OK/Enter on the remote (or a click) fills the whole screen.
+  function full(){
+    var e=document.documentElement, f=e.requestFullscreen||e.webkitRequestFullscreen||e.webkitRequestFullScreen;
+    if(f){try{var r=f.call(e); if(r&&r['catch']) r['catch'](function(){})}catch(x){}}
+    keep();
+  }
+  document.onclick=full;
+  document.onkeydown=function(e){if(e.keyCode===13) full()};
+
+  // A tiny silent video keeps running, to discourage the TV's screensaver.
+  var v=document.getElementById('awake');
+  function keep(){try{var p=v.play(); if(p&&p['catch']) p['catch'](function(){})}catch(x){}}
+  keep(); setInterval(function(){if(v.paused) keep()},30000);
+})();
+</script>
+</body>
+</html>

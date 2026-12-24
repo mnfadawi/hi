@@ -16,13 +16,16 @@ Outputs, per mount direction:
 
 Run:    python3 usb-sign/build.py          (everything)
         python3 usb-sign/build.py loop     (only the 5-slide loop)
+        python3 usb-sign/build.py web      (pictures for phoneelectrik.com/tv)
+        python3 usb-sign/build.py tv       (the same, plus the USB backup video)
 Needs Pillow, numpy, ffmpeg, node + playwright.
 """
-import json, os, shutil, subprocess, sys, tempfile
+import hashlib, json, os, shutil, subprocess, sys, tempfile
 import numpy as np
 from PIL import Image
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+TV_DIR = os.path.join(HERE, "..", "tv")
 POSTER = os.path.join(HERE, "..", "tv-poster.png")
 SERVICES_HTML = os.path.join(HERE, "slide2-services.html")
 # 5-slide loop: (page, seconds on screen). Short enough that a walk-in sees
@@ -37,6 +40,7 @@ LOOP_SLIDES = [
 WIPE_S = 0.6          # orange band sweeps down between slides
 PULSE_S = 1.6         # one glow cycle of a slide's [data-pulse] element
 DURATION_LOOP_S = 15 * 60  # its motion costs more bytes; Repeat One loops it
+DURATION_TV_S = 15 * 60  # TV-READY videos: same length as the 5-slide one that loops all day in the shop
 FPS = 30
 SLIDE_S = 15          # 2-slide loop: each slide shows this long, then a clean cut
 SHINE_S = 12          # Welcome loop: one shine sweep per cycle
@@ -234,8 +238,58 @@ def build_loop(tmp):
         print("built 5-slide loop", name)
 
 
+def build_tv(tmp, video=True):
+    """Everything the shop uses now, from ../tv/slides.json:
+      ../tv/img/*.jpg             pictures for the phoneelectrik.com/tv page (all slides,
+                                  so any of them can be switched on without a rebuild)
+      TV-READY/PhoneElectriK-TV.mp4  USB backup (not in git): slides that are on and
+                                  have no from/until date, so it never goes out of date
+    """
+    list_path = os.path.join(TV_DIR, "slides.json")
+    data = json.load(open(list_path))
+    os.makedirs(os.path.join(TV_DIR, "img"), exist_ok=True)
+    usb = []
+    for s in data["slides"]:
+        src, lit, box = os.path.join(HERE, s["page"]), None, None
+        if s["page"] == "welcome":
+            img = load_poster(pure_black=True)
+        elif "data-pulse" in open(src).read():
+            img, lit, box = render_slide(src, tmp, s["name"], lit=True)
+        else:
+            img = render_slide(src, tmp, s["name"])
+        h = hashlib.md5()
+        for pic, suffix in ((img, ""), (lit, "-lit")):
+            if pic is not None:
+                h.update(pic.tobytes())
+                pic.save(os.path.join(TV_DIR, "img", s["name"] + suffix + ".jpg"),
+                         "JPEG", quality=92, progressive=False, optimize=True)
+        s["glow"] = lit is not None
+        s["v"] = h.hexdigest()[:8]      # changes when the picture does: the TV reloads it
+        if s["on"] and not s.get("from") and not s.get("until"):
+            usb.append((img, s["seconds"], lit, box))
+    with open(list_path, "w") as fh:
+        fh.write('{\n  "slides": [\n    '
+                 + ",\n    ".join(json.dumps(s) for s in data["slides"]) + "\n  ]\n}\n")
+    print("built tv/img")
+    if not video:
+        return
+    out_dir = os.path.join(HERE, "TV-READY")
+    os.makedirs(out_dir, exist_ok=True)
+    starts = [sum(s[1] for s in usb[:k]) for k in range(len(usb))]
+    encode(loop_frames(usb), VARIANTS["TV-turned-COUNTERCLOCKWISE"],  # how the shop's TV hangs
+           os.path.join(out_dir, "PhoneElectriK-TV.mp4"), tmp,
+           gop=FPS * max(s[1] for s in usb), duration=DURATION_TV_S, keyframes=starts)
+    print(f"built USB video ({len(usb)} slides, {sum(s[1] for s in usb)} s loop)")
+
+
 def main():
     tmp = tempfile.mkdtemp()
+    if sys.argv[1:] in (["tv"], ["web"]):
+        try:
+            build_tv(tmp, video=sys.argv[1] == "tv")
+        finally:
+            shutil.rmtree(tmp)
+        return
     if sys.argv[1:] == ["loop"]:
         try:
             build_loop(tmp)

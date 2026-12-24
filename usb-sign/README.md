@@ -4,6 +4,28 @@ Files built for a **standard Samsung TV mounted on its side (portrait)**,
 playing from a USB flash drive. **Do not rotate anything with the remote**:
 the picture is already turned inside the file.
 
+## What the shop uses now: `phoneelectrik.com/tv`
+
+The TV's web browser opens that page and plays the slides. It re-reads
+`../tv/slides.json` every 2 minutes, so slides go on and off without touching
+the TV or a USB stick. Press OK on the remote once for full screen.
+
+**Turn a slide on or off:** set `"on"` to `true` or `false` in
+`../tv/slides.json` on `main`. No rebuild needed.
+**Show it only for certain days:** add `"from"` and/or `"until"`, for example
+`"until": "2026-12-26T00:00:00-08:00"`. It then comes off by itself.
+**Add or change a slide:** make or edit a `slide-*.html` here, list it in
+`../tv/slides.json`, and run `python3 usb-sign/build.py web`.
+
+Keep it to 3 or 4 slides of about 8 seconds so customers see all of them.
+To look at it on a phone or computer: `phoneelectrik.com/tv/?upright`.
+
+**USB backup:** `python3 usb-sign/build.py tv` also makes
+`TV-READY/PhoneElectriK-TV.mp4` (not kept in git, about 87 MB). It holds the
+slides that are on, minus any with dates.
+
+Everything below is about the older videos and general TV setup.
+
 ## Which file do I use?
 
 There are two folders. They hold the same sign, turned opposite ways, because
