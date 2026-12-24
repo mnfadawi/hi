@@ -12,8 +12,8 @@ the TV or a USB stick. Press OK on the remote once for full screen.
 
 **On/off switches on a phone:** `/tv/remote/`, opened from the owner's private
 link (the key is after the `#`; never commit it). The switches are remembered by
-`../tv/switchboard/worker.js`, a Cloudflare Worker named `tv-slides` with a KV
-store `SLIDES` and a secret `KEY`. A switch set there wins over `"on"` below.
+`../tv/switchboard/worker.js`, a Cloudflare Worker named `tv-slides` with a
+Durable Object `BOARD` (class `Board`) and a secret `KEY`. A switch set there wins over `"on"` below.
 
 **Default for a slide:** set `"on"` to `true` or `false` in
 `../tv/slides.json` on `main`. No rebuild needed.
