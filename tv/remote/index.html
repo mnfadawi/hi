@@ -53,6 +53,8 @@ document.addEventListener('visibilitychange',()=>{
   }catch(e){return msg('Could not load. Check your internet and open this again.',true)}
   const isOn=s=>s.name in state?state[s.name]:s.on;
   const over=s=>s.until&&Date.now()>=Date.parse(s.until);
+  const early=s=>s.from&&Date.now()<Date.parse(s.from);
+  const day=s=>new Date(s.from).toLocaleDateString('en-US',{month:'short',day:'numeric'});
   const ready='Tap a slide to turn it on or off.';
   msg(ready);
   for(const s of slides){
@@ -61,17 +63,17 @@ document.addEventListener('visibilitychange',()=>{
     const t=document.createElement('span');t.className='t';t.textContent=s.title||s.name;
     const n=document.createElement('small');t.append(n);
     const w=document.createElement('span');w.className='sw';b.append(i,t,w);
-    const draw=()=>{b.setAttribute('aria-checked',isOn(s));n.textContent=over(s)?'Dates have passed, not showing':isOn(s)?'On':'Off'};
+    const draw=()=>{b.setAttribute('aria-checked',isOn(s));n.textContent=over(s)?'Dates have passed, not showing':isOn(s)?(early(s)?'On, starts '+day(s):'On'):'Off'};
     draw();
     b.onclick=async()=>{
       const on=!isOn(s);
-      if(!on&&!slides.some(x=>x!==s&&isOn(x)&&!over(x))) return msg('Keep at least one slide on.',true);
+      if(!on&&!over(s)&&!early(s)&&!slides.some(x=>x!==s&&isOn(x)&&!over(x)&&!early(x))) return msg('Keep at least one slide on.',true);
       b.disabled=true;msg('Saving…');
       try{
         const r=await fetch(TV_SWITCHBOARD,{method:'POST',headers:{Authorization:'Bearer '+key,'Content-Type':'application/json'},body:JSON.stringify({name:s.name,on})});
         if(r.status===403) msg('This link is not allowed to change slides.',true);
         else if(!r.ok) throw 0;
-        else{state[s.name]=on;msg(on?'Saved. It will show on the TV when its turn comes.':'Saved. It comes off the TV in a few seconds.')}
+        else{state[s.name]=on;msg(on?(early(s)?'Saved. It starts showing '+day(s)+'.':'Saved. It will show on the TV when its turn comes.'):'Saved. It comes off the TV in a few seconds.')}
       }catch(e){msg('Not saved. Try again.',true)}
       b.disabled=false;draw();
     };
