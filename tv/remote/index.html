@@ -71,7 +71,7 @@ document.addEventListener('visibilitychange',()=>{
         const r=await fetch(TV_SWITCHBOARD,{method:'POST',headers:{Authorization:'Bearer '+key,'Content-Type':'application/json'},body:JSON.stringify({name:s.name,on})});
         if(r.status===403) msg('This link is not allowed to change slides.',true);
         else if(!r.ok) throw 0;
-        else{state[s.name]=on;msg('Saved. The TV changes in a few seconds.')}
+        else{state[s.name]=on;msg(on?'Saved. It will show on the TV when its turn comes.':'Saved. It comes off the TV in a few seconds.')}
       }catch(e){msg('Not saved. Try again.',true)}
       b.disabled=false;draw();
     };
