@@ -36,6 +36,11 @@ button[aria-checked=false] img{opacity:.35}
 <div id="list"></div>
 <script src="../config.js"></script>
 <script>
+// Coming back to the app after a while: load again, so switches and new slides are current.
+let left=0;
+document.addEventListener('visibilitychange',()=>{
+  if(document.hidden) left=Date.now(); else if(left&&Date.now()-left>5000) location.reload();
+});
 (async()=>{
   const msg=(t,bad)=>{const m=document.getElementById('msg');m.textContent=t;m.className=bad?'bad':''};
   let key=location.hash.slice(1);
