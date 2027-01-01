@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" font-family="-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-weight="800">
+<defs><marker id="a" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="3" markerHeight="3" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0a7a33"/></marker></defs>
+<rect width="800" height="800" rx="18" fill="#eceef1"/>
+<path d="M0 0H130V800H0zM0 670H800V800H0z" fill="#aab4bf"/>
+<path d="M130 20H800V120H130z" fill="#f6c9c9"/>
+<path d="M150 135H440V655H150z" fill="#d9f2e0" stroke="#0a7a33" stroke-width="5"/>
+<path d="M130 290H156V370H130zM255 648H345V670H255z" fill="#d9f2e0"/>
+<path d="M455 135H780V655H540V330L455 255z" fill="#fff" stroke="#8c939b" stroke-width="3"/>
+<path d="M455 135H655V330H540L455 255z" fill="#F26522"/>
+<path d="M455 255L540 330" stroke="#0a7a33" stroke-width="16" stroke-linecap="round"/>
+<g fill="none" stroke="#0a7a33" stroke-width="16"><path d="M65 330H215" marker-end="url(#a)"/><path d="M300 735V600" marker-end="url(#a)"/><path d="M385 400C400 350 430 330 470 312" stroke-width="10" stroke-dasharray="4 16" stroke-linecap="round"/></g>
+<path d="M165 43l54 54M219 43l-54 54" stroke="#b71c1c" stroke-width="14" stroke-linecap="round"/>
+<g fill="#b71c1c"><text x="245" y="85" font-size="40">ALLEY: not this way</text></g>
+<g fill="#fff" text-anchor="middle"><text x="558" y="200" font-size="31">PHONE</text><text x="558" y="236" font-size="31">ELECTRIK</text></g>
+<g fill="#0a5c28"><text x="295" y="450" font-size="52" text-anchor="middle">PARK</text><text x="295" y="505" font-size="52" text-anchor="middle">HERE</text><text x="558" y="385" font-size="36">Front door</text><text x="558" y="428" font-size="36">101</text></g>
+<text x="558" y="560" font-size="27" fill="#59616a">Other stores</text>
+<g fill="#1d232a"><text x="400" y="752" font-size="36">Artesia Blvd</text><text transform="translate(50 660) rotate(-90)" font-size="36">Crenshaw Blvd</text></g>
+</svg>
