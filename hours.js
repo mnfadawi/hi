@@ -14,9 +14,10 @@
   CLOSED_DATES.forEach(function (d) { HOLIDAYS[d] = { season: 'Special', greet: 'Thank you', open: null, once: true }; });
   var ONCE_DAYS = 7;
   // Season: December 1 through January 1, every year. On January 2 it is all gone.
-  // The holiday box is up all season. The pop-up shows each visitor all the dates once a week,
-  // then just the nearest holiday once a day, starting DAILY days before it.
-  var DAILY = 3;
+  // The holiday box is up all season. The pop-up shows every time someone opens or reloads the
+  // website, or comes back to it after AWAY minutes. It does not repeat while they go from page to page.
+  // It lists all the dates, then just the nearest holiday starting NEAR days before it.
+  var NEAR = 3, AWAY = 5;
   // Wording rule: say we are closed for the holiday. Never say nobody is at the store.
   var REPLY = ' Call or text anytime. If we\u2019re closed, we\u2019ll get back to you when we reopen.';
   var DAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
@@ -94,17 +95,24 @@
     set(document.getElementById('pe-year'), rows(holidays(now, 366)));
   }
 
-  // Pop-up: see "Season" at the top for how often each visitor gets it.
+  // When this visitor was last on the site, in this tab only.
+  function left() { try { sessionStorage.setItem('peLeft', Date.now()); } catch (e) {} }
+  function justHere() { try { return Date.now() - sessionStorage.getItem('peLeft') < AWAY * 6e4; } catch (e) { return false; } }
+  // True when they only moved from one of our pages to another (or pressed Back).
+  function samePerson() {
+    var n = performance.getEntriesByType && performance.getEntriesByType('navigation')[0], old = performance.navigation || {};
+    var type = n ? n.type : ['navigate', 'reload', 'back_forward'][old.type];
+    if (type === 'reload' || !justHere()) return false;
+    return type === 'back_forward' || document.referrer.indexOf(location.protocol + '//' + location.host + '/') === 0;
+  }
+
+  // Pop-up: see "Season" at the top for when it shows.
   function popup() {
-    var now = shopNow(), list = season(now), key = 'peHoliday', today = day(now.base, 0).iso, last;
+    var now = shopNow(), list = season(now), up = document.getElementById('pe-cover') || document.getElementById('pe-pop');
+    if (up) up.parentNode.removeChild(up);
     if (!list.length) return;
-    var hol = list[0].hol, near = list[0].ahead <= DAILY, same = function (x) { return x.hol.season === hol.season; };
-    try {
-      last = Date.parse(localStorage.getItem(key));
-      if (now.base - last < (near ? 1 : 7) * 864e5) return;
-      localStorage.setItem(key, today);
-    } catch (e) {}
-    if (near) list = list.filter(function (x) { return same(x) || x.ahead <= DAILY; });
+    var hol = list[0].hol, near = list[0].ahead <= NEAR, same = function (x) { return x.hol.season === hol.season; };
+    if (near) list = list.filter(function (x) { return same(x) || x.ahead <= NEAR; });
     var title = list.every(same) ? hol.season : 'Holiday';
     var modern = !!(window.HTMLDialogElement && HTMLDialogElement.prototype.showModal);
     var r = status(now), d = document.createElement(modern ? 'dialog' : 'div');
@@ -151,7 +159,14 @@
   document.head.appendChild(css);
 
   function safe(f) { try { f(); } catch (e) {} } // on any error the regular hours written in the page stay up
-  safe(run); safe(google); safe(popup);
+  safe(run); safe(google);
+  if (!samePerson()) safe(popup);
+  left();
   setInterval(function () { safe(run); }, 30000);
-  document.addEventListener('visibilitychange', function () { if (!document.hidden) safe(run); });
+  document.addEventListener('visibilitychange', function () { 
+    if (document.hidden) return left();
+    safe(run);
+    if (!justHere()) safe(popup);
+  });
+  window.addEventListener('pagehide', left);
 })();
