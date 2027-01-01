@@ -14,9 +14,9 @@
   CLOSED_DATES.forEach(function (d) { HOLIDAYS[d] = { season: 'Special', greet: 'Thank you', open: null, once: true }; });
   var ONCE_DAYS = 7;
   // Season: December 1 through January 1, every year. On January 2 it is all gone.
-  // The holiday box is up all season. The pop-up shows every time someone opens or reloads the
-  // website, or comes back to it after AWAY minutes. It does not repeat while they go from page to page.
-  // It lists all the dates, then just the nearest holiday starting NEAR days before it.
+  // The bar at the top of every page and the holiday box are up all season.
+  // The pop-up comes NEAR days before a holiday, each time someone opens or reloads the website, or comes
+  // back to it after AWAY minutes. It does not repeat while they go from page to page.
   var NEAR = 3, AWAY = 5;
   // Wording rule: say we are closed for the holiday. Never say nobody is at the store.
   var REPLY = ' Call or text anytime. If we\u2019re closed, we\u2019ll get back to you when we reopen.';
@@ -73,6 +73,38 @@
   }
   function set(el, html) { if (el && el._pe !== html) { el.innerHTML = html; el._pe = html; } }
 
+  // Just the nearest holiday (Christmas first, then New Year's), and anything else that is close.
+  function nearest(list) { return list.filter(function (x) { return x.hol.season === list[0].hol.season || x.ahead <= NEAR; }); }
+  function title(list) { return (list.every(function (x) { return x.hol.season === list[0].hol.season; }) ? list[0].hol.season : 'Holiday') + ' Hours'; }
+
+  // Thin bar at the very top of every page. Tapping it opens the full list on the contact page.
+  function bar(soon) {
+    var b = document.getElementById('pe-bar'), head = document.querySelector('header') || document.body, had = !!b;
+    if (!soon.length) { if (b) b.parentNode.removeChild(b); }
+    else {
+      if (!b) { b = document.createElement('a'); b.id = 'pe-bar'; b.href = 'contact.html#holiday-hours'; head.insertBefore(b, head.firstChild);
+        if (head === document.body && getComputedStyle(head).display === 'flex') b.className = 'pe-float';
+      }
+      var list = nearest(soon);
+      set(b, '<b>' + title(list) + ':</b> ' + list.map(function (d) { return '<span>' + d.week.slice(0, 3) + ', ' + d.date + ' <b>' + range(d.open) + '</b></span>'; }).join(' &middot; '));
+      if (b.className) head.style.paddingTop = b.offsetHeight + 'px';
+    }
+    if (had !== !!soon.length) { // let the page make room for the taller header
+      var e = document.createEvent('Event'); e.initEvent('resize', false, false); window.dispatchEvent(e);
+    }
+  }
+
+  // Holiday box: goes up and comes down by itself.
+  function box(soon) {
+    var b = document.getElementById('pe-holiday'), at = document.getElementById('qinfo') || document.getElementById('today') || document.querySelector('[data-holiday-after]');
+    if (soon.length && !b && at) { b = document.createElement('div'); b.id = 'pe-holiday'; at.parentNode.insertBefore(b, at.nextSibling); }
+    if (b) {
+      b.hidden = !soon.length;
+      var shut = soon.some(function (d) { return !d.open; });
+      set(b, '<p>' + (soon.every(function (d) { return d.hol.once; }) ? 'Special' : 'Holiday') + ' Hours</p><ul>' + rows(soon) + '</ul><small>Normal hours all other days.' + (shut ? REPLY : '') + '</small>');
+    }
+  }
+
   function run() {
     var now = shopNow(), r = status(now), el;
     if ((el = document.getElementById('oc-top'))) {
@@ -82,15 +114,8 @@
     set(document.querySelector('#qinfo .oh'), '<span class="' + (r.open ? 'oh-open' : 'oh-closed') + '">' + r.s + '</span> &middot; ' + r.m);
     set(document.getElementById('today'), '<span class="' + (r.open ? 'is-open' : 'is-closed') + '">' + r.s + '</span> &middot; ' + r.m);
 
-    // Holiday box: goes up and comes down by itself.
     var soon = season(now);
-    var box = document.getElementById('pe-holiday'), at = document.getElementById('qinfo') || document.getElementById('today') || document.querySelector('[data-holiday-after]');
-    if (soon.length && !box && at) { box = document.createElement('div'); box.id = 'pe-holiday'; at.parentNode.insertBefore(box, at.nextSibling); }
-    if (box) {
-      box.hidden = !soon.length;
-      var shut = soon.some(function (d) { return !d.open; });
-      set(box, '<p>' + (soon.every(function (d) { return d.hol.once; }) ? 'Special' : 'Holiday') + ' Hours</p><ul>' + rows(soon) + '</ul><small>Normal hours all other days.' + (shut ? REPLY : '') + '</small>');
-    }
+    bar(soon); box(soon);
     // Every holiday in the coming year (contact page).
     set(document.getElementById('pe-year'), rows(holidays(now, 366)));
   }
@@ -110,14 +135,13 @@
   function popup() {
     var now = shopNow(), list = season(now), up = document.getElementById('pe-cover') || document.getElementById('pe-pop');
     if (up) up.parentNode.removeChild(up);
-    if (!list.length) return;
-    var hol = list[0].hol, near = list[0].ahead <= NEAR, same = function (x) { return x.hol.season === hol.season; };
-    if (near) list = list.filter(function (x) { return same(x) || x.ahead <= NEAR; });
-    var title = list.every(same) ? hol.season : 'Holiday';
+    if (!list.length || list[0].ahead > NEAR) return;
+    var hol = list[0].hol;
+    list = nearest(list);
     var modern = !!(window.HTMLDialogElement && HTMLDialogElement.prototype.showModal);
     var r = status(now), d = document.createElement(modern ? 'dialog' : 'div');
     d.id = 'pe-pop'; d.setAttribute('aria-labelledby', 'pe-pop-t');
-    d.innerHTML = '<h2 id="pe-pop-t">' + title + ' Hours</h2><ul>' + rows(list) + '</ul><p><b>' + r.s + '</b><br>' + r.m + '</p>' +
+    d.innerHTML = '<h2 id="pe-pop-t">' + title(list) + '</h2><ul>' + rows(list) + '</ul><p><b>' + r.s + '</b><br>' + r.m + '</p>' +
       '<small>' + (list.some(function (x) { return !x.open; }) ? REPLY : '') + '</small><p class="pe-greet">' + hol.greet + ' from Phone ElectriK!</p><button type="button">OK, got it</button>';
     if (modern) {
       d.addEventListener('click', function (e) { if (e.target === d) d.close(); });
@@ -142,6 +166,8 @@
     [].forEach.call(document.querySelectorAll('script[type="application/ld+json"]'), function (s) {
       if (s.textContent.indexOf('openingHoursSpecification') < 0) return;
       var j = JSON.parse(s.textContent); if (!j.openingHoursSpecification) return;
+      // The first is the way Google documents it, the second is the schema.org way.
+      j.openingHoursSpecification = [].concat(j.openingHoursSpecification, list);
       j.specialOpeningHoursSpecification = list; s.textContent = JSON.stringify(j);
     });
   }
@@ -152,6 +178,7 @@
     '#pe-holiday ul,#pe-year{list-style:none;margin:0;padding:0}#pe-holiday li,#pe-year li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 12px;padding:7px 0;border-top:1px solid #ddd;color:#111}' +
     '.pe-shut{color:#b42318}#pe-holiday small{display:block;margin-top:6px;font-size:.88rem;color:#444;text-align:center}#today{text-align:center}' +
     '#pe-pop{box-sizing:border-box;width:calc(100vw - 32px);max-width:420px;max-height:calc(100vh - 32px);overflow:auto;margin:auto;padding:24px 20px 20px;border:3px solid #F26522;border-radius:18px;background:#fff;color:#111;text-align:center;font-size:1.05rem;line-height:1.4}' +
+    '#pe-bar{display:block;box-sizing:border-box;width:100%;margin:0;padding:8px 12px;background:#F26522;color:#111;font:500 15px/1.35 Inter,Arial,sans-serif;text-align:center;text-decoration:none}#pe-bar.pe-float{position:absolute;top:0;left:0}#pe-bar b{font-weight:800}#pe-bar span{white-space:nowrap}' +
     '#pe-cover{position:fixed;top:0;right:0;bottom:0;left:0;z-index:2147483647;display:flex;padding:16px;background:rgba(0,0,0,.65)}' +
     '#pe-pop::backdrop{background:rgba(0,0,0,.65)}#pe-pop h2{margin:0 0 12px;font-size:1.7rem;font-weight:900;color:#111}#pe-pop ul{list-style:none;margin:0;padding:0}' +
     '#pe-pop li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 12px;padding:11px 0;border-top:1px solid #ddd;text-align:left;color:#111}#pe-pop p{margin:0;padding:12px 0;border-top:1px solid #ddd;color:#111}' +
@@ -159,9 +186,30 @@
   document.head.appendChild(css);
 
   function safe(f) { try { f(); } catch (e) {} } // on any error the regular hours written in the page stay up
-  safe(run); safe(google);
-  if (!samePerson()) safe(popup);
-  left();
+  // This file loads in the page's <head>, so the bar is there from the first moment and nothing jumps.
+  var padded = false;
+  function early() {
+    var soon = season(shopNow()), head = document.querySelector('header');
+    if (!document.getElementById('pe-bar') && (head || document.querySelector('body > .page > *'))) bar(soon);
+    if (head && !padded && head.nextElementSibling) { // the whole header has loaded
+      var q = document.getElementById('qbar'), home = /^\/(index(\.html)?)?$/.test(location.pathname);
+      document.body.style.paddingTop = head.offsetHeight - (home && q && head.contains(q) ? q.offsetHeight : 0) + 'px';
+      padded = true;
+    }
+    if (!document.getElementById('pe-holiday')) box(soon);
+  }
+  safe(early);
+  if (document.readyState === 'loading' && window.MutationObserver) {
+    var watch = new MutationObserver(function () { safe(early); });
+    watch.observe(document.documentElement, { childList: true, subtree: true });
+    document.addEventListener('DOMContentLoaded', function () { watch.disconnect(); });
+  }
+  function start() {
+    safe(run); safe(google);
+    if (!samePerson()) safe(popup);
+    left();
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
   setInterval(function () { safe(run); }, 30000);
   document.addEventListener('visibilitychange', function () { 
     if (document.hidden) return left();
