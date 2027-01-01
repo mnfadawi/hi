@@ -7,6 +7,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="180x180" href="/apple-touch-icon.png" />
   <link rel="shortcut icon" href="/favicon.ico" />
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
   <link rel="manifest" href="/site.webmanifest" />
@@ -18,7 +19,7 @@
   <meta property="og:title" content="Phone ElectriK — Links" />
   <meta property="og:description" content="Call us, get directions, follow us on social media, and leave us a review — all in one place." />
   <meta property="og:url" content="https://phoneelectrik.com/links" />
-  <meta property="og:image" content="https://phoneelectrik.com/og-image.png" />
+  <meta property="og:image" content="https://phoneelectrik.com/share-image.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;900&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet" />
@@ -561,6 +562,7 @@
   @media (prefers-reduced-motion: reduce) { .swipe-hint, .next-peek span, .slide-nav.next.pulse, .scroll-cue span { animation: none !important; } }
   .slide .slide-title { padding-right: 52px; }
 </style>
+<script src="hours.js"></script>
 </head>
 <body>
 
@@ -569,7 +571,7 @@
   <!-- BRAND (compact so the buttons show on the first screen) -->
   <div class="brand brand-compact">
     <img src="logo-pe.png" alt="Phone ElectriK Logo" class="brand-logo" width="110" height="110" />
-    <div class="brand-name">Phone ElectriK</div>
+    <h1 class="brand-name">Phone ElectriK</h1>
     <div class="brand-tag">Phone Repair &middot; Buy &amp; Sell &middot; Torrance, CA</div>
     <span class="connect-label">Most repairs done while you wait</span>
     <div class="brand-tag" style="white-space:normal">90-day warranty &middot; No appointment needed</div>
@@ -639,7 +641,7 @@
           <li><b>Affordable</b> &amp; <b>honest</b> pricing</li>
           <li><b>No appointment</b> needed</li>
         </ul>
-        <p class="card-note">4.7&#9733; Yelp (268+ reviews) &middot; 4.6&#9733; Google</p>
+        <p class="card-note">4.8&#9733; Google (400+ reviews) &middot; 4.7&#9733; Yelp (300+ reviews)</p>
         <div class="divider-line"></div>
         <p class="story-head">Repair it. Don&rsquo;t replace it.</p>
         <div class="stat-row">
@@ -1012,6 +1014,5 @@ if(/[?&]tv\b/.test(location.search)){
   try{history.replaceState(null,'',location.pathname+location.hash)}catch(e){}
 }
 </script>
-<script src="hours.js" defer></script>
 </body>
 </html>

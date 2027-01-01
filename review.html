@@ -12,6 +12,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="180x180" href="/apple-touch-icon.png" />
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
   <link rel="shortcut icon" href="/favicon.ico" />
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
@@ -21,11 +22,11 @@
   <meta name="description" content="See what customers are saying about Phone ElectriK, and leave us a review on Yelp or Google — it takes less than a minute and means a lot to us." />
   <link rel="canonical" href="https://phoneelectrik.com/review.html" />
   <meta property="og:url" content="https://phoneelectrik.com/review.html" />
-  <meta property="og:image" content="https://phoneelectrik.com/og-image.png" />
+  <meta property="og:image" content="https://phoneelectrik.com/share-image.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:image" content="https://phoneelectrik.com/og-image.png" />
+  <meta name="twitter:image" content="https://phoneelectrik.com/share-image.png" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -34,22 +35,7 @@
     "url": "https://phoneelectrik.com/review.html",
     "image": "https://phoneelectrik.com/logo-pe.png",
     "telephone": "+13233486756",
-    "address": { "@type": "PostalAddress", "streetAddress": "3025 Artesia Blvd STE 101", "addressLocality": "Torrance", "addressRegion": "CA", "postalCode": "90504", "addressCountry": "US" },
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.7", "reviewCount": "268" },
-    "review": [
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Dania F." },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
-        "reviewBody": "I went in to repair my phone's speaker. I was helped promptly by Mahmoud, who was very sweet and knowledgeable. He gave me a complimentary cleaning since I got a privacy screen, and now people can hear me speak on the phone clearly. Honestly couldn't believe how quick they were able to fix it — I was dealing with this issue for months. […] I'd trust these guys with all my electronics!!"
-      },
-      {
-        "@type": "Review",
-        "author": { "@type": "Person", "name": "Riki Fried" },
-        "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
-        "reviewBody": "Sha helped me at the store. He was fantastic. He diagnosed the problem, fixed it quickly and the whole time he had such a pleasant demeanor and a smile on his face. I highly recommend this store to repair your phones. Mine was an iPhone and he repaired it with iPhone parts. […]"
-      }
-    ]
+    "address": { "@type": "PostalAddress", "streetAddress": "3025 Artesia Blvd STE 101", "addressLocality": "Torrance", "addressRegion": "CA", "postalCode": "90504", "addressCountry": "US" }
   }
   </script>
   <style>
@@ -97,7 +83,7 @@
     .nav-call{background:linear-gradient(135deg,#e05010,#F26522)!important;color:#fff!important;margin:10px 20px 2px!important;padding:13px 22px!important;border-radius:8px!important;text-align:center;border-bottom:none!important;display:block}
     .hamburger{display:flex;background:rgba(242,101,34,.12);border:2px solid rgba(242,101,34,.55);padding:11px 20px;cursor:pointer;align-items:center;gap:11px;flex-shrink:0;border-radius:10px;transition:background .2s,border-color .2s,box-shadow .2s;margin-right:12px}
     .hamburger:hover,.hamburger.open{background:rgba(242,101,34,.22);border-color:#F26522;box-shadow:0 0 20px rgba(242,101,34,.3)}
-    .ham-label{font-size:1rem;font-weight:900;color:#F26522;letter-spacing:.06em;text-transform:uppercase}
+    .ham-label{font-size:1rem;font-weight:900;color:#B8460F;letter-spacing:.06em;text-transform:uppercase}
     .ham-icon{display:flex;flex-direction:column;gap:6px}
     .ham-icon span{display:block;width:28px;height:3px;background:#F26522;border-radius:3px;transition:transform .3s,opacity .3s}
     .hamburger.open .ham-icon span:first-child{transform:rotate(45deg) translate(5.5px,5.5px)}
@@ -294,7 +280,7 @@
 body{background:#fff!important;color:#1d1d1f}
 /* top info line */
 .service-bar.sb-slim{background:#fff5ee!important;color:#5a4636!important;border-bottom:1px solid #fde3d2!important}
-.service-bar.sb-slim b{color:#E05818!important}
+.service-bar.sb-slim b{color:#B8460F!important}
 /* header */
 header{box-shadow:0 1px 10px rgba(0,0,0,.06)!important}
 .header-brand{background:#fff!important;border-bottom:2px solid #F26522!important}
@@ -1114,6 +1100,7 @@ a.fd-t:hover{border-color:#1a7f37}
 [id]{scroll-margin-top:12px}
 .srch-top .srch-tip{margin:4px 6px;font-size:.92rem;color:#333}
 </style>
+<script src="hours.js"></script>
 </head>
 <body>
 
@@ -1141,7 +1128,7 @@ a.fd-t:hover{border-color:#1a7f37}
       <li><a href="index.html">🏠 Home</a></li>
       <li><a href="services.html">🔧 Repair Services</a></li>
       <li><a href="brands.html#models">📱 Find Your Device</a></li>
-      <li><a href="accessories.html">🛍️ Accessories &amp; Phones</a></li>
+      <li><a href="accessories.html">🛒 Accessories &amp; Phones</a></li>
       <li><a href="review.html" class="active">⭐ Reviews</a></li>
       <li><a href="social.html">📲 Follow Us</a></li>
       <li><a href="about.html">ℹ️ About Us</a></li>
@@ -1167,8 +1154,8 @@ a.fd-t:hover{border-color:#1a7f37}
       <div class="rating-top">
         <div class="rating-stars">★★★★★</div>
         <div class="rating-scores">
-          <div class="rating-score"><strong>4.7</strong><span>Yelp · 268 reviews</span></div>
-          <div class="rating-score"><strong>4.6</strong><span>Google · 168 reviews</span></div>
+          <div class="rating-score"><strong>4.7</strong><span>Yelp · 300+ reviews</span></div>
+          <div class="rating-score"><strong>4.8</strong><span>Google · 400+ reviews</span></div>
         </div>
       </div>
       <hr class="review-divider" />
@@ -1218,7 +1205,7 @@ a.fd-t:hover{border-color:#1a7f37}
 <nav class="nextp" aria-label="More pages">
   <p class="np-t">There&rsquo;s more to see &mdash; page 4 of 8</p>
   <div class="np-row">
-    <a class="np-prev" href="accessories.html"><small>&larr; Back</small><b>🛍️ Accessories &amp; Phones</b></a>
+    <a class="np-prev" href="accessories.html"><small>&larr; Back</small><b>🛒 Accessories &amp; Phones</b></a>
     <a class="np-next" href="social.html"><small>Next page &rarr;</small><b>📲 Follow Us</b></a>
   </div>
 </nav>
@@ -1339,7 +1326,6 @@ document.querySelectorAll('a[data-sms]').forEach(function(a){if(window.peSms)a.h
 document.querySelectorAll('button[data-yt]').forEach(function(b){b.addEventListener('click',function(){var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+b.getAttribute('data-yt')+'?autoplay=1&mute=1';f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;f.title=b.getAttribute('aria-label');b.replaceWith(f)})});
 </script>
 <script id="v11pad">(function(){var hd=document.querySelector("header");if(!hd)return;var qb=document.getElementById("qbar");if(qb&&!hd.contains(qb))qb=null;var home=!!(qb&&document.getElementById("hbtns"));function fp(){var h=hd.offsetHeight;if(home)h-=qb.offsetHeight;document.body.style.paddingTop=h+"px";}fp();window.addEventListener("resize",fp);window.addEventListener("load",fp);if("ResizeObserver" in window)new ResizeObserver(fp).observe(hd);})();</script>
-<script src="hours.js" defer></script>
 <script src="site-search.js" defer></script>
 </body>
 </html>
