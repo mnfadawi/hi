@@ -8,6 +8,11 @@
     '12-31': { name: 'New Year\u2019s Eve', season: 'New Year\u2019s', greet: 'Happy New Year', open: [10, 16] },
     '01-01': { name: 'New Year\u2019s Day', season: 'New Year\u2019s', greet: 'Happy New Year', open: null }
   };
+  // Other closed days, by exact date ('2027-07-04'). Shown only as "Closed", starting a week before.
+  // Add a date only after the owner has confirmed it.
+  var CLOSED_DATES = [];
+  CLOSED_DATES.forEach(function (d) { HOLIDAYS[d] = { season: 'Special', greet: 'Thank you', open: null, once: true }; });
+  var ONCE_DAYS = 7;
   // Season: December 1 through January 1, every year. On January 2 it is all gone.
   // The holiday box is up all season. The pop-up shows each visitor all the dates once a week,
   // then just the nearest holiday once a day, starting DAILY days before it.
@@ -29,9 +34,9 @@
     return { base: Date.UTC(v.year, v.month - 1, v.day), hour: v.hour % 24 + v.minute / 60 };
   }
   function day(base, ahead) {
-    var d = new Date(base + ahead * 864e5), hol = HOLIDAYS[two(d.getUTCMonth() + 1) + '-' + two(d.getUTCDate())];
+    var d = new Date(base + ahead * 864e5), iso = d.toISOString().slice(0, 10), hol = HOLIDAYS[iso] || HOLIDAYS[iso.slice(5)];
     return {
-      ahead: ahead, iso: d.toISOString().slice(0, 10), hol: hol, open: hol ? hol.open : WEEK[d.getUTCDay()],
+      ahead: ahead, iso: iso, hol: hol, open: hol ? hol.open : WEEK[d.getUTCDay()],
       week: DAYS[d.getUTCDay()], date: MONTHS[d.getUTCMonth()] + ' ' + d.getUTCDate()
     };
   }
@@ -44,25 +49,25 @@
     var t = day(now.base, 0), n = nextOpen(now);
     if (t.open && now.hour >= t.open[0] && now.hour < t.open[1]) return { open: true, s: 'Open now', m: 'Closes at ' + time(t.open[1]) + ' today' + (t.hol ? ' (' + t.hol.name + ')' : '') };
     var why = ''; // closed on the days in between: say which holiday it is
-    for (var i = 1, d; i < n.ahead; i++) { d = day(now.base, i); if (d.hol) { why = ' (closed ' + when(d) + ' for ' + d.hol.name + ')'; break; } }
-    return { open: false, s: t.hol && !t.open ? 'Closed for ' + t.hol.name : 'Closed now', m: 'Opens ' + when(n) + ' at ' + time(n.open[0]) + why };
+    for (var i = 1, d; i < n.ahead; i++) { d = day(now.base, i); if (d.hol) { why = ' (closed ' + when(d) + (d.hol.name ? ' for ' + d.hol.name : '') + ')'; break; } }
+    return { open: false, s: t.hol && !t.open ? (t.hol.name ? 'Closed for ' + t.hol.name : 'Closed today') : 'Closed now', m: 'Opens ' + when(n) + ' at ' + time(n.open[0]) + why };
   }
 
-  // The holidays left this season, or none when it is not the season.
+  // What to announce now: the December holidays all season long, and any other closed day when it is near.
   function season(now) {
     var d = new Date(now.base), on = d.getUTCMonth() === 11 || (d.getUTCMonth() === 0 && d.getUTCDate() === 1);
-    return on ? holidays(now, 31) : [];
+    return holidays(now, 31).filter(function (x) { return x.hol.once || on; });
   }
 
   // Holidays still ahead of us within the next `days` days (a short day drops off once it is over).
   function holidays(now, days) {
     var out = [], seen = {};
-    for (var i = 0; i <= days; i++) { var d = day(now.base, i); if (d.hol && !seen[d.hol.name] && !(i === 0 && d.open && now.hour >= d.open[1])) { seen[d.hol.name] = 1; out.push(d); } }
+    for (var i = 0; i <= days; i++) { var d = day(now.base, i), id = d.hol && (d.hol.once ? d.iso : d.hol.name); if (id && !seen[id] && !(i === 0 && d.open && now.hour >= d.open[1])) { seen[id] = 1; if (!d.hol.once || i <= ONCE_DAYS) out.push(d); } }
     return out;
   }
   function rows(list) {
     return list.map(function (d) {
-      return '<li><span><b>' + d.hol.name + '</b> ' + d.week.slice(0, 3) + ', ' + d.date + '</span> <b class="' + (d.open ? '' : 'pe-shut') + '">' + range(d.open) + '</b></li>';
+      return '<li><span>' + (d.hol.name ? '<b>' + d.hol.name + '</b> ' + d.week.slice(0, 3) : '<b>' + d.week) + ', ' + d.date + (d.hol.name ? '' : '</b>') + '</span> <b class="' + (d.open ? '' : 'pe-shut') + '">' + range(d.open) + '</b></li>';
     }).join('');
   }
   function set(el, html) { if (el && el._pe !== html) { el.innerHTML = html; el._pe = html; } }
@@ -83,12 +88,13 @@
     if (box) {
       box.hidden = !soon.length;
       var shut = soon.some(function (d) { return !d.open; });
-      set(box, '<p>Holiday Hours</p><ul>' + rows(soon) + '</ul><small>Normal hours all other days.' + (shut ? REPLY : '') + '</small>');
+      set(box, '<p>' + (soon.every(function (d) { return d.hol.once; }) ? 'Special' : 'Holiday') + ' Hours</p><ul>' + rows(soon) + '</ul><small>Normal hours all other days.' + (shut ? REPLY : '') + '</small>');
     }
     // Every holiday in the coming year (contact page).
     set(document.getElementById('pe-year'), rows(holidays(now, 366)));
   }
 
+  // Pop-up: see "Season" at the top for how often each visitor gets it.
   function popup() {
     var now = shopNow(), list = season(now), key = 'peHoliday', today = day(now.base, 0).iso, last;
     if (!list.length || !window.HTMLDialogElement) return;
@@ -98,8 +104,8 @@
       if (now.base - last < (near ? 1 : 7) * 864e5) return;
       localStorage.setItem(key, today);
     } catch (e) {}
-    var title = near || list.every(same) ? hol.season : 'Holiday';
-    if (near) list = list.filter(same);
+    if (near) list = list.filter(function (x) { return same(x) || x.ahead <= DAILY; });
+    var title = list.every(same) ? hol.season : 'Holiday';
     var r = status(now), d = document.createElement('dialog');
     d.id = 'pe-pop'; d.setAttribute('aria-labelledby', 'pe-pop-t');
     d.innerHTML = '<h2 id="pe-pop-t">' + title + ' Hours</h2><ul>' + rows(list) + '</ul><p><b>' + r.s + '</b><br>' + r.m + '</p>' +
