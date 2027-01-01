@@ -3,12 +3,13 @@
 (function () {
   var WEEK = [[10, 18], [9, 20], [9, 20], [9, 20], [9, 20], [9, 20], [9, 20]]; // Sunday first
   var HOLIDAYS = {
-    '12-24': { name: 'Christmas Eve', open: [10, 16] },
-    '12-25': { name: 'Christmas Day', open: null },
-    '12-31': { name: 'New Year\u2019s Eve', open: [10, 16] },
-    '01-01': { name: 'New Year\u2019s Day', open: null }
+    '12-24': { name: 'Christmas Eve', season: 'Christmas', greet: 'Happy Holidays', open: [10, 16] },
+    '12-25': { name: 'Christmas Day', season: 'Christmas', greet: 'Happy Holidays', open: null },
+    '12-31': { name: 'New Year\u2019s Eve', season: 'New Year\u2019s', greet: 'Happy New Year', open: [10, 16] },
+    '01-01': { name: 'New Year\u2019s Day', season: 'New Year\u2019s', greet: 'Happy New Year', open: null }
   };
   var NOTICE_DAYS = 7; // show the holiday notice this many days ahead
+  var POPUP_DAYS = 3;  // start the pop-up this many days ahead
   // Wording rule: say we are closed for the holiday. Never say nobody is at the store.
   var REPLY = ' Call or text anytime. If we\u2019re closed, we\u2019ll get back to you when we reopen.';
   var DAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
@@ -68,7 +69,9 @@
     set(document.getElementById('today'), '<span class="' + (r.open ? 'is-open' : 'is-closed') + '">' + r.s + '</span> &middot; ' + r.m);
 
     // Holiday notice: appears by itself before a holiday and goes away after it.
-    var soon = holidays(now, NOTICE_DAYS), box = document.getElementById('pe-holiday'), at = document.getElementById('qinfo') || document.getElementById('today') || document.querySelector('[data-holiday-after]');
+    var soon = holidays(now, NOTICE_DAYS + 1); // one extra day, so an Eve is never listed without its Day
+    if (soon.length && soon[0].ahead > NOTICE_DAYS) soon = [];
+    var box = document.getElementById('pe-holiday'), at = document.getElementById('qinfo') || document.getElementById('today') || document.querySelector('[data-holiday-after]');
     if (soon.length && !box && at) { box = document.createElement('div'); box.id = 'pe-holiday'; at.parentNode.insertBefore(box, at.nextSibling); }
     if (box) {
       box.hidden = !soon.length;
@@ -79,15 +82,17 @@
     set(document.getElementById('pe-year'), rows(holidays(now, 366)));
   }
 
-  // Pop-up on a holiday and the day before it. Each visitor sees it once a day.
+  // Pop-up for the nearest holiday only (Christmas, or New Year's). Each visitor sees it once a day.
   function popup() {
-    var now = shopNow(), list = holidays(now, 1), key = 'peHoliday', today = day(now.base, 0).iso;
-    if (!list.length || !window.HTMLDialogElement) return;
+    var now = shopNow(), list = holidays(now, 7), key = 'peHoliday', today = day(now.base, 0).iso;
+    if (!list.length || list[0].ahead > POPUP_DAYS || !window.HTMLDialogElement) return;
+    var hol = list[0].hol;
+    list = list.filter(function (x) { return x.hol.season === hol.season; });
     try { if (localStorage.getItem(key) === today) return; localStorage.setItem(key, today); } catch (e) {}
     var r = status(now), d = document.createElement('dialog');
     d.id = 'pe-pop'; d.setAttribute('aria-labelledby', 'pe-pop-t');
-    d.innerHTML = '<h2 id="pe-pop-t">Holiday Hours</h2><ul>' + rows(list) + '</ul><p><b>' + r.s + '</b><br>' + r.m + '</p>' +
-      '<small>' + (list.some(function (x) { return !x.open; }) ? REPLY + ' ' : '') + 'Happy Holidays from Phone ElectriK!</small><form method="dialog"><button>OK, got it</button></form>';
+    d.innerHTML = '<h2 id="pe-pop-t">' + hol.season + ' Hours</h2><ul>' + rows(list) + '</ul><p><b>' + r.s + '</b><br>' + r.m + '</p>' +
+      '<small>' + (list.some(function (x) { return !x.open; }) ? REPLY : '') + '</small><p class="pe-greet">' + hol.greet + ' from Phone ElectriK!</p><form method="dialog"><button>OK, got it</button></form>';
     d.addEventListener('click', function (e) { if (e.target === d) d.close(); });
     document.body.appendChild(d); d.showModal();
   }
@@ -112,7 +117,7 @@
     '#pe-pop{box-sizing:border-box;width:min(420px,calc(100vw - 32px));margin:auto;padding:24px 20px 20px;border:3px solid #F26522;border-radius:18px;background:#fff;color:#111;text-align:center;font-size:1.05rem;line-height:1.4}' +
     '#pe-pop::backdrop{background:rgba(0,0,0,.65)}#pe-pop h2{margin:0 0 12px;font-size:1.7rem;font-weight:900;color:#111}#pe-pop ul{list-style:none;margin:0;padding:0}' +
     '#pe-pop li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 12px;padding:11px 0;border-top:1px solid #ddd;text-align:left;color:#111}#pe-pop p{margin:0;padding:12px 0;border-top:1px solid #ddd;color:#111}' +
-    '#pe-pop small{display:block;font-size:.92rem;color:#444}#pe-pop button{width:100%;margin-top:16px;padding:14px;border:0;border-radius:12px;background:#F26522;color:#111;font:inherit;font-weight:800;cursor:pointer}';
+    '#pe-pop .pe-greet{padding:12px 0 0;border:0;font-weight:800;color:#C24E12}#pe-pop small{display:block;font-size:.92rem;color:#444}#pe-pop button{width:100%;margin-top:16px;padding:14px;border:0;border-radius:12px;background:#F26522;color:#111;font:inherit;font-weight:800;cursor:pointer}';
   document.head.appendChild(css);
 
   function safe(f) { try { f(); } catch (e) {} } // on any error the regular hours written in the page stay up
