@@ -10,7 +10,7 @@
   };
   // Other closed days, by exact date ('2027-07-04'). Shown only as "Closed", starting a week before.
   // Add a date only after the owner has confirmed it.
-  var CLOSED_DATES = [];
+  var CLOSED_DATES = ['2027-03-09'];
   CLOSED_DATES.forEach(function (d) { HOLIDAYS[d] = { season: 'Special', greet: 'Thank you', open: null, once: true }; });
   var ONCE_DAYS = 7;
   // Season: December 1 through January 1, every year. On January 2 it is all gone.
