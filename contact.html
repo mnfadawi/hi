@@ -1197,6 +1197,10 @@ a.fd-t:hover{border-color:#1a7f37}
           <div class="c-icon">🕐</div>
           <div><h4>Hours</h4><p>Monday – Saturday: 9:00 AM – 8:00 PM<br>Sunday: 10:00 AM – 6:00 PM</p></div>
         </div>
+        <div class="contact-card reveal" id="holiday-hours">
+          <div class="c-icon">📅</div>
+          <div style="flex:1"><h4>Holiday Hours</h4><ul id="pe-year"><li><span><b>Christmas Eve</b> Dec 24</span> <b>10 AM – 4 PM</b></li><li><span><b>Christmas Day</b> Dec 25</span> <b>Closed</b></li><li><span><b>New Year’s Eve</b> Dec 31</span> <b>10 AM – 4 PM</b></li><li><span><b>New Year’s Day</b> Jan 1</span> <b>Closed</b></li></ul></div>
+        </div>
         <div class="contact-card reveal">
           <div class="c-icon">✉️</div>
           <div><h4>Email</h4><p><a href="mailto:info@phoneelectrik.com" style="color:#C24E12;font-weight:700">info@phoneelectrik.com</a></p></div>
@@ -1432,16 +1436,7 @@ document.querySelectorAll('a[data-sms]').forEach(function(a){if(window.peSms)a.h
 document.querySelectorAll('button[data-yt]').forEach(function(b){b.addEventListener('click',function(){var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+b.getAttribute('data-yt')+'?autoplay=1&mute=1';f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;f.title=b.getAttribute('aria-label');b.replaceWith(f)})});
 </script>
 <script id="v11pad">(function(){var hd=document.querySelector("header");if(!hd)return;var qb=document.getElementById("qbar");if(qb&&!hd.contains(qb))qb=null;var home=!!(qb&&document.getElementById("hbtns"));function fp(){var h=hd.offsetHeight;if(home)h-=qb.offsetHeight;document.body.style.paddingTop=h+"px";}fp();window.addEventListener("resize",fp);window.addEventListener("load",fp);if("ResizeObserver" in window)new ResizeObserver(fp).observe(hd);})();</script>
-<script id="pe-oc">
-(function(){var H={0:[10,18],1:[9,20],2:[9,20],3:[9,20],4:[9,20],5:[9,20],6:[9,20]},W=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
-function ap(h){return (h%12||12)+' '+(h<12?'AM':'PM')}
-function now(){var p=new Intl.DateTimeFormat('en-US',{timeZone:'America/Los_Angeles',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date()),g=function(t){for(var i=0;i<p.length;i++)if(p[i].type==t)return p[i].value};return {d:W.indexOf(g('weekday')),h:(+g('hour'))%24+(+g('minute'))/60}}
-function st(){var n=now(),t=H[n.d];if(n.h>=t[0]&&n.h<t[1])return {open:1,s:'Open now',m:'Closes at '+ap(t[1])+' today'};
-if(n.h<t[0])return {open:0,s:'Closed now',m:'Opens today at '+ap(t[0])};var nx=H[(n.d+1)%7];return {open:0,s:'Closed now',m:'Opens tomorrow at '+ap(nx[0])}}
-function run(){try{var r=st(),e=document.getElementById('oc-top');if(e){e.className='oc-top '+(r.open?'is-open':'is-closed');e.querySelector('.oc-t').innerHTML='<b>'+r.s+'</b> &middot; '+r.m}
-var q=document.querySelector('#qinfo .oh');if(q)q.innerHTML='<span class="'+(r.open?'oh-open':'oh-closed')+'">'+r.s+'</span> &middot; '+r.m}catch(x){}}
-run();setInterval(run,30000);document.addEventListener('visibilitychange',function(){if(!document.hidden)run()});})();
-</script>
+<script src="hours.js" defer></script>
 <script src="site-search.js" defer></script>
 </body>
 </html>

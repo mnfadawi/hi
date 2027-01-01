@@ -45,6 +45,7 @@
     ['Get a Free Quote','Ask us online, by text, by phone or in the store','quote.html','quote estimate how much cost price prices pricing'],
     ['Warranty & Policies','Our warranty on the part we replace','policies.html','warranty guarantee policy policies return'],
     ['Hours & Location','Torrance, CA. Directions and map','contact.html','hours open close closed closing today sunday saturday weekend location address directions where map contact call text phone number email time','hours open close closing'],
+    ['Holiday Hours','Christmas and New Year’s hours','contact.html#holiday-hours','holiday holidays special hours christmas eve christmas day new years eve new years day december 24 25 31 january 1 open closed','holiday hours christmas new year'],
     ['Areas We Serve','Torrance and nearby cities','contact.html#areas','areas near me nearby cities redondo gardena lomita carson harbor'],
     ['About Us','Who we are','about.html','about us who owner shop story team'],
     ['Customer Reviews','Read reviews or leave us one','review.html','reviews review rating ratings stars yelp google feedback'],
