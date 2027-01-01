@@ -8,8 +8,10 @@
     '12-31': { name: 'New Year\u2019s Eve', season: 'New Year\u2019s', greet: 'Happy New Year', open: [10, 16] },
     '01-01': { name: 'New Year\u2019s Day', season: 'New Year\u2019s', greet: 'Happy New Year', open: null }
   };
-  var NOTICE_DAYS = 7; // show the holiday notice this many days ahead
-  var POPUP_DAYS = 3;  // start the pop-up this many days ahead
+  // Season: December 1 through January 1, every year. On January 2 it is all gone.
+  // The holiday box is up all season. The pop-up shows each visitor all the dates once a week,
+  // then just the nearest holiday once a day, starting DAILY days before it.
+  var DAILY = 3;
   // Wording rule: say we are closed for the holiday. Never say nobody is at the store.
   var REPLY = ' Call or text anytime. If we\u2019re closed, we\u2019ll get back to you when we reopen.';
   var DAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
@@ -46,6 +48,12 @@
     return { open: false, s: t.hol && !t.open ? 'Closed for ' + t.hol.name : 'Closed now', m: 'Opens ' + when(n) + ' at ' + time(n.open[0]) + why };
   }
 
+  // The holidays left this season, or none when it is not the season.
+  function season(now) {
+    var d = new Date(now.base), on = d.getUTCMonth() === 11 || (d.getUTCMonth() === 0 && d.getUTCDate() === 1);
+    return on ? holidays(now, 31) : [];
+  }
+
   // Holidays still ahead of us within the next `days` days (a short day drops off once it is over).
   function holidays(now, days) {
     var out = [], seen = {};
@@ -68,9 +76,8 @@
     set(document.querySelector('#qinfo .oh'), '<span class="' + (r.open ? 'oh-open' : 'oh-closed') + '">' + r.s + '</span> &middot; ' + r.m);
     set(document.getElementById('today'), '<span class="' + (r.open ? 'is-open' : 'is-closed') + '">' + r.s + '</span> &middot; ' + r.m);
 
-    // Holiday notice: appears by itself before a holiday and goes away after it.
-    var soon = holidays(now, NOTICE_DAYS + 1); // one extra day, so an Eve is never listed without its Day
-    if (soon.length && soon[0].ahead > NOTICE_DAYS) soon = [];
+    // Holiday box: goes up and comes down by itself.
+    var soon = season(now);
     var box = document.getElementById('pe-holiday'), at = document.getElementById('qinfo') || document.getElementById('today') || document.querySelector('[data-holiday-after]');
     if (soon.length && !box && at) { box = document.createElement('div'); box.id = 'pe-holiday'; at.parentNode.insertBefore(box, at.nextSibling); }
     if (box) {
@@ -82,16 +89,20 @@
     set(document.getElementById('pe-year'), rows(holidays(now, 366)));
   }
 
-  // Pop-up for the nearest holiday only (Christmas, or New Year's). Each visitor sees it once a day.
   function popup() {
-    var now = shopNow(), list = holidays(now, 7), key = 'peHoliday', today = day(now.base, 0).iso;
-    if (!list.length || list[0].ahead > POPUP_DAYS || !window.HTMLDialogElement) return;
-    var hol = list[0].hol;
-    list = list.filter(function (x) { return x.hol.season === hol.season; });
-    try { if (localStorage.getItem(key) === today) return; localStorage.setItem(key, today); } catch (e) {}
+    var now = shopNow(), list = season(now), key = 'peHoliday', today = day(now.base, 0).iso, last;
+    if (!list.length || !window.HTMLDialogElement) return;
+    var hol = list[0].hol, near = list[0].ahead <= DAILY, same = function (x) { return x.hol.season === hol.season; };
+    try {
+      last = Date.parse(localStorage.getItem(key));
+      if (now.base - last < (near ? 1 : 7) * 864e5) return;
+      localStorage.setItem(key, today);
+    } catch (e) {}
+    var title = near || list.every(same) ? hol.season : 'Holiday';
+    if (near) list = list.filter(same);
     var r = status(now), d = document.createElement('dialog');
     d.id = 'pe-pop'; d.setAttribute('aria-labelledby', 'pe-pop-t');
-    d.innerHTML = '<h2 id="pe-pop-t">' + hol.season + ' Hours</h2><ul>' + rows(list) + '</ul><p><b>' + r.s + '</b><br>' + r.m + '</p>' +
+    d.innerHTML = '<h2 id="pe-pop-t">' + title + ' Hours</h2><ul>' + rows(list) + '</ul><p><b>' + r.s + '</b><br>' + r.m + '</p>' +
       '<small>' + (list.some(function (x) { return !x.open; }) ? REPLY : '') + '</small><p class="pe-greet">' + hol.greet + ' from Phone ElectriK!</p><form method="dialog"><button>OK, got it</button></form>';
     d.addEventListener('click', function (e) { if (e.target === d) d.close(); });
     document.body.appendChild(d); d.showModal();
