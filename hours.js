@@ -1,0 +1,122 @@
+/* Phone ElectriK store hours, shared by every page. This is the ONLY place to change them.
+   HOLIDAYS repeat by themselves every year (month-day). null = closed, [10,16] = 10 AM to 4 PM. */
+(function () {
+  var WEEK = [[10, 18], [9, 20], [9, 20], [9, 20], [9, 20], [9, 20], [9, 20]]; // Sunday first
+  var HOLIDAYS = {
+    '12-24': { name: 'Christmas Eve', open: [10, 16] },
+    '12-25': { name: 'Christmas Day', open: null },
+    '12-31': { name: 'New Year\u2019s Eve', open: [10, 16] },
+    '01-01': { name: 'New Year\u2019s Day', open: null }
+  };
+  var NOTICE_DAYS = 7; // show the holiday notice this many days ahead
+  // Wording rule: say we are closed for the holiday. Never say nobody is at the store.
+  var REPLY = ' Call or text anytime. If we\u2019re closed, we\u2019ll get back to you when we reopen.';
+  var DAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+  var MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+
+  function two(n) { return (n < 10 ? '0' : '') + n; }
+  function time(h) { var m = Math.round(h % 1 * 60), x = Math.floor(h); return (x % 12 || 12) + (m ? ':' + two(m) : '') + ' ' + (x < 12 ? 'AM' : 'PM'); }
+  function range(o) { return o ? time(o[0]) + ' \u2013 ' + time(o[1]) : 'Closed'; }
+
+  // The date and time at the shop, wherever the visitor is.
+  function shopNow() {
+    var v = {};
+    new Intl.DateTimeFormat('en-US', { timeZone: 'America/Los_Angeles', year: 'numeric', month: 'numeric', day: 'numeric', hour: 'numeric', minute: 'numeric', hour12: false })
+      .formatToParts(new Date()).forEach(function (p) { v[p.type] = +p.value; });
+    return { base: Date.UTC(v.year, v.month - 1, v.day), hour: v.hour % 24 + v.minute / 60 };
+  }
+  function day(base, ahead) {
+    var d = new Date(base + ahead * 864e5), hol = HOLIDAYS[two(d.getUTCMonth() + 1) + '-' + two(d.getUTCDate())];
+    return {
+      ahead: ahead, iso: d.toISOString().slice(0, 10), hol: hol, open: hol ? hol.open : WEEK[d.getUTCDay()],
+      week: DAYS[d.getUTCDay()], date: MONTHS[d.getUTCMonth()] + ' ' + d.getUTCDate()
+    };
+  }
+  function nextOpen(now) {
+    for (var i = 0, d; i < 30; i++) { d = day(now.base, i); if (d.open && (i || now.hour < d.open[0])) return d; }
+  }
+  function when(d) { return d.ahead === 0 ? 'today' : d.ahead === 1 ? 'tomorrow' : d.week; }
+
+  function status(now) {
+    var t = day(now.base, 0), n = nextOpen(now);
+    if (t.open && now.hour >= t.open[0] && now.hour < t.open[1]) return { open: true, s: 'Open now', m: 'Closes at ' + time(t.open[1]) + ' today' + (t.hol ? ' (' + t.hol.name + ')' : '') };
+    var why = ''; // closed on the days in between: say which holiday it is
+    for (var i = 1, d; i < n.ahead; i++) { d = day(now.base, i); if (d.hol) { why = ' (closed ' + when(d) + ' for ' + d.hol.name + ')'; break; } }
+    return { open: false, s: t.hol && !t.open ? 'Closed for ' + t.hol.name : 'Closed now', m: 'Opens ' + when(n) + ' at ' + time(n.open[0]) + why };
+  }
+
+  // Holidays still ahead of us within the next `days` days (a short day drops off once it is over).
+  function holidays(now, days) {
+    var out = [], seen = {};
+    for (var i = 0; i <= days; i++) { var d = day(now.base, i); if (d.hol && !seen[d.hol.name] && !(i === 0 && d.open && now.hour >= d.open[1])) { seen[d.hol.name] = 1; out.push(d); } }
+    return out;
+  }
+  function rows(list) {
+    return list.map(function (d) {
+      return '<li><span><b>' + d.hol.name + '</b> ' + d.week.slice(0, 3) + ', ' + d.date + '</span> <b class="' + (d.open ? '' : 'pe-shut') + '">' + range(d.open) + '</b></li>';
+    }).join('');
+  }
+  function set(el, html) { if (el && el._pe !== html) { el.innerHTML = html; el._pe = html; } }
+
+  function run() {
+    var now = shopNow(), r = status(now), el;
+    if ((el = document.getElementById('oc-top'))) {
+      el.className = 'oc-top ' + (r.open ? 'is-open' : 'is-closed');
+      set(el.querySelector('.oc-t'), '<b>' + r.s + '</b> &middot; ' + r.m);
+    }
+    set(document.querySelector('#qinfo .oh'), '<span class="' + (r.open ? 'oh-open' : 'oh-closed') + '">' + r.s + '</span> &middot; ' + r.m);
+    set(document.getElementById('today'), '<span class="' + (r.open ? 'is-open' : 'is-closed') + '">' + r.s + '</span> &middot; ' + r.m);
+
+    // Holiday notice: appears by itself before a holiday and goes away after it.
+    var soon = holidays(now, NOTICE_DAYS), box = document.getElementById('pe-holiday'), at = document.getElementById('qinfo') || document.getElementById('today') || document.querySelector('[data-holiday-after]');
+    if (soon.length && !box && at) { box = document.createElement('div'); box.id = 'pe-holiday'; at.parentNode.insertBefore(box, at.nextSibling); }
+    if (box) {
+      box.hidden = !soon.length;
+      var shut = soon.some(function (d) { return !d.open; });
+      set(box, '<p>Holiday Hours</p><ul>' + rows(soon) + '</ul><small>Normal hours all other days.' + (shut ? REPLY : '') + '</small>');
+    }
+    // Every holiday in the coming year (contact page).
+    set(document.getElementById('pe-year'), rows(holidays(now, 366)));
+  }
+
+  // Pop-up on a holiday and the day before it. Each visitor sees it once a day.
+  function popup() {
+    var now = shopNow(), list = holidays(now, 1), key = 'peHoliday', today = day(now.base, 0).iso;
+    if (!list.length || !window.HTMLDialogElement) return;
+    try { if (localStorage.getItem(key) === today) return; localStorage.setItem(key, today); } catch (e) {}
+    var r = status(now), d = document.createElement('dialog');
+    d.id = 'pe-pop'; d.setAttribute('aria-labelledby', 'pe-pop-t');
+    d.innerHTML = '<h2 id="pe-pop-t">Holiday Hours</h2><ul>' + rows(list) + '</ul><p><b>' + r.s + '</b><br>' + r.m + '</p>' +
+      '<small>' + (list.some(function (x) { return !x.open; }) ? REPLY + ' ' : '') + 'Happy Holidays from Phone ElectriK!</small><form method="dialog"><button>OK, got it</button></form>';
+    d.addEventListener('click', function (e) { if (e.target === d) d.close(); });
+    document.body.appendChild(d); d.showModal();
+  }
+
+  // Tell Google about the holidays too, next to the regular hours already on the page.
+  function google() {
+    var list = holidays(shopNow(), 366).map(function (d) {
+      return { '@type': 'OpeningHoursSpecification', validFrom: d.iso, validThrough: d.iso, opens: d.open ? two(d.open[0]) + ':00' : '00:00', closes: d.open ? two(d.open[1]) + ':00' : '00:00' };
+    });
+    [].forEach.call(document.querySelectorAll('script[type="application/ld+json"]'), function (s) {
+      if (s.textContent.indexOf('openingHoursSpecification') < 0) return;
+      var j = JSON.parse(s.textContent); if (!j.openingHoursSpecification) return;
+      j.specialOpeningHoursSpecification = list; s.textContent = JSON.stringify(j);
+    });
+  }
+
+  var css = document.createElement('style');
+  css.textContent = '#pe-holiday{box-sizing:border-box;max-width:560px;width:calc(100% - 32px);margin:14px auto;padding:14px 16px;border:2px solid #F26522;border-radius:14px;background:#fff;color:#111;font-size:1rem;line-height:1.35;text-align:left}' +
+    '#pe-holiday[hidden]{display:none}#pe-holiday p{margin:0 0 6px;font-size:1.15rem;font-weight:800;color:#111;text-align:center}' +
+    '#pe-holiday ul,#pe-year{list-style:none;margin:0;padding:0}#pe-holiday li,#pe-year li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 12px;padding:7px 0;border-top:1px solid #ddd;color:#111}' +
+    '.pe-shut{color:#b42318}#pe-holiday small{display:block;margin-top:6px;font-size:.88rem;color:#444;text-align:center}#today{text-align:center}' +
+    '#pe-pop{box-sizing:border-box;width:min(420px,calc(100vw - 32px));margin:auto;padding:24px 20px 20px;border:3px solid #F26522;border-radius:18px;background:#fff;color:#111;text-align:center;font-size:1.05rem;line-height:1.4}' +
+    '#pe-pop::backdrop{background:rgba(0,0,0,.65)}#pe-pop h2{margin:0 0 12px;font-size:1.7rem;font-weight:900;color:#111}#pe-pop ul{list-style:none;margin:0;padding:0}' +
+    '#pe-pop li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 12px;padding:11px 0;border-top:1px solid #ddd;text-align:left;color:#111}#pe-pop p{margin:0;padding:12px 0;border-top:1px solid #ddd;color:#111}' +
+    '#pe-pop small{display:block;font-size:.92rem;color:#444}#pe-pop button{width:100%;margin-top:16px;padding:14px;border:0;border-radius:12px;background:#F26522;color:#111;font:inherit;font-weight:800;cursor:pointer}';
+  document.head.appendChild(css);
+
+  function safe(f) { try { f(); } catch (e) {} } // on any error the regular hours written in the page stay up
+  safe(run); safe(google); safe(popup);
+  setInterval(function () { safe(run); }, 30000);
+  document.addEventListener('visibilitychange', function () { if (!document.hidden) safe(run); });
+})();
