@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Phone ElectriK TV</title>
+<!-- In-store TV slideshow, opened in the TV's web browser at phoneelectrik.com/tv
+     Which slides play: slides.json ("on", optional "from"/"until" times).
+     The page re-reads that list every 2 minutes, and the on/off switches from the
+     phone page (/tv/remote) every 5 seconds, so nobody touches the TV.
+     The TV hangs sideways (turned counterclockwise), so the 1080x1920 slides are
+     drawn sideways here. /tv/?upright shows them normally, for phones and computers.
+     Plain old-style JavaScript on purpose: TV browsers are often years behind. -->
+<style>
+html,body{margin:0;padding:0;width:100%;height:100%;overflow:hidden;background:#000;cursor:none}
+#stage{position:absolute;left:50%;top:50%;width:1080px;height:1920px;margin:-960px 0 0 -540px;overflow:hidden;background:#000}
+.s{position:absolute;left:0;top:0;width:1080px;height:1920px;visibility:hidden;will-change:transform,opacity}
+.s.show{visibility:visible;z-index:1}
+/* Next slide, drawn for real but too faint to see, so a slow TV has it ready before the change. */
+.s.ready{visibility:visible;opacity:.01;z-index:2}
+.s img{position:absolute;left:0;top:0;width:1080px;height:1920px}
+.s .lit{opacity:0}
+.s.show .lit{-webkit-animation:glow 1.6s ease-in-out infinite;animation:glow 1.6s ease-in-out infinite}
+@-webkit-keyframes glow{0%,100%{opacity:0}50%{opacity:1}}
+@keyframes glow{0%,100%{opacity:0}50%{opacity:1}}
+/* The change: slanted orange panel with white edges, the logo popping in on it. */
+#band{position:absolute;left:-460px;top:-460px;width:2000px;height:2840px;z-index:9;will-change:transform;-webkit-transform:translateY(-3000px);transform:translateY(-3000px)}
+#band div{position:absolute;left:0;top:0;right:0;bottom:0;background:#fff}
+#band div div{top:46px;bottom:46px;background:#F26522}
+#mark{position:absolute;left:190px;top:712px;width:700px;height:493px;z-index:10;opacity:0;will-change:transform,opacity;-webkit-transform:scale(.92);transform:scale(.92)}
+#awake{position:absolute;left:0;top:0;width:2px;height:2px;opacity:.01}
+</style>
+</head>
+<body>
+<video id="awake" src="awake.mp4" muted loop autoplay playsinline></video>
+<div id="stage"><div id="band"><div><div></div></div></div><img id="mark" src="img/mark.png" alt=""></div>
+<script src="config.js"></script>
+<script>
+(function(){
+  var APP='2';  // raise this when this file changes: open TVs then reload themselves
+  var stage=document.getElementById('stage'), band=document.getElementById('band');
+  var upright=location.search.indexOf('upright')>=0;
+  var all=[], state={}, cache={}, current=null, offset=0, timer=null;
+
+  function fit(){
+    var w=window.innerWidth, h=window.innerHeight;
+    var k=upright?Math.min(w/1080,h/1920):Math.min(w/1920,h/1080);
+    var t=(upright?'':'rotate(90deg) ')+'scale('+k+')';
+    stage.style.webkitTransform=t; stage.style.transform=t;
+  }
+  window.onresize=fit; fit();
+
+  // Offset comes from the web server's clock, in case the TV's own clock is wrong.
+  function now(){return new Date().getTime()+offset}
+  function playing(){
+    var out=[],i,s;
+    for(i=0;i<all.length;i++){
+      s=all[i];
+      if((state.hasOwnProperty(s.name)?state[s.name]:s.on)!==true) continue;
+      if(s.from && now()<Date.parse(s.from)) continue;
+      if(s.until && now()>=Date.parse(s.until)) continue;
+      out.push(s);
+    }
+    return out;
+  }
+
+  // Builds a slide off screen; done() runs only once its pictures have loaded.
+  function make(s,done){
+    var c=cache[s.name];
+    if(c && c.v===s.v){done(c.el);return}
+    var el=document.createElement('div'), files=[s.name+'.jpg'], left, failed=false, i;
+    el.className='s';
+    if(s.glow) files.push(s.name+'-lit.jpg');
+    left=files.length;
+    function add(f,lit){
+      var im=new Image();
+      if(lit) im.className='lit';
+      im.onload=function(){
+        if(--left===0 && !failed){
+          if(c && c.el!==current) stage.removeChild(c.el);
+          stage.insertBefore(el,band); cache[s.name]={v:s.v,el:el}; done(el);
+        }
+      };
+      im.onerror=function(){if(!failed){failed=true;done(c?c.el:null)}};
+      im.src='img/'+f+'?v='+s.v;
+      el.appendChild(im);
+    }
+    for(i=0;i<files.length;i++) add(files[i],i===1);
+  }
+
+  // The change, slow and always the same: the panel slides down over the old slide, the
+  // logo fades in on it, the slide changes only while the panel covers the whole screen,
+  // then the panel slides on down off the new one. After that nothing moves, so people
+  // can read. The new slide is drawn (invisibly) beforehand, or a slow TV would flash.
+  var busy=false, mark=document.getElementById('mark'), SMOOTH='cubic-bezier(.45,.05,.35,1)';
+  function put(e,t,ms){
+    var tr=ms?'transform '+ms+'ms '+SMOOTH+',opacity '+ms+'ms linear':'none';
+    e.style.webkitTransition=ms?'-webkit-'+tr:tr; e.style.transition=tr;
+    e.style.webkitTransform=t; e.style.transform=t;
+  }
+  function panel(y,ms){put(band,'translateY('+y+'px) skewY(-9deg)',ms)}
+  function swap(el){
+    if(busy){setTimeout(function(){swap(el)},200);return}
+    if(el===current) return;
+    var old=current; current=el;
+    if(!old){el.className='s show';return}
+    busy=true; el.className='s ready'; panel(-3000,0); put(mark,'scale(.92)',0);
+    setTimeout(function(){panel(0,1300)},700);
+    setTimeout(function(){put(mark,'scale(1)',600); mark.style.opacity=1},1800);
+    setTimeout(function(){el.className='s show'; old.className='s'},2400);
+    setTimeout(function(){put(mark,'scale(1)',400); mark.style.opacity=0},3300);
+    setTimeout(function(){panel(3000,1300)},3600);
+    setTimeout(function(){busy=false},5000);
+  }
+
+  var last=null;
+  function next(){
+    clearTimeout(timer);
+    var list=playing(), i, at=-1, s;
+    if(!list.length){timer=setTimeout(next,5000);return}
+    for(i=0;i<list.length;i++) if(list[i].name===last) at=i;
+    s=list[(at+1)%list.length]; last=s.name;
+    make(s,function(el){
+      if(el) swap(el);
+      clearTimeout(timer);
+      timer=setTimeout(next, el?s.seconds*1000+4400:2000);
+    });
+  }
+
+  // If the Wi-Fi drops, the slides already loaded just keep playing.
+  function load(){
+    var x=new XMLHttpRequest();
+    x.open('GET','slides.json?t='+new Date().getTime(),true);
+    x.onload=function(){
+      try{
+        var d=JSON.parse(x.responseText).slides, first=!all.length, srv=Date.parse(x.getResponseHeader('Date'));
+        if(srv) offset=srv-new Date().getTime();
+        if(d && d.length){all=d; if(first) next()}
+      }catch(e){}
+    };
+    x.send();
+  }
+  // The slide on screen was just switched off: move on now, not when its time is up.
+  function skip(){
+    if(!current) return;
+    var list=playing(), i;
+    for(i=0;i<list.length;i++) if(list[i].name===last) return;
+    if(list.length) next();
+  }
+
+  // Switches set from the phone page win over "on" in slides.json.
+  function switches(done){
+    var ran=false; function go(){if(!ran){ran=true;if(done) done()}}
+    if(!window.TV_SWITCHBOARD){go();return}
+    var x=new XMLHttpRequest();
+    x.open('GET',window.TV_SWITCHBOARD+'?t='+new Date().getTime(),true);
+    x.onload=function(){try{if(x.status===200) state=JSON.parse(x.responseText)}catch(e){} go(); skip()};
+    x.onerror=go; setTimeout(go,4000);
+    x.send();
+  }
+  // When this page itself has been updated, load it again (once per update).
+  function update(){
+    var x=new XMLHttpRequest();
+    x.open('GET','./?t='+new Date().getTime(),true);
+    x.onload=function(){
+      var m=/APP='(\w+)'/.exec(x.responseText);
+      if(x.status!==200 || !m || m[1]===APP) return;
+      try{if(localStorage.tvApp===m[1]) return; localStorage.tvApp=m[1]}catch(e){return}
+      location.reload(true);
+    };
+    x.send();
+  }
+  setInterval(update,120000);
+
+  switches(load); setInterval(load,120000); setInterval(switches,5000);
+
+  // OK/Enter on the remote (or a click) fills the whole screen.
+  function full(){
+    var e=document.documentElement, f=e.requestFullscreen||e.webkitRequestFullscreen||e.webkitRequestFullScreen;
+    if(f){try{var r=f.call(e); if(r&&r['catch']) r['catch'](function(){})}catch(x){}}
+    keep();
+  }
+  document.onclick=full;
+  document.onkeydown=function(e){if(e.keyCode===13) full()};
+
+  // A tiny silent video keeps running, to discourage the TV's screensaver.
+  var v=document.getElementById('awake');
+  function keep(){try{var p=v.play(); if(p&&p['catch']) p['catch'](function(){})}catch(x){}}
+  keep(); setInterval(function(){if(v.paused) keep()},30000);
+})();
+</script>
+</body>
+</html>
