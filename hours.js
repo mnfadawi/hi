@@ -111,6 +111,8 @@
       el.className = 'oc-top ' + (r.open ? 'is-open' : 'is-closed');
       set(el.querySelector('.oc-t'), '<b>' + r.s + '</b> &middot; ' + r.m);
     }
+    var f = document.querySelector('.ft-small');
+    if (f) set(f, f.innerHTML.replace(/20\d\d/, Math.max(2027, new Date().getFullYear())));
     set(document.querySelector('#qinfo .oh'), '<span class="' + (r.open ? 'oh-open' : 'oh-closed') + '">' + r.s + '</span> &middot; ' + r.m);
     set(document.getElementById('today'), '<span class="' + (r.open ? 'is-open' : 'is-closed') + '">' + r.s + '</span> &middot; ' + r.m);
 
